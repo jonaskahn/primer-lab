@@ -29,20 +29,23 @@ Each document names its source file and covers purpose, layout, props, states, a
 
 ## Shared layout
 
-| Component                                                | Purpose                                                                                     |
-| -------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| [AppFooter](components/shared-layout/AppFooter.md)       | The single credit line required by the content licence, with an optional note about a page. |
-| [AppHeader](components/shared-layout/AppHeader.md)       | Product mark, main navigation and the theme switch.                                         |
-| [BrandMark](components/shared-layout/BrandMark.md)       | The product mark, a red quarter circle, followed by the name.                               |
-| [PageIntro](components/shared-layout/PageIntro.md)       | The page heading and its one line lead, with optional actions.                              |
-| [Panel](components/shared-layout/Panel.md)               | The card surface, with optional toolbar and bottom bar.                                     |
-| [PanelSection](components/shared-layout/PanelSection.md) | One block of a side panel, separated from its neighbours by a hairline.                     |
-| [Split](components/shared-layout/Split.md)               | The one page grid: twelve columns split eight and four, stacked below 1024 pixels.          |
-| [NavDropdown](components/shared-layout/NavDropdown.md)   | A topbar menu with a button and a panel of links.                                           |
-| [SearchDialog](components/shared-layout/SearchDialog.md) | A dialog that searches the generated course index.                                          |
-| [Figure](components/shared-content/Figure.md)            | A source figure with its credit as text.                                                    |
-| [VideoNote](components/shared-content/VideoNote.md)      | A click-to-load lecture player with a ported note.                                          |
-| [PathNav](components/path/PathNav.md)                    | Previous and Next across the learning path.                                                 |
+| Component                                                         | Purpose                                                                                     |
+| ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| [AppFooter](components/shared-layout/AppFooter.md)                | The single credit line required by the content licence, with an optional note about a page. |
+| [AppHeader](components/shared-layout/AppHeader.md)                | Product mark, main navigation and the theme switch.                                         |
+| [BrandMark](components/shared-layout/BrandMark.md)                | The product mark, a red quarter circle, followed by the name.                               |
+| [PageIntro](components/shared-layout/PageIntro.md)                | The page heading and its one line lead, with optional actions.                              |
+| [Panel](components/shared-layout/Panel.md)                        | The card surface, with optional toolbar and bottom bar.                                     |
+| [PanelSection](components/shared-layout/PanelSection.md)          | One block of a side panel, separated from its neighbours by a hairline.                     |
+| [Split](components/shared-layout/Split.md)                        | The one page grid: twelve columns split eight and four, stacked below 1024 pixels.          |
+| [NavDropdown](components/shared-layout/NavDropdown.md)            | A topbar menu with a button and a panel of links.                                           |
+| [SearchDialog](components/shared-layout/SearchDialog.md)          | A dialog that searches the generated course index.                                          |
+| [Figure](components/shared-content/Figure.md)                     | A source figure with its credit as text.                                                    |
+| [VideoNote](components/shared-content/VideoNote.md)               | A click-to-load lecture player with a ported note.                                          |
+| [PathNav](components/path/PathNav.md)                             | Previous and Next across the learning path.                                                 |
+| [TopologyScene](components/shared-three/TopologyScene.md)         | A data-driven three.js topology scene.                                                      |
+| [TopologyFigure](components/shared-three/TopologyFigure.md)       | A topology panel with SVG fallback and pause control.                                       |
+| [EditorialDiagram](components/shared-diagram/EditorialDiagram.md) | A compact architecture diagram with masked labels.                                          |
 
 ## Shared controls
 

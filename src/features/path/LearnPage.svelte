@@ -5,6 +5,10 @@ One lesson block at a time, with progress, a video note where relevant and Prev/
 <script lang="ts">
   import { onMount } from 'svelte';
   import ContentNodes from '$shared/content/components/ContentNodes.svelte';
+  import EditorialDiagram from '$shared/diagram/EditorialDiagram.svelte';
+  import { findDiagram } from '$shared/diagram/diagram';
+  import TopologyFigure from '$shared/three/TopologyFigure.svelte';
+  import { findTopology } from '$shared/three/topology';
   import VideoNote from '$shared/content/components/VideoNote.svelte';
   import PageIntro from '$shared/layout/PageIntro.svelte';
   import Panel from '$shared/layout/Panel.svelte';
@@ -13,7 +17,14 @@ One lesson block at a time, with progress, a video note where relevant and Prev/
   import { router } from '$shared/router/router.svelte';
   import { subPath } from '$shared/router/route';
   import PathNav from './components/PathNav.svelte';
-  import { blockVideo, chapterOf, findLesson, LESSONS } from '$shared/content/path/content';
+  import {
+    blockDiagram,
+    blockTopology,
+    blockVideo,
+    chapterOf,
+    findLesson,
+    LESSONS,
+  } from '$shared/content/path/content';
   import { nextLesson, previousLesson } from '$shared/state/progress';
   import { progress } from '$shared/state/progress.svelte';
 
@@ -27,6 +38,12 @@ One lesson block at a time, with progress, a video note where relevant and Prev/
   const next = $derived(nextLesson(LESSONS, lesson?.id ?? ''));
   const lessonDone = $derived(Boolean(lesson && progress.state.done[lesson.id]));
   const videoNote = $derived(block ? blockVideo(block.nodes) : undefined);
+  const diagram = $derived(
+    lesson && block ? findDiagram(blockDiagram(lesson.id, block.id) ?? '') : undefined,
+  );
+  const topology = $derived(
+    lesson && block ? findTopology(blockTopology(lesson.id, block.id) ?? '') : undefined,
+  );
 
   onMount(() => progress.start());
 
@@ -62,6 +79,12 @@ One lesson block at a time, with progress, a video note where relevant and Prev/
         <article>
           <ContentNodes nodes={block.nodes} />
         </article>
+        {#if diagram}
+          <EditorialDiagram spec={diagram} />
+        {/if}
+        {#if topology}
+          <TopologyFigure spec={topology} />
+        {/if}
         {#if videoNote}
           <VideoNote id={videoNote.id} title={videoNote.title} note={videoNote.note} />
         {/if}
