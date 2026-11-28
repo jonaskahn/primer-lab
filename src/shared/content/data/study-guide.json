@@ -1,0 +1,461 @@
+{
+  "id": "study-guide",
+  "title": "Study guide",
+  "nodes": [
+    {
+      "type": "quote",
+      "content": [
+        {
+          "type": "text",
+          "text": "Suggested topics to review based on your interview timeline (short, medium, long)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "image",
+          "alt": "Imgur",
+          "src": "primer/OfVllex.png"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "strong",
+          "text": "Q: For interviews, do I need to know everything here?"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "strong",
+          "text": "A: No, you don't need to know everything here to prepare for the interview"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "text": "What you are asked in an interview depends on variables such as:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "depth": 0,
+      "items": [
+        [
+          {
+            "type": "text",
+            "text": "How much experience you have"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "What your technical background is"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "What positions you are interviewing for"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Which companies you are interviewing with"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Luck"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "text": "More experienced candidates are generally expected to know more about system design. Architects or team leads might be expected to know more than individual contributors. Top tech companies are likely to have one or more design interview rounds."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "text": "Start broad and go deeper in a few areas. It helps to know a little about various key system design topics. Adjust the following guide based on your timeline, experience, what positions you are interviewing for, and which companies you are interviewing with."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "depth": 0,
+      "items": [
+        [
+          {
+            "type": "strong",
+            "text": "Short timeline"
+          },
+          {
+            "type": "text",
+            "text": "- Aim for"
+          },
+          {
+            "type": "strong",
+            "text": "breadth"
+          },
+          {
+            "type": "text",
+            "text": "with system design topics. Practice by solving"
+          },
+          {
+            "type": "strong",
+            "text": "some"
+          },
+          {
+            "type": "text",
+            "text": "interview questions."
+          }
+        ],
+        [
+          {
+            "type": "strong",
+            "text": "Medium timeline"
+          },
+          {
+            "type": "text",
+            "text": "- Aim for"
+          },
+          {
+            "type": "strong",
+            "text": "breadth"
+          },
+          {
+            "type": "text",
+            "text": "and"
+          },
+          {
+            "type": "strong",
+            "text": "some depth"
+          },
+          {
+            "type": "text",
+            "text": "with system design topics. Practice by solving"
+          },
+          {
+            "type": "strong",
+            "text": "many"
+          },
+          {
+            "type": "text",
+            "text": "interview questions."
+          }
+        ],
+        [
+          {
+            "type": "strong",
+            "text": "Long timeline"
+          },
+          {
+            "type": "text",
+            "text": "- Aim for"
+          },
+          {
+            "type": "strong",
+            "text": "breadth"
+          },
+          {
+            "type": "text",
+            "text": "and"
+          },
+          {
+            "type": "strong",
+            "text": "more depth"
+          },
+          {
+            "type": "text",
+            "text": "with system design topics. Practice by solving"
+          },
+          {
+            "type": "strong",
+            "text": "most"
+          },
+          {
+            "type": "text",
+            "text": "interview questions."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          [],
+          [
+            {
+              "type": "text",
+              "text": "Short"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Medium"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Long"
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "type": "text",
+              "text": "Read through the"
+            },
+            {
+              "type": "link",
+              "text": "System design topics",
+              "href": "#/topics"
+            },
+            {
+              "type": "text",
+              "text": "to get a broad understanding of how systems work"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": ":+1:"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": ":+1:"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": ":+1:"
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "type": "text",
+              "text": "Read through a few articles in the"
+            },
+            {
+              "type": "link",
+              "text": "Company engineering blogs",
+              "href": "#/topics?section=company-engineering-blogs"
+            },
+            {
+              "type": "text",
+              "text": "for the companies you are interviewing with"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": ":+1:"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": ":+1:"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": ":+1:"
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "type": "text",
+              "text": "Read through a few"
+            },
+            {
+              "type": "link",
+              "text": "Real world architectures",
+              "href": "#/topics?section=real-world-architectures"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": ":+1:"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": ":+1:"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": ":+1:"
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "type": "text",
+              "text": "Review"
+            },
+            {
+              "type": "link",
+              "text": "How to approach a system design interview question",
+              "href": "#/topics?section=how-to-approach-a-system-design-interview-question"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": ":+1:"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": ":+1:"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": ":+1:"
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "type": "text",
+              "text": "Work through"
+            },
+            {
+              "type": "link",
+              "text": "System design interview questions with solutions",
+              "href": "#/questions"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Some"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Many"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Most"
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "type": "text",
+              "text": "Work through"
+            },
+            {
+              "type": "link",
+              "text": "Object-oriented design interview questions with solutions",
+              "href": "#/ood"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Some"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Many"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Most"
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "type": "text",
+              "text": "Review"
+            },
+            {
+              "type": "link",
+              "text": "Additional system design interview questions",
+              "href": "#/topics?section=additional-system-design-interview-questions"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Some"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Many"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Most"
+            }
+          ]
+        ]
+      ]
+    }
+  ]
+}

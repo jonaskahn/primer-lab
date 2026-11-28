@@ -8,7 +8,7 @@
         "content": [
           {
             "type": "text",
-            "text": "You'll sometimes be asked to do 'back-of-the-envelope' estimates.  For example, you might need to determine how long it will take to generate 100 image thumbnails from disk or how much memory a data structure will take.  The "
+            "text": "You'll sometimes be asked to do 'back-of-the-envelope' estimates. For example, you might need to determine how long it will take to generate 100 image thumbnails from disk or how much memory a data structure will take. The"
           },
           {
             "type": "strong",
@@ -16,7 +16,7 @@
           },
           {
             "type": "text",
-            "text": " and "
+            "text": "and"
           },
           {
             "type": "strong",
@@ -24,7 +24,7 @@
           },
           {
             "type": "text",
-            "text": " are handy references."
+            "text": "are handy references."
           }
         ]
       }
@@ -51,9 +51,8 @@
         "items": [
           [
             {
-              "type": "link",
-              "text": "Powers of two",
-              "href": "https://en.wikipedia.org/wiki/Power_of_two"
+              "type": "text",
+              "text": "Powers of two"
             }
           ]
         ]
@@ -127,16 +126,6 @@
         "id": "latency-numbers-visualized"
       },
       {
-        "type": "paragraph",
-        "content": [
-          {
-            "type": "image",
-            "alt": "",
-            "src": "primer/687474703a2f2f692e696d6775722e636f6d2f6b307431652e706e67"
-          }
-        ]
-      },
-      {
         "type": "heading",
         "level": 4,
         "text": "Source(s) and further reading",
@@ -148,30 +137,26 @@
         "items": [
           [
             {
-              "type": "link",
-              "text": "Latency numbers every programmer should know - 1",
-              "href": "https://gist.github.com/jboner/2841832"
+              "type": "text",
+              "text": "Latency numbers every programmer should know - 1"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Latency numbers every programmer should know - 2",
-              "href": "https://gist.github.com/hellerbarde/2843375"
+              "type": "text",
+              "text": "Latency numbers every programmer should know - 2"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Designs, lessons, and advice from building large distributed systems",
-              "href": "http://www.cs.cornell.edu/projects/ladis2009/talks/dean-keynote-ladis2009.pdf"
+              "type": "text",
+              "text": "Designs, lessons, and advice from building large distributed systems"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Software Engineering Advice from Building Large-Scale Distributed Systems",
-              "href": "https://static.googleusercontent.com/media/research.google.com/en//people/jeff/stanford-295-talk.pdf"
+              "type": "text",
+              "text": "Software Engineering Advice from Building Large-Scale Distributed Systems"
             }
           ]
         ]
@@ -217,9 +202,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "youtube.com",
-                "href": "https://www.youtube.com/watch?v=PE4gwstWhmc"
+                "type": "text",
+                "text": "youtube.com"
               }
             ]
           ],
@@ -232,24 +216,20 @@
             ],
             [
               {
-                "type": "link",
-                "text": "queue.acm.org",
-                "href": "http://queue.acm.org/detail.cfm?id=988407"
+                "type": "text",
+                "text": "queue.acm.org"
               },
               {
-                "type": "link",
-                "text": "stackexchange.com",
-                "href": "http://programmers.stackexchange.com/questions/38324/interview-question-how-would-you-implement-google-search"
+                "type": "text",
+                "text": "stackexchange.com"
               },
               {
-                "type": "link",
-                "text": "ardendertat.com",
-                "href": "http://www.ardendertat.com/2012/01/11/implementing-search-engines/"
+                "type": "text",
+                "text": "ardendertat.com"
               },
               {
-                "type": "link",
-                "text": "stanford.edu",
-                "href": "http://infolab.stanford.edu/~backrub/google.html"
+                "type": "text",
+                "text": "stanford.edu"
               }
             ]
           ],
@@ -262,9 +242,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "quora.com",
-                "href": "https://www.quora.com/How-can-I-build-a-web-crawler-from-scratch"
+                "type": "text",
+                "text": "quora.com"
               }
             ]
           ],
@@ -277,14 +256,12 @@
             ],
             [
               {
-                "type": "link",
-                "text": "code.google.com",
-                "href": "https://code.google.com/p/google-mobwrite/"
+                "type": "text",
+                "text": "code.google.com"
               },
               {
-                "type": "link",
-                "text": "neil.fraser.name",
-                "href": "https://neil.fraser.name/writing/sync/"
+                "type": "text",
+                "text": "neil.fraser.name"
               }
             ]
           ],
@@ -297,14 +274,12 @@
             ],
             [
               {
-                "type": "link",
-                "text": "codecapsule.com",
-                "href": "http://codecapsule.com/2012/11/07/ikvs-implementing-a-key-value-store-table-of-contents/"
+                "type": "text",
+                "text": "codecapsule.com"
               },
               {
-                "type": "link",
-                "text": "allthingsdistributed.com",
-                "href": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf"
+                "type": "text",
+                "text": "allthingsdistributed.com"
               }
             ]
           ],
@@ -317,9 +292,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "slideshare.net",
-                "href": "http://www.slideshare.net/oemebamo/introduction-to-memcached"
+                "type": "text",
+                "text": "slideshare.net"
               }
             ]
           ],
@@ -332,14 +306,12 @@
             ],
             [
               {
-                "type": "link",
-                "text": "hulu.com",
-                "href": "https://web.archive.org/web/20170406065247/http://tech.hulu.com/blog/2011/09/19/recommendation-system.html"
+                "type": "text",
+                "text": "hulu.com"
               },
               {
-                "type": "link",
-                "text": "ijcai13.org",
-                "href": "http://ijcai13.org/files/tutorial_slides/td3.pdf"
+                "type": "text",
+                "text": "ijcai13.org"
               }
             ]
           ],
@@ -352,9 +324,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "n00tc0d3r.blogspot.com",
-                "href": "http://n00tc0d3r.blogspot.com/"
+                "type": "text",
+                "text": "n00tc0d3r.blogspot.com"
               }
             ]
           ],
@@ -367,9 +338,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "highscalability.com",
-                "href": "http://highscalability.com/blog/2014/2/26/the-whatsapp-architecture-facebook-bought-for-19-billion.html"
+                "type": "text",
+                "text": "highscalability.com"
               }
             ]
           ],
@@ -382,14 +352,12 @@
             ],
             [
               {
-                "type": "link",
-                "text": "highscalability.com",
-                "href": "http://highscalability.com/flickr-architecture"
+                "type": "text",
+                "text": "highscalability.com"
               },
               {
-                "type": "link",
-                "text": "highscalability.com",
-                "href": "http://highscalability.com/blog/2011/12/6/instagram-architecture-14-million-users-terabytes-of-photos.html"
+                "type": "text",
+                "text": "highscalability.com"
               }
             ]
           ],
@@ -402,19 +370,16 @@
             ],
             [
               {
-                "type": "link",
-                "text": "quora.com",
-                "href": "http://www.quora.com/What-are-best-practices-for-building-something-like-a-News-Feed"
+                "type": "text",
+                "text": "quora.com"
               },
               {
-                "type": "link",
-                "text": "quora.com",
-                "href": "http://www.quora.com/Activity-Streams/What-are-the-scaling-issues-to-keep-in-mind-while-developing-a-social-network-feed"
+                "type": "text",
+                "text": "quora.com"
               },
               {
-                "type": "link",
-                "text": "slideshare.net",
-                "href": "http://www.slideshare.net/danmckinley/etsy-activity-feeds-architecture"
+                "type": "text",
+                "text": "slideshare.net"
               }
             ]
           ],
@@ -427,14 +392,12 @@
             ],
             [
               {
-                "type": "link",
-                "text": "facebook.com",
-                "href": "https://www.facebook.com/note.php?note_id=10150468255628920"
+                "type": "text",
+                "text": "facebook.com"
               },
               {
-                "type": "link",
-                "text": "highscalability.com",
-                "href": "http://highscalability.com/blog/2012/1/23/facebook-timeline-brought-to-you-by-the-power-of-denormaliza.html"
+                "type": "text",
+                "text": "highscalability.com"
               }
             ]
           ],
@@ -447,14 +410,12 @@
             ],
             [
               {
-                "type": "link",
-                "text": "erlang-factory.com",
-                "href": "http://www.erlang-factory.com/upload/presentations/31/EugeneLetuchy-ErlangatFacebook.pdf"
+                "type": "text",
+                "text": "erlang-factory.com"
               },
               {
-                "type": "link",
-                "text": "facebook.com",
-                "href": "https://www.facebook.com/note.php?note_id=14218138919&id=9445547199&index=0"
+                "type": "text",
+                "text": "facebook.com"
               }
             ]
           ],
@@ -467,19 +428,16 @@
             ],
             [
               {
-                "type": "link",
-                "text": "facebook.com",
-                "href": "https://www.facebook.com/notes/facebook-engineering/under-the-hood-building-out-the-infrastructure-for-graph-search/10151347573598920"
+                "type": "text",
+                "text": "facebook.com"
               },
               {
-                "type": "link",
-                "text": "facebook.com",
-                "href": "https://www.facebook.com/notes/facebook-engineering/under-the-hood-indexing-and-ranking-in-graph-search/10151361720763920"
+                "type": "text",
+                "text": "facebook.com"
               },
               {
-                "type": "link",
-                "text": "facebook.com",
-                "href": "https://www.facebook.com/notes/facebook-engineering/under-the-hood-the-natural-language-interface-of-graph-search/10151432733048920"
+                "type": "text",
+                "text": "facebook.com"
               }
             ]
           ],
@@ -492,9 +450,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "figshare.com",
-                "href": "https://figshare.com/articles/Globally_distributed_content_delivery/6605972"
+                "type": "text",
+                "text": "figshare.com"
               }
             ]
           ],
@@ -507,14 +464,12 @@
             ],
             [
               {
-                "type": "link",
-                "text": "michael-noll.com",
-                "href": "http://www.michael-noll.com/blog/2013/01/18/implementing-real-time-trending-topics-in-storm/"
+                "type": "text",
+                "text": "michael-noll.com"
               },
               {
-                "type": "link",
-                "text": "snikolov .wordpress.com",
-                "href": "http://snikolov.wordpress.com/2012/11/14/early-detection-of-twitter-trends/"
+                "type": "text",
+                "text": "snikolov .wordpress.com"
               }
             ]
           ],
@@ -527,14 +482,12 @@
             ],
             [
               {
-                "type": "link",
-                "text": "blog.twitter.com",
-                "href": "https://blog.twitter.com/2010/announcing-snowflake"
+                "type": "text",
+                "text": "blog.twitter.com"
               },
               {
-                "type": "link",
-                "text": "github.com",
-                "href": "https://github.com/twitter/snowflake/"
+                "type": "text",
+                "text": "github.com"
               }
             ]
           ],
@@ -547,14 +500,12 @@
             ],
             [
               {
-                "type": "link",
-                "text": "cs.ucsb.edu",
-                "href": "https://www.cs.ucsb.edu/sites/default/files/documents/2005-23.pdf"
+                "type": "text",
+                "text": "cs.ucsb.edu"
               },
               {
-                "type": "link",
-                "text": "wpi.edu",
-                "href": "http://davis.wpi.edu/xmdv/docs/EDBT11-diyang.pdf"
+                "type": "text",
+                "text": "wpi.edu"
               }
             ]
           ],
@@ -567,9 +518,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "highscalability.com",
-                "href": "http://highscalability.com/blog/2009/8/24/how-google-serves-data-from-multiple-datacenters.html"
+                "type": "text",
+                "text": "highscalability.com"
               }
             ]
           ],
@@ -582,14 +532,12 @@
             ],
             [
               {
-                "type": "link",
-                "text": "indieflashblog.com",
-                "href": "https://web.archive.org/web/20180929181117/http://www.indieflashblog.com/how-to-create-an-asynchronous-multiplayer-game.html"
+                "type": "text",
+                "text": "indieflashblog.com"
               },
               {
-                "type": "link",
-                "text": "buildnewgames.com",
-                "href": "http://buildnewgames.com/real-time-multiplayer/"
+                "type": "text",
+                "text": "buildnewgames.com"
               }
             ]
           ],
@@ -602,14 +550,12 @@
             ],
             [
               {
-                "type": "link",
-                "text": "stuffwithstuff.com",
-                "href": "http://journal.stuffwithstuff.com/2013/12/08/babys-first-garbage-collector/"
+                "type": "text",
+                "text": "stuffwithstuff.com"
               },
               {
-                "type": "link",
-                "text": "washington.edu",
-                "href": "http://courses.cs.washington.edu/courses/csep521/07wi/prj/rick.pdf"
+                "type": "text",
+                "text": "washington.edu"
               }
             ]
           ],
@@ -622,9 +568,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "https://stripe.com/blog/",
-                "href": "https://stripe.com/blog/rate-limiters"
+                "type": "text",
+                "text": "https://stripe.com/blog/"
               }
             ]
           ],
@@ -637,19 +582,16 @@
             ],
             [
               {
-                "type": "link",
-                "text": "Jane Street",
-                "href": "https://youtu.be/b1e4t2k2KJY"
+                "type": "text",
+                "text": "Jane Street"
               },
               {
-                "type": "link",
-                "text": "Golang Implementation",
-                "href": "https://around25.com/blog/building-a-trading-engine-for-a-crypto-exchange/"
+                "type": "text",
+                "text": "Golang Implementation"
               },
               {
-                "type": "link",
-                "text": "Go Implementation",
-                "href": "http://bhomnick.net/building-a-simple-limit-order-in-go/"
+                "type": "text",
+                "text": "Go Implementation"
               }
             ]
           ],
@@ -662,9 +604,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "Contribute",
-                "href": "#contributing"
+                "type": "text",
+                "text": "Contribute"
               }
             ]
           ]
@@ -690,7 +631,7 @@
         "content": [
           {
             "type": "text",
-            "text": "   Source: Twitter timelines at scale "
+            "text": "@@PRIMER-FIGURE:fig-28"
           }
         ]
       },
@@ -764,14 +705,13 @@
               },
               {
                 "type": "text",
-                "text": " - Distributed data processing from Google"
+                "text": "- Distributed data processing from Google"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "research.google.com",
-                "href": "http://static.googleusercontent.com/media/research.google.com/zh-CN/us/archive/mapreduce-osdi04.pdf"
+                "type": "text",
+                "text": "research.google.com"
               }
             ]
           ],
@@ -789,14 +729,13 @@
               },
               {
                 "type": "text",
-                "text": " - Distributed data processing from Databricks"
+                "text": "- Distributed data processing from Databricks"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "slideshare.net",
-                "href": "http://www.slideshare.net/AGrishchenko/apache-spark-architecture"
+                "type": "text",
+                "text": "slideshare.net"
               }
             ]
           ],
@@ -814,14 +753,13 @@
               },
               {
                 "type": "text",
-                "text": " - Distributed data processing from Twitter"
+                "text": "- Distributed data processing from Twitter"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "slideshare.net",
-                "href": "http://www.slideshare.net/previa/storm-16094009"
+                "type": "text",
+                "text": "slideshare.net"
               }
             ]
           ],
@@ -840,14 +778,13 @@
               },
               {
                 "type": "text",
-                "text": " - Distributed column-oriented database from Google"
+                "text": "- Distributed column-oriented database from Google"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "harvard.edu",
-                "href": "http://www.read.seas.harvard.edu/~kohler/class/cs239-w08/chang06bigtable.pdf"
+                "type": "text",
+                "text": "harvard.edu"
               }
             ]
           ],
@@ -865,14 +802,13 @@
               },
               {
                 "type": "text",
-                "text": " - Open source implementation of Bigtable"
+                "text": "- Open source implementation of Bigtable"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "slideshare.net",
-                "href": "http://www.slideshare.net/alexbaranau/intro-to-hbase"
+                "type": "text",
+                "text": "slideshare.net"
               }
             ]
           ],
@@ -890,14 +826,13 @@
               },
               {
                 "type": "text",
-                "text": " - Distributed column-oriented database from Facebook"
+                "text": "- Distributed column-oriented database from Facebook"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "slideshare.net",
-                "href": "http://www.slideshare.net/planetcassandra/cassandra-introduction-features-30103666"
+                "type": "text",
+                "text": "slideshare.net"
               }
             ]
           ],
@@ -915,14 +850,13 @@
               },
               {
                 "type": "text",
-                "text": " - Document-oriented database from Amazon"
+                "text": "- Document-oriented database from Amazon"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "harvard.edu",
-                "href": "http://www.read.seas.harvard.edu/~kohler/class/cs239-w08/decandia07dynamo.pdf"
+                "type": "text",
+                "text": "harvard.edu"
               }
             ]
           ],
@@ -940,14 +874,13 @@
               },
               {
                 "type": "text",
-                "text": " - Document-oriented database"
+                "text": "- Document-oriented database"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "slideshare.net",
-                "href": "http://www.slideshare.net/mdirolf/introduction-to-mongodb"
+                "type": "text",
+                "text": "slideshare.net"
               }
             ]
           ],
@@ -965,14 +898,13 @@
               },
               {
                 "type": "text",
-                "text": " - Globally-distributed database from Google"
+                "text": "- Globally-distributed database from Google"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "research.google.com",
-                "href": "http://research.google.com/archive/spanner-osdi2012.pdf"
+                "type": "text",
+                "text": "research.google.com"
               }
             ]
           ],
@@ -990,14 +922,13 @@
               },
               {
                 "type": "text",
-                "text": " - Distributed memory caching system"
+                "text": "- Distributed memory caching system"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "slideshare.net",
-                "href": "http://www.slideshare.net/oemebamo/introduction-to-memcached"
+                "type": "text",
+                "text": "slideshare.net"
               }
             ]
           ],
@@ -1015,14 +946,13 @@
               },
               {
                 "type": "text",
-                "text": " - Distributed memory caching system with persistence and value types"
+                "text": "- Distributed memory caching system with persistence and value types"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "slideshare.net",
-                "href": "http://www.slideshare.net/dvirsky/introduction-to-redis"
+                "type": "text",
+                "text": "slideshare.net"
               }
             ]
           ],
@@ -1041,14 +971,13 @@
               },
               {
                 "type": "text",
-                "text": " - Distributed file system"
+                "text": "- Distributed file system"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "research.google.com",
-                "href": "http://static.googleusercontent.com/media/research.google.com/zh-CN/us/archive/gfs-sosp2003.pdf"
+                "type": "text",
+                "text": "research.google.com"
               }
             ]
           ],
@@ -1066,14 +995,13 @@
               },
               {
                 "type": "text",
-                "text": " - Open source implementation of GFS"
+                "text": "- Open source implementation of GFS"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "apache.org",
-                "href": "http://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html"
+                "type": "text",
+                "text": "apache.org"
               }
             ]
           ],
@@ -1092,14 +1020,13 @@
               },
               {
                 "type": "text",
-                "text": " - Lock service for loosely-coupled distributed systems from Google"
+                "text": "- Lock service for loosely-coupled distributed systems from Google"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "research.google.com",
-                "href": "http://static.googleusercontent.com/external_content/untrusted_dlcp/research.google.com/en/us/archive/chubby-osdi06.pdf"
+                "type": "text",
+                "text": "research.google.com"
               }
             ]
           ],
@@ -1117,14 +1044,13 @@
               },
               {
                 "type": "text",
-                "text": " - Distributed systems tracing infrastructure"
+                "text": "- Distributed systems tracing infrastructure"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "research.google.com",
-                "href": "http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36356.pdf"
+                "type": "text",
+                "text": "research.google.com"
               }
             ]
           ],
@@ -1142,14 +1068,13 @@
               },
               {
                 "type": "text",
-                "text": " - Pub/sub message queue from LinkedIn"
+                "text": "- Pub/sub message queue from LinkedIn"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "slideshare.net",
-                "href": "http://www.slideshare.net/mumrah/kafka-talk-tri-hug"
+                "type": "text",
+                "text": "slideshare.net"
               }
             ]
           ],
@@ -1167,14 +1092,13 @@
               },
               {
                 "type": "text",
-                "text": " - Centralized infrastructure and services enabling synchronization"
+                "text": "- Centralized infrastructure and services enabling synchronization"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "slideshare.net",
-                "href": "http://www.slideshare.net/sauravhaloi/introduction-to-apache-zookeeper"
+                "type": "text",
+                "text": "slideshare.net"
               }
             ]
           ],
@@ -1188,9 +1112,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "Contribute",
-                "href": "#contributing"
+                "type": "text",
+                "text": "Contribute"
               }
             ]
           ]
@@ -1228,9 +1151,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "Amazon architecture",
-                "href": "http://highscalability.com/amazon-architecture"
+                "type": "text",
+                "text": "Amazon architecture"
               }
             ]
           ],
@@ -1243,9 +1165,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "Producing 1,500 hours of audio every day",
-                "href": "http://highscalability.com/blog/2012/7/16/cinchcast-architecture-producing-1500-hours-of-audio-every-d.html"
+                "type": "text",
+                "text": "Producing 1,500 hours of audio every day"
               }
             ]
           ],
@@ -1258,9 +1179,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "Realtime datamining At 120,000 tweets per second",
-                "href": "http://highscalability.com/blog/2011/11/29/datasift-architecture-realtime-datamining-at-120000-tweets-p.html"
+                "type": "text",
+                "text": "Realtime datamining At 120,000 tweets per second"
               }
             ]
           ],
@@ -1273,9 +1193,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "How we've scaled Dropbox",
-                "href": "https://www.youtube.com/watch?v=PE4gwstWhmc"
+                "type": "text",
+                "text": "How we've scaled Dropbox"
               }
             ]
           ],
@@ -1288,9 +1207,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "Operating At 100,000 duh nuh nuhs per second",
-                "href": "http://highscalability.com/blog/2013/11/4/espns-architecture-at-scale-operating-at-100000-duh-nuh-nuhs.html"
+                "type": "text",
+                "text": "Operating At 100,000 duh nuh nuhs per second"
               }
             ]
           ],
@@ -1303,9 +1221,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "Google architecture",
-                "href": "http://highscalability.com/google-architecture"
+                "type": "text",
+                "text": "Google architecture"
               }
             ]
           ],
@@ -1318,14 +1235,12 @@
             ],
             [
               {
-                "type": "link",
-                "text": "14 million users, terabytes of photos",
-                "href": "http://highscalability.com/blog/2011/12/6/instagram-architecture-14-million-users-terabytes-of-photos.html"
+                "type": "text",
+                "text": "14 million users, terabytes of photos"
               },
               {
-                "type": "link",
-                "text": "What powers Instagram",
-                "href": "http://instagram-engineering.tumblr.com/post/13649370142/what-powers-instagram-hundreds-of-instances"
+                "type": "text",
+                "text": "What powers Instagram"
               }
             ]
           ],
@@ -1338,9 +1253,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "Justin.Tv's live video broadcasting architecture",
-                "href": "http://highscalability.com/blog/2010/3/16/justintvs-live-video-broadcasting-architecture.html"
+                "type": "text",
+                "text": "Justin.Tv's live video broadcasting architecture"
               }
             ]
           ],
@@ -1353,24 +1267,20 @@
             ],
             [
               {
-                "type": "link",
-                "text": "Scaling memcached at Facebook",
-                "href": "https://cs.uwaterloo.ca/~brecht/courses/854-Emerging-2014/readings/key-value/fb-memcached-nsdi-2013.pdf"
+                "type": "text",
+                "text": "Scaling memcached at Facebook"
               },
               {
-                "type": "link",
-                "text": "TAO: Facebook’s distributed data store for the social graph",
-                "href": "https://cs.uwaterloo.ca/~brecht/courses/854-Emerging-2014/readings/data-store/tao-facebook-distributed-datastore-atc-2013.pdf"
+                "type": "text",
+                "text": "TAO: Facebook’s distributed data store for the social graph"
               },
               {
-                "type": "link",
-                "text": "Facebook’s photo storage",
-                "href": "https://www.usenix.org/legacy/event/osdi10/tech/full_papers/Beaver.pdf"
+                "type": "text",
+                "text": "Facebook’s photo storage"
               },
               {
-                "type": "link",
-                "text": "How Facebook Live Streams To 800,000 Simultaneous Viewers",
-                "href": "http://highscalability.com/blog/2016/6/27/how-facebook-live-streams-to-800000-simultaneous-viewers.html"
+                "type": "text",
+                "text": "How Facebook Live Streams To 800,000 Simultaneous Viewers"
               }
             ]
           ],
@@ -1383,9 +1293,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "Flickr architecture",
-                "href": "http://highscalability.com/flickr-architecture"
+                "type": "text",
+                "text": "Flickr architecture"
               }
             ]
           ],
@@ -1398,9 +1307,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "From 0 to one million users in 6 weeks",
-                "href": "http://highscalability.com/blog/2013/6/18/scaling-mailbox-from-0-to-one-million-users-in-6-weeks-and-1.html"
+                "type": "text",
+                "text": "From 0 to one million users in 6 weeks"
               }
             ]
           ],
@@ -1413,14 +1321,12 @@
             ],
             [
               {
-                "type": "link",
-                "text": "A 360 Degree View Of The Entire Netflix Stack",
-                "href": "http://highscalability.com/blog/2015/11/9/a-360-degree-view-of-the-entire-netflix-stack.html"
+                "type": "text",
+                "text": "A 360 Degree View Of The Entire Netflix Stack"
               },
               {
-                "type": "link",
-                "text": "Netflix: What Happens When You Press Play?",
-                "href": "http://highscalability.com/blog/2017/12/11/netflix-what-happens-when-you-press-play.html"
+                "type": "text",
+                "text": "Netflix: What Happens When You Press Play?"
               }
             ]
           ],
@@ -1433,14 +1339,12 @@
             ],
             [
               {
-                "type": "link",
-                "text": "From 0 To 10s of billions of page views a month",
-                "href": "http://highscalability.com/blog/2013/4/15/scaling-pinterest-from-0-to-10s-of-billions-of-page-views-a.html"
+                "type": "text",
+                "text": "From 0 To 10s of billions of page views a month"
               },
               {
-                "type": "link",
-                "text": "18 million visitors, 10x growth, 12 employees",
-                "href": "http://highscalability.com/blog/2012/5/21/pinterest-architecture-update-18-million-visitors-10x-growth.html"
+                "type": "text",
+                "text": "18 million visitors, 10x growth, 12 employees"
               }
             ]
           ],
@@ -1453,9 +1357,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "50 million monthly users and growing",
-                "href": "http://highscalability.com/blog/2010/9/21/playfishs-social-gaming-architecture-50-million-monthly-user.html"
+                "type": "text",
+                "text": "50 million monthly users and growing"
               }
             ]
           ],
@@ -1468,9 +1371,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "PlentyOfFish architecture",
-                "href": "http://highscalability.com/plentyoffish-architecture"
+                "type": "text",
+                "text": "PlentyOfFish architecture"
               }
             ]
           ],
@@ -1483,9 +1385,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "How they handle 1.3 billion transactions a day",
-                "href": "http://highscalability.com/blog/2013/9/23/salesforce-architecture-how-they-handle-13-billion-transacti.html"
+                "type": "text",
+                "text": "How they handle 1.3 billion transactions a day"
               }
             ]
           ],
@@ -1498,9 +1399,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "Stack Overflow architecture",
-                "href": "http://highscalability.com/blog/2009/8/5/stack-overflow-architecture.html"
+                "type": "text",
+                "text": "Stack Overflow architecture"
               }
             ]
           ],
@@ -1513,9 +1413,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "40M visitors, 200M dynamic page views, 30TB data",
-                "href": "http://highscalability.com/blog/2011/6/27/tripadvisor-architecture-40m-visitors-200m-dynamic-page-view.html"
+                "type": "text",
+                "text": "40M visitors, 200M dynamic page views, 30TB data"
               }
             ]
           ],
@@ -1528,9 +1427,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "15 billion page views a month",
-                "href": "http://highscalability.com/blog/2012/2/13/tumblr-architecture-15-billion-page-views-a-month-and-harder.html"
+                "type": "text",
+                "text": "15 billion page views a month"
               }
             ]
           ],
@@ -1543,39 +1441,32 @@
             ],
             [
               {
-                "type": "link",
-                "text": "Making Twitter 10000 percent faster",
-                "href": "http://highscalability.com/scaling-twitter-making-twitter-10000-percent-faster"
+                "type": "text",
+                "text": "Making Twitter 10000 percent faster"
               },
               {
-                "type": "link",
-                "text": "Storing 250 million tweets a day using MySQL",
-                "href": "http://highscalability.com/blog/2011/12/19/how-twitter-stores-250-million-tweets-a-day-using-mysql.html"
+                "type": "text",
+                "text": "Storing 250 million tweets a day using MySQL"
               },
               {
-                "type": "link",
-                "text": "150M active users, 300K QPS, a 22 MB/S firehose",
-                "href": "http://highscalability.com/blog/2013/7/8/the-architecture-twitter-uses-to-deal-with-150m-active-users.html"
+                "type": "text",
+                "text": "150M active users, 300K QPS, a 22 MB/S firehose"
               },
               {
-                "type": "link",
-                "text": "Timelines at scale",
-                "href": "https://www.infoq.com/presentations/Twitter-Timeline-Scalability"
+                "type": "text",
+                "text": "Timelines at scale"
               },
               {
-                "type": "link",
-                "text": "Big and small data at Twitter",
-                "href": "https://www.youtube.com/watch?v=5cKTP36HVgI"
+                "type": "text",
+                "text": "Big and small data at Twitter"
               },
               {
-                "type": "link",
-                "text": "Operations at Twitter: scaling beyond 100 million users",
-                "href": "https://www.youtube.com/watch?v=z8LU0Cj6BOU"
+                "type": "text",
+                "text": "Operations at Twitter: scaling beyond 100 million users"
               },
               {
-                "type": "link",
-                "text": "How Twitter Handles 3,000 Images Per Second",
-                "href": "http://highscalability.com/blog/2016/4/20/how-twitter-handles-3000-images-per-second.html"
+                "type": "text",
+                "text": "How Twitter Handles 3,000 Images Per Second"
               }
             ]
           ],
@@ -1588,14 +1479,12 @@
             ],
             [
               {
-                "type": "link",
-                "text": "How Uber scales their real-time market platform",
-                "href": "http://highscalability.com/blog/2015/9/14/how-uber-scales-their-real-time-market-platform.html"
+                "type": "text",
+                "text": "How Uber scales their real-time market platform"
               },
               {
-                "type": "link",
-                "text": "Lessons Learned From Scaling Uber To 2000 Engineers, 1000 Services, And 8000 Git Repositories",
-                "href": "http://highscalability.com/blog/2016/10/12/lessons-learned-from-scaling-uber-to-2000-engineers-1000-ser.html"
+                "type": "text",
+                "text": "Lessons Learned From Scaling Uber To 2000 Engineers, 1000 Services, And 8000 Git Repositories"
               }
             ]
           ],
@@ -1608,9 +1497,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "The WhatsApp architecture Facebook bought for $19 billion",
-                "href": "http://highscalability.com/blog/2014/2/26/the-whatsapp-architecture-facebook-bought-for-19-billion.html"
+                "type": "text",
+                "text": "The WhatsApp architecture Facebook bought for $19 billion"
               }
             ]
           ],
@@ -1623,14 +1511,12 @@
             ],
             [
               {
-                "type": "link",
-                "text": "YouTube scalability",
-                "href": "https://www.youtube.com/watch?v=w5WVu624fY8"
+                "type": "text",
+                "text": "YouTube scalability"
               },
               {
-                "type": "link",
-                "text": "YouTube architecture",
-                "href": "http://highscalability.com/youtube-architecture"
+                "type": "text",
+                "text": "YouTube architecture"
               }
             ]
           ]
@@ -1647,7 +1533,7 @@
         "content": [
           {
             "type": "text",
-            "text": "Architectures for companies you are interviewing with.  Questions you encounter might be from the same domain."
+            "text": "Architectures for companies you are interviewing with. Questions you encounter might be from the same domain."
           }
         ]
       },
@@ -1657,282 +1543,242 @@
         "items": [
           [
             {
-              "type": "link",
-              "text": "Airbnb Engineering",
-              "href": "http://nerds.airbnb.com/"
+              "type": "text",
+              "text": "Airbnb Engineering"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Atlassian Developers",
-              "href": "https://developer.atlassian.com/blog/"
+              "type": "text",
+              "text": "Atlassian Developers"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "AWS Blog",
-              "href": "https://aws.amazon.com/blogs/aws/"
+              "type": "text",
+              "text": "AWS Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Bitly Engineering Blog",
-              "href": "http://word.bitly.com/"
+              "type": "text",
+              "text": "Bitly Engineering Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Box Blogs",
-              "href": "https://blog.box.com/blog/category/engineering"
+              "type": "text",
+              "text": "Box Blogs"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Cloudera Developer Blog",
-              "href": "http://blog.cloudera.com/"
+              "type": "text",
+              "text": "Cloudera Developer Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Dropbox Tech Blog",
-              "href": "https://tech.dropbox.com/"
+              "type": "text",
+              "text": "Dropbox Tech Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Engineering at Quora",
-              "href": "https://www.quora.com/q/quoraengineering"
+              "type": "text",
+              "text": "Engineering at Quora"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Ebay Tech Blog",
-              "href": "http://www.ebaytechblog.com/"
+              "type": "text",
+              "text": "Ebay Tech Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Evernote Tech Blog",
-              "href": "https://blog.evernote.com/tech/"
+              "type": "text",
+              "text": "Evernote Tech Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Etsy Code as Craft",
-              "href": "http://codeascraft.com/"
+              "type": "text",
+              "text": "Etsy Code as Craft"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Facebook Engineering",
-              "href": "https://www.facebook.com/Engineering"
+              "type": "text",
+              "text": "Facebook Engineering"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Flickr Code",
-              "href": "http://code.flickr.net/"
+              "type": "text",
+              "text": "Flickr Code"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Foursquare Engineering Blog",
-              "href": "http://engineering.foursquare.com/"
+              "type": "text",
+              "text": "Foursquare Engineering Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "GitHub Engineering Blog",
-              "href": "https://github.blog/category/engineering"
+              "type": "text",
+              "text": "GitHub Engineering Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Google Research Blog",
-              "href": "http://googleresearch.blogspot.com/"
+              "type": "text",
+              "text": "Google Research Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Groupon Engineering Blog",
-              "href": "https://engineering.groupon.com/"
+              "type": "text",
+              "text": "Groupon Engineering Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Heroku Engineering Blog",
-              "href": "https://engineering.heroku.com/"
+              "type": "text",
+              "text": "Heroku Engineering Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Hubspot Engineering Blog",
-              "href": "http://product.hubspot.com/blog/topic/engineering"
+              "type": "text",
+              "text": "Hubspot Engineering Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "High Scalability",
-              "href": "http://highscalability.com/"
+              "type": "text",
+              "text": "High Scalability"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Instagram Engineering",
-              "href": "http://instagram-engineering.tumblr.com/"
+              "type": "text",
+              "text": "Instagram Engineering"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Intel Software Blog",
-              "href": "https://software.intel.com/en-us/blogs/"
+              "type": "text",
+              "text": "Intel Software Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Jane Street Tech Blog",
-              "href": "https://blogs.janestreet.com/category/ocaml/"
+              "type": "text",
+              "text": "Jane Street Tech Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "LinkedIn Engineering",
-              "href": "http://engineering.linkedin.com/blog"
+              "type": "text",
+              "text": "LinkedIn Engineering"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Microsoft Engineering",
-              "href": "https://engineering.microsoft.com/"
+              "type": "text",
+              "text": "Microsoft Engineering"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Microsoft Python Engineering",
-              "href": "https://blogs.msdn.microsoft.com/pythonengineering/"
+              "type": "text",
+              "text": "Microsoft Python Engineering"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Netflix Tech Blog",
-              "href": "http://techblog.netflix.com/"
+              "type": "text",
+              "text": "Netflix Tech Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Paypal Developer Blog",
-              "href": "https://developer.paypal.com/community/blog/"
+              "type": "text",
+              "text": "Paypal Developer Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Pinterest Engineering Blog",
-              "href": "https://medium.com/@Pinterest_Engineering"
+              "type": "text",
+              "text": "Pinterest Engineering Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Reddit Blog",
-              "href": "http://www.redditblog.com/"
+              "type": "text",
+              "text": "Reddit Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Salesforce Engineering Blog",
-              "href": "https://developer.salesforce.com/blogs/engineering/"
+              "type": "text",
+              "text": "Salesforce Engineering Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Slack Engineering Blog",
-              "href": "https://slack.engineering/"
+              "type": "text",
+              "text": "Slack Engineering Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Spotify Labs",
-              "href": "https://labs.spotify.com/"
+              "type": "text",
+              "text": "Spotify Labs"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Stripe Engineering Blog",
-              "href": "https://stripe.com/blog/engineering"
+              "type": "text",
+              "text": "Stripe Engineering Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Twilio Engineering Blog",
-              "href": "http://www.twilio.com/engineering"
+              "type": "text",
+              "text": "Twilio Engineering Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Twitter Engineering",
-              "href": "https://blog.twitter.com/engineering/"
+              "type": "text",
+              "text": "Twitter Engineering"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Uber Engineering Blog",
-              "href": "http://eng.uber.com/"
+              "type": "text",
+              "text": "Uber Engineering Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Yahoo Engineering Blog",
-              "href": "http://yahooeng.tumblr.com/"
+              "type": "text",
+              "text": "Yahoo Engineering Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Yelp Engineering Blog",
-              "href": "http://engineeringblog.yelp.com/"
+              "type": "text",
+              "text": "Yelp Engineering Blog"
             }
           ],
           [
             {
-              "type": "link",
-              "text": "Zynga Engineering Blog",
-              "href": "https://www.zynga.com/blogs/engineering"
+              "type": "text",
+              "text": "Zynga Engineering Blog"
             }
           ]
         ]
@@ -1948,7 +1794,7 @@
         "content": [
           {
             "type": "text",
-            "text": "Looking to add a blog?  To avoid duplicating work, consider adding your company blog to the following repo:"
+            "text": "Looking to add a blog? To avoid duplicating work, consider adding your company blog to the following repo:"
           }
         ]
       },
@@ -1958,9 +1804,8 @@
         "items": [
           [
             {
-              "type": "link",
-              "text": "kilimchoi/engineering-blogs",
-              "href": "https://github.com/kilimchoi/engineering-blogs"
+              "type": "text",
+              "text": "kilimchoi/engineering-blogs"
             }
           ]
         ]

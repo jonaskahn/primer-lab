@@ -6,8 +6,19 @@
  */
 import { copyFileSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { basename, join, resolve } from 'node:path';
-import { parseMarkdown, slugify, splitSections } from './lib/markdown.mjs';
+import { blocksFor } from './lib/blocks.mjs';
+import { extractFigures, restoreFigures } from './lib/figures.mjs';
 import { readDeck } from './lib/anki.mjs';
+import {
+  attachCredit,
+  cleanText,
+  citation,
+  rewriteAnchor,
+  takeCredit,
+  videoId,
+} from './lib/content-transform.mjs';
+import { CHAPTERS, VIDEO_NOTES, BLOCK_BOUNDARIES } from './path.data.mjs';
+import { parseMarkdown, slugify, splitSections } from './lib/markdown.mjs';
 
 const repo = resolve(process.argv[2] ?? '..');
 const project = resolve(process.argv[3] ?? '.');
@@ -25,10 +36,10 @@ mkdirSync(dataDir, { recursive: true });
 mkdirSync(imageDir, { recursive: true });
 
 const PRIMER = 'https://github.com/donnemartin/system-design-primer';
-const readme = read(join(repo, 'README.md'));
+const readmeSource = read(join(repo, 'README.md'));
+const withFigures = extractFigures(readmeSource);
+const readme = withFigures.source;
 
-// Copy every image referenced in the English README and in the worked solutions. Images are
-// addressed by their original file name so the generated nodes need no rewrite table.
 const referenced = new Set([...readme.matchAll(/images\/([\w-]+\.(?:png|jpg))/g)].map((m) => m[1]));
 const solutionFiles = readdirSync(join(repo, 'solutions', 'system_design'), { withFileTypes: true })
   .filter((entry) => entry.isDirectory())
@@ -51,13 +62,15 @@ for (const file of referenced) {
   }
 }
 
-/** Rewrites source links to local routes where possible and keeps external links intact. */
-function rewriteHref(href) {
+function rewriteHref(href, anchors = true) {
   if (!href) return href;
-  if (/^https?:\/\//.test(href) && !href.startsWith(PRIMER)) return href;
   if (/^mailto:/.test(href)) return href;
   const [path, hash] = href.split('#');
-  if (hash && (!path || path.startsWith(PRIMER))) return `#/topics?section=${slugify(hash)}`;
+  if (hash && (!path || path.startsWith(PRIMER))) {
+    if (!anchors) return null;
+    const anchor = slugify(hash.replace(/^.*?system-design-primer#/, ''));
+    return rewriteAnchor(anchor) ?? '#/topics';
+  }
   if (path?.includes('solutions/system_design/')) {
     const folder = path.split('/').at(-2);
     if (solutionFiles.includes(folder)) return `#/questions?name=${folder}`;
@@ -66,61 +79,91 @@ function rewriteHref(href) {
   if (path?.startsWith('images/') || path?.endsWith('.png')) {
     return `primer/${basename(path)}`;
   }
-  if (path && !path.startsWith('#')) return '#/appendix';
+  if (path && !path.startsWith('#')) return null;
   return href;
 }
 
-function rewriteNodes(nodes) {
+function rewritePart(part, anchors = true) {
+  if (part.type === 'link') {
+    const href = rewriteHref(part.href, anchors);
+    if (!anchors) return citation(part.text);
+    return href ? { ...part, href } : citation(part.text);
+  }
+  if (part.type === 'image') return { ...part, src: `primer/${basename(part.src)}` };
+  if (part.type === 'text' || part.type === 'strong' || part.type === 'emphasis') {
+    return { ...part, text: cleanText(part.text) };
+  }
+  return part;
+}
+
+function rewriteAll(nodes, anchors = true) {
   return nodes.map((node) => {
     if (node.type === 'paragraph' || node.type === 'quote') {
-      return { ...node, content: node.content.map((part) => rewritePart(part)) };
+      return { ...node, content: node.content.map((part) => rewritePart(part, anchors)) };
     }
     if (node.type === 'list') {
       return {
         ...node,
-        items: node.items.map((items) => items.map((p) => rewritePart(p))),
+        items: node.items.map((items) => items.map((part) => rewritePart(part, anchors))),
       };
     }
     if (node.type === 'table') {
-      return { ...node, rows: node.rows.map((row) => row.map((p) => rewritePart(p))) };
+      return {
+        ...node,
+        rows: node.rows.map((row) =>
+          row.map((cell) => cell.map((part) => rewritePart(part, anchors))),
+        ),
+      };
     }
     if (node.type === 'image') return { ...node, src: `primer/${basename(node.src)}` };
     return node;
   });
 }
 
-function rewritePart(part) {
-  if (part.type === 'link') return { ...part, href: rewriteHref(part.href) };
-  if (part.type === 'image') return { ...part, src: `primer/${basename(part.src)}` };
-  return part;
+/** Restores figures, attaches their source credit and removes stranded credit paragraphs. */
+function prepareNodes(nodes, figures = withFigures.figures) {
+  const restored = restoreFigures(rewriteAll(nodes), figures);
+  const { nodes: withoutCredit, credit } = takeCredit(restored);
+  return attachCredit(withoutCredit, credit);
 }
 
 // ---------------------------------------------------------------------------
-// Topics: every section of the README from "System design topics: start here"
-// through "Security", plus the interview approach and the appendix.
+// Study guide: the top of the course, extracted from the source.
 // ---------------------------------------------------------------------------
 const allSections = splitSections(parseMarkdown(readme), 2);
+const studySection = allSections.find((section) => section.id === 'study-guide');
+const studyGuide = studySection
+  ? { id: 'study-guide', title: 'Study guide', nodes: prepareNodes(studySection.nodes) }
+  : null;
+
+// ---------------------------------------------------------------------------
+// Topics: every section from "start here" through "Security".
+// ---------------------------------------------------------------------------
 const topicStart = allSections.findIndex(
   (section) => section.id === 'system-design-topics-start-here',
 );
 const topicEnd = allSections.findIndex((section) => section.id === 'security');
 const topicSections = allSections.slice(topicStart, topicEnd + 1).map((section) => ({
   id: section.id,
-  title: section.title,
-  nodes: rewriteNodes(section.nodes, 'README.md'),
+  title: cleanText(section.title),
+  nodes: prepareNodes(section.nodes),
 }));
-const approach = allSections.find(
+const approachSection = allSections.find(
   (section) => section.id === 'how-to-approach-a-system-design-interview-question',
 );
-const topics = {
-  source: `${PRIMER}#index-of-system-design-topics`,
-  approach: rewriteNodes(approach?.nodes ?? [], 'README.md'),
-  sections: topicSections,
+const approach = {
+  id: 'approach',
+  title: 'How to approach a system design interview question',
+  nodes: prepareNodes(approachSection?.nodes ?? []),
 };
-write('topics.json', topics);
+write('topics.json', {
+  source: `${PRIMER}#index-of-system-design-topics`,
+  approach: approach.nodes,
+  sections: topicSections,
+});
 
 // ---------------------------------------------------------------------------
-// Worked system design questions, in the order used by the primer.
+// Worked system design questions. Figures are replaced by authored diagrams in the app.
 // ---------------------------------------------------------------------------
 const questionTable = allSections.find(
   (section) => section.id === 'system-design-interview-questions-with-solutions',
@@ -142,7 +185,6 @@ const questionTitles = {
   scaling_aws: 'Design a system that scales to millions of users on AWS',
 };
 
-/** The solution docs use Imgur URLs; each folder has the same images locally by ordinal. */
 function solutionImages(name) {
   const dir = join(repo, 'solutions', 'system_design', name);
   const files = readdirSync(dir)
@@ -166,7 +208,7 @@ const questions = questionOrder.map((name) => {
   let imageIndex = 0;
   const mapImages = (nodes) =>
     nodes.map((node) => {
-      const mapped = rewriteNodes([node], path)[0];
+      const mapped = rewriteAll([node], false)[0];
       if (node.type === 'paragraph' && node.content.some((part) => part.type === 'image')) {
         return {
           ...mapped,
@@ -187,9 +229,12 @@ const questions = questionOrder.map((name) => {
       .filter((section) => section.title)
       .map((section) => ({
         id: section.id,
-        title: section.title,
+        title: cleanText(section.title),
         nodes: mapImages(
-          section.nodes[0]?.type === 'heading' ? section.nodes.slice(1) : section.nodes,
+          prepareNodes(
+            section.nodes[0]?.type === 'heading' ? section.nodes.slice(1) : section.nodes,
+            new Map(),
+          ),
         ),
       })),
   };
@@ -219,16 +264,31 @@ const ood = oodNames.map(([folder, file, title]) => {
 write('ood.json', ood);
 
 // ---------------------------------------------------------------------------
-// Appendix: powers of two, latency table, extra questions, architectures, blogs.
+// Appendix: powers of two, latency table, extra questions and references.
 // ---------------------------------------------------------------------------
 const appendixStart = allSections.findIndex((section) => section.id === 'appendix');
 const appendixRoot = allSections[appendixStart];
 const appendix = splitSections(appendixRoot?.nodes ?? [], 3, 'appendix').map((section) => ({
   id: section.id,
-  title: section.title,
-  nodes: rewriteNodes(section.nodes, 'README.md'),
+  title: cleanText(section.title),
+  // Reference tables keep their titles as text; the footer is the only outbound link.
+  nodes: rewriteAll(section.nodes, false),
 }));
-write('appendix.json', appendix);
+write(
+  'appendix.json',
+  appendix.map((section) => ({
+    ...section,
+    nodes: section.nodes.filter(
+      (node) =>
+        !(
+          node.type === 'paragraph' &&
+          node.content.some(
+            (part) => part.type === 'image' && /^primer\/[0-9a-f]{32,}/.test(part.src),
+          )
+        ),
+    ),
+  })),
+);
 
 // ---------------------------------------------------------------------------
 // Flashcards: the existing five cards keep their ids; Anki decks are appended.
@@ -247,7 +307,73 @@ const deckCards = decks.flatMap((file) =>
 );
 write('cards.json', { decks: decks.map((file) => file.replace('.apkg', '')), cards: deckCards });
 
-// A flat index powers the topbar search without shipping a search library.
+// ---------------------------------------------------------------------------
+// Learning path: chapters, lessons and small blocks, in one ordered data file.
+// ---------------------------------------------------------------------------
+const topicById = new Map([...topicSections, approach].map((section) => [section.id, section]));
+const questionById = new Map(questions.map((question) => [question.name, question]));
+const oodById = new Map(ood.map((item) => [item.id, item]));
+const appendixById = new Map(appendix.map((section) => [section.id, section]));
+
+const path = {
+  version: 1,
+  source: PRIMER,
+  chapters: CHAPTERS.map((chapter) => ({
+    id: chapter.id,
+    title: chapter.title,
+    lead: chapter.lead,
+    lessons: chapter.lessons.map((lesson) => {
+      if (lesson.kind === 'lesson' || lesson.kind === 'map') {
+        return { id: lesson.id, title: lesson.title, href: `#/${lesson.id}`, kind: lesson.kind };
+      }
+      if (lesson.kind === 'question') {
+        const question = questionById.get(lesson.id);
+        if (!question) throw new Error(`Unknown question in path: ${lesson.id}`);
+        return {
+          id: lesson.id,
+          title: question.title,
+          kind: 'question',
+          steps: question.sections.map((section) => section.id),
+          href: `#/practice/${lesson.id}`,
+        };
+      }
+      if (lesson.kind === 'ood') {
+        const item = oodById.get(lesson.id);
+        if (!item) throw new Error(`Unknown object design in path: ${lesson.id}`);
+        return { id: lesson.id, title: item.title, kind: 'ood', href: `#/object/${lesson.id}` };
+      }
+      if (lesson.kind === 'reference') {
+        const section = appendixById.get(lesson.id);
+        if (!section) throw new Error(`Unknown reference in path: ${lesson.id}`);
+        return {
+          id: lesson.id,
+          title: section.title,
+          kind: 'reference',
+          href: `#/reference/${lesson.id}`,
+        };
+      }
+      const section = topicById.get(lesson.id);
+      if (!section) throw new Error(`Unknown topic in path: ${lesson.id}`);
+      const blocks = blocksFor(section, BLOCK_BOUNDARIES);
+      return {
+        id: section.id,
+        title: section.title,
+        kind: 'topic',
+        href: `#/learn/${section.id}`,
+        blocks: blocks.map((block) => ({ ...block, id: block.id })),
+      };
+    }),
+  })),
+};
+path.studyGuide = studyGuide;
+path.videoNotes = Object.fromEntries(
+  Object.entries(VIDEO_NOTES).map(([id, note]) => [id, { id, note }]),
+);
+write('path.json', path);
+
+// ---------------------------------------------------------------------------
+// Search index: one entry per block, plus questions, code and reference sections.
+// ---------------------------------------------------------------------------
 function searchableText(nodes) {
   const words = [];
   const walk = (value) => {
@@ -260,19 +386,24 @@ function searchableText(nodes) {
     }
   };
   walk(nodes);
-  return words.join(' ').slice(0, 4000);
+  return cleanText(words.join(' ')).slice(0, 4000);
 }
+const blockEntries = path.chapters.flatMap((chapter) =>
+  chapter.lessons.flatMap((lesson) =>
+    (lesson.blocks ?? []).map((block) => ({
+      title: `${lesson.title}: ${block.title}`,
+      kind: 'Lesson',
+      href: `${lesson.href}/${block.id}`,
+      text: searchableText(block.nodes),
+    })),
+  ),
+);
 const searchIndex = [
-  ...topicSections.map((section) => ({
-    title: section.title,
-    kind: 'Topic',
-    href: `#/topics?section=${section.id}`,
-    text: searchableText(section.nodes),
-  })),
+  ...blockEntries,
   ...questions.map((question) => ({
     title: question.title,
     kind: 'Question',
-    href: `#/questions?name=${question.name}`,
+    href: `#/practice/${question.name}`,
     text: question.sections
       .map((section) => searchableText(section.nodes))
       .join(' ')
@@ -281,17 +412,48 @@ const searchIndex = [
   ...ood.map((item) => ({
     title: item.title,
     kind: 'Object design',
-    href: `#/ood?id=${item.id}`,
+    href: `#/object/${item.id}`,
     text: item.code.slice(0, 2000),
   })),
   ...appendix.map((section) => ({
     title: section.title,
-    kind: 'Appendix',
-    href: `#/appendix?section=${section.id}`,
+    kind: 'Reference',
+    href: `#/reference/${section.id}`,
     text: searchableText(section.nodes),
   })),
+  ...(studyGuide
+    ? [
+        {
+          title: 'Study guide',
+          kind: 'Lesson',
+          href: '#/path',
+          text: searchableText(studyGuide.nodes),
+        },
+      ]
+    : []),
 ];
 write('search-index.json', searchIndex);
+
+// Video references become notes in the app, never outbound links in the data.
+const videos = [];
+const walkVideos = (nodes, lessonId) => {
+  for (const node of nodes) {
+    if (node.type !== 'paragraph' && node.type !== 'list') continue;
+    const parts = node.type === 'list' ? node.items.flat() : node.content;
+    for (const part of parts) {
+      if (part.type !== 'text' || !part.href) continue;
+      const id = videoId(part.href);
+      if (id && VIDEO_NOTES[id]) videos.push({ id, lessonId, title: cleanText(part.text) });
+    }
+  }
+};
+for (const lesson of path.chapters.flatMap((chapter) => chapter.lessons)) {
+  const section = topicById.get(lesson.id) ?? appendixById.get(lesson.id) ?? studyGuide;
+  if (!section) continue;
+  walkVideos(section.nodes, lesson.id);
+}
+write('videos.json', [...new Map(videos.map((video) => [video.id, video])).values()]);
+write('study-guide.json', studyGuide);
 
 // A coverage manifest is used by a test so a source cannot silently disappear.
 write('manifest.json', {
@@ -305,10 +467,15 @@ write('manifest.json', {
     {},
   ),
   images: [...referenced].sort(),
+  integrity: {
+    figures: [...withFigures.figures.values()].length,
+    videos: Object.keys(VIDEO_NOTES).length,
+    blocks: blockEntries.length,
+  },
 });
 
 console.log(
   `Generated ${topicSections.length} topic sections, ${questions.length} questions, ` +
     `${ood.length} OOD solutions, ${appendix.length} appendix sections, ` +
-    `${deckCards.length} Anki cards and ${referenced.size} images.`,
+    `${deckCards.length} Anki cards, ${blockEntries.length} blocks and ${referenced.size} images.`,
 );

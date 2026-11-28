@@ -32,6 +32,7 @@ const questionNames = questions.map((question) => question.name);
 const targets = {
   routes: new Set([
     '/',
+    '/path',
     '/topics',
     '/lesson',
     '/lab',
@@ -62,7 +63,9 @@ for (const [name, nodes] of groups) {
   if (outbound.length) problems.push(`${name}: ${outbound.length} outbound links`);
   const credits = orphanCredits(nodes);
   if (credits.length) problems.push(`${name}: ${credits.length} stranded source credits`);
-  const images = allImages(nodes);
+  const images = allImages(nodes).filter(
+    (image) => !image.src.startsWith('primer/') || !manifest.images.includes(image.src.slice(7)),
+  );
   if (images.length) problems.push(`${name}: ${images.length} unported images`);
 }
 

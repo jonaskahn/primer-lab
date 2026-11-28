@@ -15,7 +15,7 @@
       "content": [
         {
           "type": "text",
-          "text": "The system design interview is an "
+          "text": "The system design interview is an"
         },
         {
           "type": "strong",
@@ -23,7 +23,7 @@
         },
         {
           "type": "text",
-          "text": ".  You are expected to lead it."
+          "text": ". You are expected to lead it."
         }
       ]
     },
@@ -32,16 +32,16 @@
       "content": [
         {
           "type": "text",
-          "text": "You can use the following steps to guide the discussion.  To help solidify this process, work through the "
+          "text": "You can use the following steps to guide the discussion. To help solidify this process, work through the"
         },
         {
           "type": "link",
           "text": "System design interview questions with solutions",
-          "href": "#/topics?section=system-design-interview-questions-with-solutions"
+          "href": "#/questions"
         },
         {
           "type": "text",
-          "text": " section using the following steps."
+          "text": "section using the following steps."
         }
       ]
     },
@@ -56,7 +56,7 @@
       "content": [
         {
           "type": "text",
-          "text": "Gather requirements and scope the problem.  Ask questions to clarify use cases and constraints.  Discuss assumptions."
+          "text": "Gather requirements and scope the problem. Ask questions to clarify use cases and constraints. Discuss assumptions."
         }
       ]
     },
@@ -158,7 +158,7 @@
       "content": [
         {
           "type": "text",
-          "text": "Dive into details for each core component.  For example, if you were asked to "
+          "text": "Dive into details for each core component. For example, if you were asked to"
         },
         {
           "type": "link",
@@ -195,7 +195,7 @@
           },
           {
             "type": "text",
-            "text": " and "
+            "text": "and"
           },
           {
             "type": "link",
@@ -270,7 +270,7 @@
       "content": [
         {
           "type": "text",
-          "text": "Identify and address bottlenecks, given the constraints.  For example, do you need the following to address scalability issues?"
+          "text": "Identify and address bottlenecks, given the constraints. For example, do you need the following to address scalability issues?"
         }
       ]
     },
@@ -309,12 +309,12 @@
       "content": [
         {
           "type": "text",
-          "text": "Discuss potential solutions and trade-offs.  Everything is a trade-off.  Address bottlenecks using "
+          "text": "Discuss potential solutions and trade-offs. Everything is a trade-off. Address bottlenecks using"
         },
         {
           "type": "link",
           "text": "principles of scalable system design",
-          "href": "#/topics?section=index-of-system-design-topics"
+          "href": "#/topics"
         },
         {
           "type": "text",
@@ -333,16 +333,16 @@
       "content": [
         {
           "type": "text",
-          "text": "You might be asked to do some estimates by hand.  Refer to the "
+          "text": "You might be asked to do some estimates by hand. Refer to the"
         },
         {
           "type": "link",
           "text": "Appendix",
-          "href": "#/topics?section=appendix"
+          "href": "#/appendix"
         },
         {
           "type": "text",
-          "text": " for the following resources:"
+          "text": "for the following resources:"
         }
       ]
     },
@@ -352,23 +352,22 @@
       "items": [
         [
           {
-            "type": "link",
-            "text": "Use back of the envelope calculations",
-            "href": "http://highscalability.com/blog/2011/1/26/google-pro-tip-use-back-of-the-envelope-calculations-to-choo.html"
+            "type": "text",
+            "text": "Use back of the envelope calculations"
           }
         ],
         [
           {
             "type": "link",
             "text": "Powers of two table",
-            "href": "#/topics?section=powers-of-two-table"
+            "href": "#/appendix?section=powers-of-two-table"
           }
         ],
         [
           {
             "type": "link",
             "text": "Latency numbers every programmer should know",
-            "href": "#/topics?section=latency-numbers-every-programmer-should-know"
+            "href": "#/appendix?section=latency-numbers-every-programmer-should-know"
           }
         ]
       ]
@@ -394,30 +393,26 @@
       "items": [
         [
           {
-            "type": "link",
-            "text": "How to ace a systems design interview",
-            "href": "https://web.archive.org/web/20210505130322/https://www.palantir.com/2011/10/how-to-rock-a-systems-design-interview/"
+            "type": "text",
+            "text": "How to ace a systems design interview"
           }
         ],
         [
           {
-            "type": "link",
-            "text": "The system design interview",
-            "href": "http://www.hiredintech.com/system-design"
+            "type": "text",
+            "text": "The system design interview"
           }
         ],
         [
           {
-            "type": "link",
-            "text": "Intro to Architecture and Systems Design Interviews",
-            "href": "https://www.youtube.com/watch?v=ZgdS0EUmn70"
+            "type": "text",
+            "text": "Intro to Architecture and Systems Design Interviews"
           }
         ],
         [
           {
-            "type": "link",
-            "text": "System design template",
-            "href": "https://leetcode.com/discuss/career/229177/My-System-Design-Template"
+            "type": "text",
+            "text": "System design template"
           }
         ]
       ]
@@ -456,9 +451,8 @@
           "type": "paragraph",
           "content": [
             {
-              "type": "link",
-              "text": "Scalability Lecture at Harvard",
-              "href": "https://www.youtube.com/watch?v=-W9F__D3oY4"
+              "type": "text",
+              "text": "Scalability Lecture at Harvard"
             }
           ]
         },
@@ -526,9 +520,8 @@
           "type": "paragraph",
           "content": [
             {
-              "type": "link",
-              "text": "Scalability",
-              "href": "https://web.archive.org/web/20221030091841/http://www.lecloud.net/tagged/scalability/chrono"
+              "type": "text",
+              "text": "Scalability"
             }
           ]
         },
@@ -550,30 +543,26 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "Clones",
-                "href": "https://web.archive.org/web/20220530193911/https://www.lecloud.net/post/7295452622/scalability-for-dummies-part-1-clones"
+                "type": "text",
+                "text": "Clones"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Databases",
-                "href": "https://web.archive.org/web/20220602114024/https://www.lecloud.net/post/7994751381/scalability-for-dummies-part-2-database"
+                "type": "text",
+                "text": "Databases"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Caches",
-                "href": "https://web.archive.org/web/20230126233752/https://www.lecloud.net/post/9246290032/scalability-for-dummies-part-3-cache"
+                "type": "text",
+                "text": "Caches"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Asynchronism",
-                "href": "https://web.archive.org/web/20220926171507/https://www.lecloud.net/post/9699762917/scalability-for-dummies-part-4-asynchronism"
+                "type": "text",
+                "text": "Asynchronism"
               }
             ]
           ]
@@ -604,7 +593,7 @@
               },
               {
                 "type": "text",
-                "text": " vs "
+                "text": "vs"
               },
               {
                 "type": "strong",
@@ -618,7 +607,7 @@
               },
               {
                 "type": "text",
-                "text": " vs "
+                "text": "vs"
               },
               {
                 "type": "strong",
@@ -632,7 +621,7 @@
               },
               {
                 "type": "text",
-                "text": " vs "
+                "text": "vs"
               },
               {
                 "type": "strong",
@@ -646,7 +635,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Keep in mind that "
+              "text": "Keep in mind that"
             },
             {
               "type": "strong",
@@ -678,7 +667,7 @@
           "content": [
             {
               "type": "text",
-              "text": "A service is "
+              "text": "A service is"
             },
             {
               "type": "strong",
@@ -686,7 +675,7 @@
             },
             {
               "type": "text",
-              "text": " if it results in increased "
+              "text": "if it results in increased"
             },
             {
               "type": "strong",
@@ -694,12 +683,11 @@
             },
             {
               "type": "text",
-              "text": " in a manner proportional to resources added. Generally, increasing performance means serving more units of work, but it can also be to handle larger units of work, such as when datasets grow."
+              "text": "in a manner proportional to resources added. Generally, increasing performance means serving more units of work, but it can also be to handle larger units of work, such as when datasets grow."
             },
             {
-              "type": "link",
-              "text": "1",
-              "href": "http://www.allthingsdistributed.com/2006/03/a_word_on_scalability.html"
+              "type": "text",
+              "text": "1"
             }
           ]
         },
@@ -719,7 +707,7 @@
             [
               {
                 "type": "text",
-                "text": "If you have a "
+                "text": "If you have a"
               },
               {
                 "type": "strong",
@@ -727,13 +715,13 @@
               },
               {
                 "type": "text",
-                "text": " problem, your system is slow for a single user."
+                "text": "problem, your system is slow for a single user."
               }
             ],
             [
               {
                 "type": "text",
-                "text": "If you have a "
+                "text": "If you have a"
               },
               {
                 "type": "strong",
@@ -741,7 +729,7 @@
               },
               {
                 "type": "text",
-                "text": " problem, your system is fast for a single user but slow under heavy load."
+                "text": "problem, your system is fast for a single user but slow under heavy load."
               }
             ]
           ]
@@ -758,16 +746,14 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "A word on scalability",
-                "href": "http://www.allthingsdistributed.com/2006/03/a_word_on_scalability.html"
+                "type": "text",
+                "text": "A word on scalability"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Scalability, availability, stability, patterns",
-                "href": "http://www.slideshare.net/jboner/scalability-availability-stability-patterns/"
+                "type": "text",
+                "text": "Scalability, availability, stability, patterns"
               }
             ]
           ]
@@ -787,7 +773,7 @@
             },
             {
               "type": "text",
-              "text": " is the time to perform some action or to produce some result."
+              "text": "is the time to perform some action or to produce some result."
             }
           ]
         },
@@ -800,7 +786,7 @@
             },
             {
               "type": "text",
-              "text": " is the number of such actions or results per unit of time."
+              "text": "is the number of such actions or results per unit of time."
             }
           ]
         },
@@ -809,7 +795,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Generally, you should aim for "
+              "text": "Generally, you should aim for"
             },
             {
               "type": "strong",
@@ -817,7 +803,7 @@
             },
             {
               "type": "text",
-              "text": " with "
+              "text": "with"
             },
             {
               "type": "strong",
@@ -841,9 +827,8 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "Understanding latency vs throughput",
-                "href": "https://community.cadence.com/cadence_blogs_8/b/fv/posts/understanding-latency-vs-throughput"
+                "type": "text",
+                "text": "Understanding latency vs throughput"
               }
             ]
           ]
@@ -861,13 +846,11 @@
           "id": "cap-theorem"
         },
         {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "   Source: CAP theorem revisited "
-            }
-          ]
+          "type": "figure",
+          "src": "primer/bgLMI2u.png",
+          "alt": "",
+          "caption": "",
+          "source": "CAP theorem revisited"
         },
         {
           "type": "paragraph",
@@ -889,7 +872,7 @@
               },
               {
                 "type": "text",
-                "text": " - Every read receives the most recent write or an error"
+                "text": "- Every read receives the most recent write or an error"
               }
             ],
             [
@@ -899,7 +882,7 @@
               },
               {
                 "type": "text",
-                "text": " - Every request receives a response, without guarantee that it contains the most recent version of the information"
+                "text": "- Every request receives a response, without guarantee that it contains the most recent version of the information"
               }
             ],
             [
@@ -909,7 +892,7 @@
               },
               {
                 "type": "text",
-                "text": " - The system continues to operate despite arbitrary partitioning due to network failures"
+                "text": "- The system continues to operate despite arbitrary partitioning due to network failures"
               }
             ]
           ]
@@ -919,7 +902,7 @@
           "content": [
             {
               "type": "emphasis",
-              "text": "Networks aren't reliable, so you'll need to support partition tolerance.  You'll need to make a software tradeoff between consistency and availability."
+              "text": "Networks aren't reliable, so you'll need to support partition tolerance. You'll need to make a software tradeoff between consistency and availability."
             }
           ]
         },
@@ -934,7 +917,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Waiting for a response from the partitioned node might result in a timeout error.  CP is a good choice if your business needs require atomic reads and writes."
+              "text": "Waiting for a response from the partitioned node might result in a timeout error. CP is a good choice if your business needs require atomic reads and writes."
             }
           ]
         },
@@ -949,7 +932,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Responses return the most readily available version of the data available on any node, which might not be the latest.  Writes might take some time to propagate when the partition is resolved."
+              "text": "Responses return the most readily available version of the data available on any node, which might not be the latest. Writes might take some time to propagate when the partition is resolved."
             }
           ]
         },
@@ -958,7 +941,7 @@
           "content": [
             {
               "type": "text",
-              "text": "AP is a good choice if the business needs to allow for "
+              "text": "AP is a good choice if the business needs to allow for"
             },
             {
               "type": "link",
@@ -967,7 +950,7 @@
             },
             {
               "type": "text",
-              "text": " or when the system needs to continue working despite external errors."
+              "text": "or when the system needs to continue working despite external errors."
             }
           ]
         },
@@ -983,30 +966,26 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "CAP theorem revisited",
-                "href": "https://robertgreiner.com/cap-theorem-revisited/"
+                "type": "text",
+                "text": "CAP theorem revisited"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "A plain english introduction to CAP theorem",
-                "href": "http://ksat.me/a-plain-english-introduction-to-cap-theorem"
+                "type": "text",
+                "text": "A plain english introduction to CAP theorem"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "CAP FAQ",
-                "href": "https://github.com/henryr/cap-faq"
+                "type": "text",
+                "text": "CAP FAQ"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "The CAP theorem",
-                "href": "https://www.youtube.com/watch?v=k-Yaq8AHlFA"
+                "type": "text",
+                "text": "The CAP theorem"
               }
             ]
           ]
@@ -1022,7 +1001,7 @@
           "content": [
             {
               "type": "text",
-              "text": "With multiple copies of the same data, we are faced with options on how to synchronize them so clients have a consistent view of the data.  Recall the definition of consistency from the "
+              "text": "With multiple copies of the same data, we are faced with options on how to synchronize them so clients have a consistent view of the data. Recall the definition of consistency from the"
             },
             {
               "type": "link",
@@ -1031,7 +1010,7 @@
             },
             {
               "type": "text",
-              "text": " - Every read receives the most recent write or an error."
+              "text": "- Every read receives the most recent write or an error."
             }
           ]
         },
@@ -1046,7 +1025,7 @@
           "content": [
             {
               "type": "text",
-              "text": "After a write, reads may or may not see it.  A best effort approach is taken."
+              "text": "After a write, reads may or may not see it. A best effort approach is taken."
             }
           ]
         },
@@ -1055,7 +1034,7 @@
           "content": [
             {
               "type": "text",
-              "text": "This approach is seen in systems such as memcached.  Weak consistency works well in real time use cases such as VoIP, video chat, and realtime multiplayer games.  For example, if you are on a phone call and lose reception for a few seconds, when you regain connection you do not hear what was spoken during connection loss."
+              "text": "This approach is seen in systems such as memcached. Weak consistency works well in real time use cases such as VoIP, video chat, and realtime multiplayer games. For example, if you are on a phone call and lose reception for a few seconds, when you regain connection you do not hear what was spoken during connection loss."
             }
           ]
         },
@@ -1070,7 +1049,7 @@
           "content": [
             {
               "type": "text",
-              "text": "After a write, reads will eventually see it (typically within milliseconds).  Data is replicated asynchronously."
+              "text": "After a write, reads will eventually see it (typically within milliseconds). Data is replicated asynchronously."
             }
           ]
         },
@@ -1079,7 +1058,7 @@
           "content": [
             {
               "type": "text",
-              "text": "This approach is seen in systems such as DNS and email.  Eventual consistency works well in highly available systems."
+              "text": "This approach is seen in systems such as DNS and email. Eventual consistency works well in highly available systems."
             }
           ]
         },
@@ -1094,7 +1073,7 @@
           "content": [
             {
               "type": "text",
-              "text": "After a write, reads will see it.  Data is replicated synchronously."
+              "text": "After a write, reads will see it. Data is replicated synchronously."
             }
           ]
         },
@@ -1103,7 +1082,7 @@
           "content": [
             {
               "type": "text",
-              "text": "This approach is seen in file systems and RDBMSes.  Strong consistency works well in systems that need transactions."
+              "text": "This approach is seen in file systems and RDBMSes. Strong consistency works well in systems that need transactions."
             }
           ]
         },
@@ -1119,9 +1098,8 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "Transactions across data centers",
-                "href": "http://snarfed.org/transactions_across_datacenters_io.html"
+                "type": "text",
+                "text": "Transactions across data centers"
               }
             ]
           ]
@@ -1137,7 +1115,7 @@
           "content": [
             {
               "type": "text",
-              "text": "There are two complementary patterns to support high availability: "
+              "text": "There are two complementary patterns to support high availability:"
             },
             {
               "type": "strong",
@@ -1145,7 +1123,7 @@
             },
             {
               "type": "text",
-              "text": " and "
+              "text": "and"
             },
             {
               "type": "strong",
@@ -1174,7 +1152,7 @@
           "content": [
             {
               "type": "text",
-              "text": "With active-passive fail-over, heartbeats are sent between the active and the passive server on standby.  If the heartbeat is interrupted, the passive server takes over the active's IP address and resumes service."
+              "text": "With active-passive fail-over, heartbeats are sent between the active and the passive server on standby. If the heartbeat is interrupted, the passive server takes over the active's IP address and resumes service."
             }
           ]
         },
@@ -1183,7 +1161,7 @@
           "content": [
             {
               "type": "text",
-              "text": "The length of downtime is determined by whether the passive server is already running in 'hot' standby or whether it needs to start up from 'cold' standby.  Only the active server handles traffic."
+              "text": "The length of downtime is determined by whether the passive server is already running in 'hot' standby or whether it needs to start up from 'cold' standby. Only the active server handles traffic."
             }
           ]
         },
@@ -1216,7 +1194,7 @@
           "content": [
             {
               "type": "text",
-              "text": "If the servers are public-facing, the DNS would need to know about the public IPs of both servers.  If the servers are internal-facing, application logic would need to know about both servers."
+              "text": "If the servers are public-facing, the DNS would need to know about the public IPs of both servers. If the servers are internal-facing, application logic would need to know about both servers."
             }
           ]
         },
@@ -1270,7 +1248,7 @@
           "content": [
             {
               "type": "text",
-              "text": "This topic is further discussed in the "
+              "text": "This topic is further discussed in the"
             },
             {
               "type": "link",
@@ -1279,7 +1257,7 @@
             },
             {
               "type": "text",
-              "text": " section:"
+              "text": "section:"
             }
           ]
         },
@@ -1314,7 +1292,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Availability is often quantified by uptime (or downtime) as a percentage of time the service is available.  Availability is generally measured in number of 9s--a service with 99.99% availability is described as having four 9s."
+              "text": "Availability is often quantified by uptime (or downtime) as a percentage of time the service is available. Availability is generally measured in number of 9s--a service with 99.99% availability is described as having four 9s."
             }
           ]
         },
@@ -1520,7 +1498,7 @@
           "content": [
             {
               "type": "text",
-              "text": "If both "
+              "text": "If both"
             },
             {
               "type": "code",
@@ -1528,7 +1506,7 @@
             },
             {
               "type": "text",
-              "text": " and "
+              "text": "and"
             },
             {
               "type": "code",
@@ -1536,7 +1514,7 @@
             },
             {
               "type": "text",
-              "text": " each had 99.9% availability, their total availability in sequence would be 99.8%."
+              "text": "each had 99.9% availability, their total availability in sequence would be 99.8%."
             }
           ]
         },
@@ -1565,7 +1543,7 @@
           "content": [
             {
               "type": "text",
-              "text": "If both "
+              "text": "If both"
             },
             {
               "type": "code",
@@ -1573,7 +1551,7 @@
             },
             {
               "type": "text",
-              "text": " and "
+              "text": "and"
             },
             {
               "type": "code",
@@ -1581,7 +1559,7 @@
             },
             {
               "type": "text",
-              "text": " each had 99.9% availability, their total availability in parallel would be 99.9999%."
+              "text": "each had 99.9% availability, their total availability in parallel would be 99.9999%."
             }
           ]
         }
@@ -1592,13 +1570,11 @@
       "title": "Domain name system",
       "nodes": [
         {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "   Source: DNS security presentation "
-            }
-          ]
+          "type": "figure",
+          "src": "primer/IOyLj4i.jpg",
+          "alt": "",
+          "caption": "",
+          "source": "DNS security presentation"
         },
         {
           "type": "paragraph",
@@ -1614,12 +1590,11 @@
           "content": [
             {
               "type": "text",
-              "text": "DNS is hierarchical, with a few authoritative servers at the top level.  Your router or ISP provides information about which DNS server(s) to contact when doing a lookup.  Lower level DNS servers cache mappings, which could become stale due to DNS propagation delays.  DNS results can also be cached by your browser or OS for a certain period of time, determined by the "
+              "text": "DNS is hierarchical, with a few authoritative servers at the top level. Your router or ISP provides information about which DNS server(s) to contact when doing a lookup. Lower level DNS servers cache mappings, which could become stale due to DNS propagation delays. DNS results can also be cached by your browser or OS for a certain period of time, determined by the"
             },
             {
-              "type": "link",
-              "text": "time to live (TTL)",
-              "href": "https://en.wikipedia.org/wiki/Time_to_live"
+              "type": "text",
+              "text": "time to live (TTL)"
             },
             {
               "type": "text",
@@ -1638,7 +1613,7 @@
               },
               {
                 "type": "text",
-                "text": " - Specifies the DNS servers for your domain/subdomain."
+                "text": "- Specifies the DNS servers for your domain/subdomain."
               }
             ],
             [
@@ -1648,7 +1623,7 @@
               },
               {
                 "type": "text",
-                "text": " - Specifies the mail servers for accepting messages."
+                "text": "- Specifies the mail servers for accepting messages."
               }
             ],
             [
@@ -1658,7 +1633,7 @@
               },
               {
                 "type": "text",
-                "text": " - Points a name to an IP address."
+                "text": "- Points a name to an IP address."
               }
             ],
             [
@@ -1668,7 +1643,7 @@
               },
               {
                 "type": "text",
-                "text": " - Points a name to another name or "
+                "text": "- Points a name to another name or"
               },
               {
                 "type": "code",
@@ -1676,7 +1651,7 @@
               },
               {
                 "type": "text",
-                "text": " (example.com to www.example.com) or to an "
+                "text": "(example.com to www.example.com) or to an"
               },
               {
                 "type": "code",
@@ -1684,7 +1659,7 @@
               },
               {
                 "type": "text",
-                "text": " record."
+                "text": "record."
               }
             ]
           ]
@@ -1694,25 +1669,23 @@
           "content": [
             {
               "type": "text",
-              "text": "Services such as "
-            },
-            {
-              "type": "link",
-              "text": "CloudFlare",
-              "href": "https://www.cloudflare.com/dns/"
+              "text": "Services such as"
             },
             {
               "type": "text",
-              "text": " and "
-            },
-            {
-              "type": "link",
-              "text": "Route 53",
-              "href": "https://aws.amazon.com/route53/"
+              "text": "CloudFlare"
             },
             {
               "type": "text",
-              "text": " provide managed DNS services.  Some DNS services can route traffic through various methods:"
+              "text": "and"
+            },
+            {
+              "type": "text",
+              "text": "Route 53"
+            },
+            {
+              "type": "text",
+              "text": "provide managed DNS services. Some DNS services can route traffic through various methods:"
             }
           ]
         },
@@ -1722,9 +1695,8 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "Weighted round robin",
-                "href": "https://www.jscape.com/blog/load-balancing-algorithms"
+                "type": "text",
+                "text": "Weighted round robin"
               }
             ]
           ]
@@ -1759,16 +1731,14 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "Latency-based",
-                "href": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy-latency.html"
+                "type": "text",
+                "text": "Latency-based"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Geolocation-based",
-                "href": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy-geo.html"
+                "type": "text",
+                "text": "Geolocation-based"
               }
             ]
           ]
@@ -1792,12 +1762,11 @@
             [
               {
                 "type": "text",
-                "text": "DNS server management could be complex and is generally managed by "
+                "text": "DNS server management could be complex and is generally managed by"
               },
               {
-                "type": "link",
-                "text": "governments, ISPs, and large companies",
-                "href": "http://superuser.com/questions/472695/who-controls-the-dns-servers/472729"
+                "type": "text",
+                "text": "governments, ISPs, and large companies"
               },
               {
                 "type": "text",
@@ -1807,12 +1776,11 @@
             [
               {
                 "type": "text",
-                "text": "DNS services have recently come under "
+                "text": "DNS services have recently come under"
               },
               {
-                "type": "link",
-                "text": "DDoS attack",
-                "href": "http://dyn.com/blog/dyn-analysis-summary-of-friday-october-21-attack/"
+                "type": "text",
+                "text": "DDoS attack"
               },
               {
                 "type": "text",
@@ -1833,9 +1801,8 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "DNS architecture",
-                "href": "https://technet.microsoft.com/en-us/library/dd197427(v=ws.10"
+                "type": "text",
+                "text": "DNS architecture"
               },
               {
                 "type": "text",
@@ -1844,16 +1811,14 @@
             ],
             [
               {
-                "type": "link",
-                "text": "Wikipedia",
-                "href": "https://en.wikipedia.org/wiki/Domain_Name_System"
+                "type": "text",
+                "text": "Wikipedia"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "DNS articles",
-                "href": "https://support.dnsimple.com/categories/dns/"
+                "type": "text",
+                "text": "DNS articles"
               }
             ]
           ]
@@ -1865,20 +1830,18 @@
       "title": "Content delivery network",
       "nodes": [
         {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "   Source: Why use a CDN "
-            }
-          ]
+          "type": "figure",
+          "src": "primer/h9TAuGI.jpg",
+          "alt": "",
+          "caption": "",
+          "source": "Why use a CDN"
         },
         {
           "type": "paragraph",
           "content": [
             {
               "type": "text",
-              "text": "A content delivery network (CDN) is a globally distributed network of proxy servers, serving content from locations closer to the user.  Generally, static files such as HTML/CSS/JS, photos, and videos are served from CDN, although some CDNs such as Amazon's CloudFront support dynamic content.  The site's DNS resolution will tell clients which server to contact."
+              "text": "A content delivery network (CDN) is a globally distributed network of proxy servers, serving content from locations closer to the user. Generally, static files such as HTML/CSS/JS, photos, and videos are served from CDN, although some CDNs such as Amazon's CloudFront support dynamic content. The site's DNS resolution will tell clients which server to contact."
             }
           ]
         },
@@ -1920,7 +1883,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Push CDNs receive new content whenever changes occur on your server.  You take full responsibility for providing content, uploading directly to the CDN and rewriting URLs to point to the CDN.  You can configure when content expires and when it is updated.  Content is uploaded only when it is new or changed, minimizing traffic, but maximizing storage."
+              "text": "Push CDNs receive new content whenever changes occur on your server. You take full responsibility for providing content, uploading directly to the CDN and rewriting URLs to point to the CDN. You can configure when content expires and when it is updated. Content is uploaded only when it is new or changed, minimizing traffic, but maximizing storage."
             }
           ]
         },
@@ -1929,7 +1892,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Sites with a small amount of traffic or sites with content that isn't often updated work well with push CDNs.  Content is placed on the CDNs once, instead of being re-pulled at regular intervals."
+              "text": "Sites with a small amount of traffic or sites with content that isn't often updated work well with push CDNs. Content is placed on the CDNs once, instead of being re-pulled at regular intervals."
             }
           ]
         },
@@ -1944,7 +1907,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Pull CDNs grab new content from your server when the first user requests the content.  You leave the content on your server and rewrite URLs to point to the CDN.  This results in a slower request until the content is cached on the CDN."
+              "text": "Pull CDNs grab new content from your server when the first user requests the content. You leave the content on your server and rewrite URLs to point to the CDN. This results in a slower request until the content is cached on the CDN."
             }
           ]
         },
@@ -1953,16 +1916,15 @@
           "content": [
             {
               "type": "text",
-              "text": "A "
-            },
-            {
-              "type": "link",
-              "text": "time-to-live (TTL)",
-              "href": "https://en.wikipedia.org/wiki/Time_to_live"
+              "text": "A"
             },
             {
               "type": "text",
-              "text": " determines how long content is cached.  Pull CDNs minimize storage space on the CDN, but can create redundant traffic if files expire and are pulled before they have actually changed."
+              "text": "time-to-live (TTL)"
+            },
+            {
+              "type": "text",
+              "text": "determines how long content is cached. Pull CDNs minimize storage space on the CDN, but can create redundant traffic if files expire and are pulled before they have actually changed."
             }
           ]
         },
@@ -2017,23 +1979,20 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "Globally distributed content delivery",
-                "href": "https://figshare.com/articles/Globally_distributed_content_delivery/6605972"
+                "type": "text",
+                "text": "Globally distributed content delivery"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "The differences between push and pull CDNs",
-                "href": "https://www.geeksforgeeks.org/system-design/pull-cdn-vs-push-cdn/"
+                "type": "text",
+                "text": "The differences between push and pull CDNs"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Wikipedia",
-                "href": "https://en.wikipedia.org/wiki/Content_delivery_network"
+                "type": "text",
+                "text": "Wikipedia"
               }
             ]
           ]
@@ -2045,20 +2004,18 @@
       "title": "Load balancer",
       "nodes": [
         {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "   Source: Scalable system design patterns "
-            }
-          ]
+          "type": "figure",
+          "src": "primer/h81n9iK.png",
+          "alt": "",
+          "caption": "",
+          "source": "Scalable system design patterns"
         },
         {
           "type": "paragraph",
           "content": [
             {
               "type": "text",
-              "text": "Load balancers distribute incoming client requests to computing resources such as application servers and databases.  In each case, the load balancer returns the response from the computing resource to the appropriate client.  Load balancers are effective at:"
+              "text": "Load balancers distribute incoming client requests to computing resources such as application servers and databases. In each case, the load balancer returns the response from the computing resource to the appropriate client. Load balancers are effective at:"
             }
           ]
         },
@@ -2115,7 +2072,7 @@
               },
               {
                 "type": "text",
-                "text": " - Decrypt incoming requests and encrypt server responses so backend servers do not have to perform these potentially expensive operations"
+                "text": "- Decrypt incoming requests and encrypt server responses so backend servers do not have to perform these potentially expensive operations"
               }
             ]
           ]
@@ -2127,16 +2084,15 @@
             [
               {
                 "type": "text",
-                "text": "Removes the need to install "
-              },
-              {
-                "type": "link",
-                "text": "X.509 certificates",
-                "href": "https://en.wikipedia.org/wiki/X.509"
+                "text": "Removes the need to install"
               },
               {
                 "type": "text",
-                "text": " on each server"
+                "text": "X.509 certificates"
+              },
+              {
+                "type": "text",
+                "text": "on each server"
               }
             ]
           ]
@@ -2152,7 +2108,7 @@
               },
               {
                 "type": "text",
-                "text": " - Issue cookies and route a specific client's requests to same instance if the web apps do not keep track of sessions"
+                "text": "- Issue cookies and route a specific client's requests to same instance if the web apps do not keep track of sessions"
               }
             ]
           ]
@@ -2162,7 +2118,7 @@
           "content": [
             {
               "type": "text",
-              "text": "To protect against failures, it's common to set up multiple load balancers, either in "
+              "text": "To protect against failures, it's common to set up multiple load balancers, either in"
             },
             {
               "type": "link",
@@ -2171,7 +2127,7 @@
             },
             {
               "type": "text",
-              "text": " or "
+              "text": "or"
             },
             {
               "type": "link",
@@ -2180,7 +2136,7 @@
             },
             {
               "type": "text",
-              "text": " mode."
+              "text": "mode."
             }
           ]
         },
@@ -2217,9 +2173,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "Round robin or weighted round robin",
-                "href": "https://www.g33kinfo.com/info/round-robin-vs-weighted-round-robin-lb"
+                "type": "text",
+                "text": "Round robin or weighted round robin"
               }
             ],
             [
@@ -2249,7 +2204,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Layer 4 load balancers look at info at the "
+              "text": "Layer 4 load balancers look at info at the"
             },
             {
               "type": "link",
@@ -2258,12 +2213,11 @@
             },
             {
               "type": "text",
-              "text": " to decide how to distribute requests.  Generally, this involves the source, destination IP addresses, and ports in the header, but not the contents of the packet.  Layer 4 load balancers forward network packets to and from the upstream server, performing "
+              "text": "to decide how to distribute requests. Generally, this involves the source, destination IP addresses, and ports in the header, but not the contents of the packet. Layer 4 load balancers forward network packets to and from the upstream server, performing"
             },
             {
-              "type": "link",
-              "text": "Network Address Translation (NAT)",
-              "href": "https://web.archive.org/web/20240117134735/https://www.nginx.com/resources/glossary/layer-4-load-balancing/"
+              "type": "text",
+              "text": "Network Address Translation (NAT)"
             },
             {
               "type": "text",
@@ -2282,7 +2236,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Layer 7 load balancers look at the "
+              "text": "Layer 7 load balancers look at the"
             },
             {
               "type": "link",
@@ -2291,7 +2245,7 @@
             },
             {
               "type": "text",
-              "text": " to decide how to distribute requests.  This can involve contents of the header, message, and cookies.  Layer 7 load balancers terminate network traffic, reads the message, makes a load-balancing decision, then opens a connection to the selected server.  For example, a layer 7 load balancer can direct video traffic to servers that host videos while directing more sensitive user billing traffic to security-hardened servers."
+              "text": "to decide how to distribute requests. This can involve contents of the header, message, and cookies. Layer 7 load balancers terminate network traffic, reads the message, makes a load-balancing decision, then opens a connection to the selected server. For example, a layer 7 load balancer can direct video traffic to servers that host videos while directing more sensitive user billing traffic to security-hardened servers."
             }
           ]
         },
@@ -2315,7 +2269,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Load balancers can also help with horizontal scaling, improving performance and availability.  Scaling out using commodity machines is more cost efficient and results in higher availability than scaling up a single server on more expensive hardware, called "
+              "text": "Load balancers can also help with horizontal scaling, improving performance and availability. Scaling out using commodity machines is more cost efficient and results in higher availability than scaling up a single server on more expensive hardware, called"
             },
             {
               "type": "strong",
@@ -2323,7 +2277,7 @@
             },
             {
               "type": "text",
-              "text": ".  It is also easier to hire for talent working on commodity hardware than it is for specialized enterprise systems."
+              "text": ". It is also easier to hire for talent working on commodity hardware than it is for specialized enterprise systems."
             }
           ]
         },
@@ -2358,7 +2312,7 @@
             [
               {
                 "type": "text",
-                "text": "Sessions can be stored in a centralized data store such as a "
+                "text": "Sessions can be stored in a centralized data store such as a"
               },
               {
                 "type": "link",
@@ -2367,7 +2321,7 @@
               },
               {
                 "type": "text",
-                "text": " (SQL, NoSQL) or a persistent "
+                "text": "(SQL, NoSQL) or a persistent"
               },
               {
                 "type": "link",
@@ -2376,7 +2330,7 @@
               },
               {
                 "type": "text",
-                "text": " (Redis, Memcached)"
+                "text": "(Redis, Memcached)"
               }
             ]
           ]
@@ -2435,30 +2389,26 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "NGINX architecture",
-                "href": "https://www.nginx.com/blog/inside-nginx-how-we-designed-for-performance-scale/"
+                "type": "text",
+                "text": "NGINX architecture"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "HAProxy architecture guide",
-                "href": "http://www.haproxy.org/download/1.2/doc/architecture.txt"
+                "type": "text",
+                "text": "HAProxy architecture guide"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Scalability",
-                "href": "https://web.archive.org/web/20220530193911/https://www.lecloud.net/post/7295452622/scalability-for-dummies-part-1-clones"
+                "type": "text",
+                "text": "Scalability"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Wikipedia",
-                "href": "https://en.wikipedia.org/wiki/Load_balancing_(computing"
+                "type": "text",
+                "text": "Wikipedia"
               },
               {
                 "type": "text",
@@ -2467,23 +2417,20 @@
             ],
             [
               {
-                "type": "link",
-                "text": "Layer 4 load balancing",
-                "href": "https://www.nginx.com/resources/glossary/layer-4-load-balancing/"
+                "type": "text",
+                "text": "Layer 4 load balancing"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Layer 7 load balancing",
-                "href": "https://www.nginx.com/resources/glossary/layer-7-load-balancing/"
+                "type": "text",
+                "text": "Layer 7 load balancing"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "ELB listener config",
-                "href": "http://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-listener-config.html"
+                "type": "text",
+                "text": "ELB listener config"
               }
             ]
           ]
@@ -2495,20 +2442,18 @@
       "title": "Reverse proxy (web server)",
       "nodes": [
         {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "   Source: Wikipedia  "
-            }
-          ]
+          "type": "figure",
+          "src": "primer/n41Azff.png",
+          "alt": "",
+          "caption": "",
+          "source": "Wikipedia"
         },
         {
           "type": "paragraph",
           "content": [
             {
               "type": "text",
-              "text": "A reverse proxy is a web server that centralizes internal services and provides unified interfaces to the public.  Requests from clients are forwarded to a server that can fulfill it before the reverse proxy returns the server's response to the client."
+              "text": "A reverse proxy is a web server that centralizes internal services and provides unified interfaces to the public. Requests from clients are forwarded to a server that can fulfill it before the reverse proxy returns the server's response to the client."
             }
           ]
         },
@@ -2532,7 +2477,7 @@
               },
               {
                 "type": "text",
-                "text": " - Hide information about backend servers, blacklist IPs, limit number of connections per client"
+                "text": "- Hide information about backend servers, blacklist IPs, limit number of connections per client"
               }
             ],
             [
@@ -2542,7 +2487,7 @@
               },
               {
                 "type": "text",
-                "text": " - Clients only see the reverse proxy's IP, allowing you to scale servers or change their configuration"
+                "text": "- Clients only see the reverse proxy's IP, allowing you to scale servers or change their configuration"
               }
             ],
             [
@@ -2552,7 +2497,7 @@
               },
               {
                 "type": "text",
-                "text": " - Decrypt incoming requests and encrypt server responses so backend servers do not have to perform these potentially expensive operations"
+                "text": "- Decrypt incoming requests and encrypt server responses so backend servers do not have to perform these potentially expensive operations"
               }
             ]
           ]
@@ -2564,16 +2509,15 @@
             [
               {
                 "type": "text",
-                "text": "Removes the need to install "
-              },
-              {
-                "type": "link",
-                "text": "X.509 certificates",
-                "href": "https://en.wikipedia.org/wiki/X.509"
+                "text": "Removes the need to install"
               },
               {
                 "type": "text",
-                "text": " on each server"
+                "text": "X.509 certificates"
+              },
+              {
+                "type": "text",
+                "text": "on each server"
               }
             ]
           ]
@@ -2589,7 +2533,7 @@
               },
               {
                 "type": "text",
-                "text": " - Compress server responses"
+                "text": "- Compress server responses"
               }
             ],
             [
@@ -2599,7 +2543,7 @@
               },
               {
                 "type": "text",
-                "text": " - Return the response for cached requests"
+                "text": "- Return the response for cached requests"
               }
             ],
             [
@@ -2609,7 +2553,7 @@
               },
               {
                 "type": "text",
-                "text": " - Serve static content directly"
+                "text": "- Serve static content directly"
               }
             ]
           ]
@@ -2657,7 +2601,7 @@
             [
               {
                 "type": "text",
-                "text": "Deploying a load balancer is useful when you have multiple servers.  Often, load balancers  route traffic to a set of servers serving the same function."
+                "text": "Deploying a load balancer is useful when you have multiple servers. Often, load balancers route traffic to a set of servers serving the same function."
               }
             ],
             [
@@ -2693,12 +2637,11 @@
             [
               {
                 "type": "text",
-                "text": "A single reverse proxy is a single point of failure, configuring multiple reverse proxies (ie a "
+                "text": "A single reverse proxy is a single point of failure, configuring multiple reverse proxies (ie a"
               },
               {
-                "type": "link",
-                "text": "failover",
-                "href": "https://en.wikipedia.org/wiki/Failover"
+                "type": "text",
+                "text": "failover"
               },
               {
                 "type": "text",
@@ -2719,30 +2662,26 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "Reverse proxy vs load balancer",
-                "href": "https://www.nginx.com/resources/glossary/reverse-proxy-vs-load-balancer/"
+                "type": "text",
+                "text": "Reverse proxy vs load balancer"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "NGINX architecture",
-                "href": "https://www.nginx.com/blog/inside-nginx-how-we-designed-for-performance-scale/"
+                "type": "text",
+                "text": "NGINX architecture"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "HAProxy architecture guide",
-                "href": "http://www.haproxy.org/download/1.2/doc/architecture.txt"
+                "type": "text",
+                "text": "HAProxy architecture guide"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Wikipedia",
-                "href": "https://en.wikipedia.org/wiki/Reverse_proxy"
+                "type": "text",
+                "text": "Wikipedia"
               }
             ]
           ]
@@ -2754,20 +2693,18 @@
       "title": "Application layer",
       "nodes": [
         {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "   Source: Intro to architecting systems for scale "
-            }
-          ]
+          "type": "figure",
+          "src": "primer/yB5SYwm.png",
+          "alt": "",
+          "caption": "",
+          "source": "Intro to architecting systems for scale"
         },
         {
           "type": "paragraph",
           "content": [
             {
               "type": "text",
-              "text": "Separating out the web layer from the application layer (also known as platform layer) allows you to scale and configure both layers independently.  Adding a new API results in adding application servers without necessarily adding additional web servers.  The "
+              "text": "Separating out the web layer from the application layer (also known as platform layer) allows you to scale and configure both layers independently. Adding a new API results in adding application servers without necessarily adding additional web servers. The"
             },
             {
               "type": "strong",
@@ -2775,7 +2712,7 @@
             },
             {
               "type": "text",
-              "text": " advocates for small and autonomous services that work together.  Small teams with small services can plan more aggressively for rapid growth."
+              "text": "advocates for small and autonomous services that work together. Small teams with small services can plan more aggressively for rapid growth."
             }
           ]
         },
@@ -2784,7 +2721,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Workers in the application layer also help enable "
+              "text": "Workers in the application layer also help enable"
             },
             {
               "type": "link",
@@ -2808,21 +2745,19 @@
           "content": [
             {
               "type": "text",
-              "text": "Related to this discussion are "
-            },
-            {
-              "type": "link",
-              "text": "microservices",
-              "href": "https://en.wikipedia.org/wiki/Microservices"
+              "text": "Related to this discussion are"
             },
             {
               "type": "text",
-              "text": ", which can be described as a suite of independently deployable, small, modular services.  Each service runs a unique process and communicates through a well-defined, lightweight mechanism to serve a business goal. "
+              "text": "microservices"
             },
             {
-              "type": "link",
-              "text": "1",
-              "href": "https://smartbear.com/learn/api-design/what-are-microservices"
+              "type": "text",
+              "text": ", which can be described as a suite of independently deployable, small, modular services. Each service runs a unique process and communicates through a well-defined, lightweight mechanism to serve a business goal."
+            },
+            {
+              "type": "text",
+              "text": "1"
             }
           ]
         },
@@ -2846,43 +2781,39 @@
           "content": [
             {
               "type": "text",
-              "text": "Systems such as "
-            },
-            {
-              "type": "link",
-              "text": "Consul",
-              "href": "https://www.consul.io/docs/index.html"
+              "text": "Systems such as"
             },
             {
               "type": "text",
-              "text": ", "
-            },
-            {
-              "type": "link",
-              "text": "Etcd",
-              "href": "https://coreos.com/etcd/docs/latest"
+              "text": "Consul"
             },
             {
               "type": "text",
-              "text": ", and "
-            },
-            {
-              "type": "link",
-              "text": "Zookeeper",
-              "href": "http://www.slideshare.net/sauravhaloi/introduction-to-apache-zookeeper"
+              "text": ","
             },
             {
               "type": "text",
-              "text": " can help services find each other by keeping track of registered names, addresses, and ports.  "
-            },
-            {
-              "type": "link",
-              "text": "Health checks",
-              "href": "https://www.consul.io/intro/getting-started/checks.html"
+              "text": "Etcd"
             },
             {
               "type": "text",
-              "text": " help verify service integrity and are often done using an "
+              "text": ", and"
+            },
+            {
+              "type": "text",
+              "text": "Zookeeper"
+            },
+            {
+              "type": "text",
+              "text": "can help services find each other by keeping track of registered names, addresses, and ports."
+            },
+            {
+              "type": "text",
+              "text": "Health checks"
+            },
+            {
+              "type": "text",
+              "text": "help verify service integrity and are often done using an"
             },
             {
               "type": "link",
@@ -2891,7 +2822,7 @@
             },
             {
               "type": "text",
-              "text": " endpoint.  Both Consul and Etcd have a built in "
+              "text": "endpoint. Both Consul and Etcd have a built in"
             },
             {
               "type": "link",
@@ -2900,7 +2831,7 @@
             },
             {
               "type": "text",
-              "text": " that can be useful for storing config values and other shared data."
+              "text": "that can be useful for storing config values and other shared data."
             }
           ]
         },
@@ -2940,37 +2871,32 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "Intro to architecting systems for scale",
-                "href": "http://lethain.com/introduction-to-architecting-systems-for-scale"
+                "type": "text",
+                "text": "Intro to architecting systems for scale"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Crack the system design interview",
-                "href": "http://www.puncsky.com/blog/2016-02-13-crack-the-system-design-interview"
+                "type": "text",
+                "text": "Crack the system design interview"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Service oriented architecture",
-                "href": "https://en.wikipedia.org/wiki/Service-oriented_architecture"
+                "type": "text",
+                "text": "Service oriented architecture"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Introduction to Zookeeper",
-                "href": "http://www.slideshare.net/sauravhaloi/introduction-to-apache-zookeeper"
+                "type": "text",
+                "text": "Introduction to Zookeeper"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Here's what you need to know about building microservices",
-                "href": "https://cloudncode.wordpress.com/2016/07/22/msa-getting-started/"
+                "type": "text",
+                "text": "Here's what you need to know about building microservices"
               }
             ]
           ]
@@ -2982,13 +2908,11 @@
       "title": "Database",
       "nodes": [
         {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "   Source: Scaling up to your first 10 million users "
-            }
-          ]
+          "type": "figure",
+          "src": "primer/Xkm5CXz.png",
+          "alt": "",
+          "caption": "",
+          "source": "Scaling up to your first 10 million users"
         },
         {
           "type": "heading",
@@ -3014,12 +2938,11 @@
             },
             {
               "type": "text",
-              "text": " is a set of properties of relational database "
+              "text": "is a set of properties of relational database"
             },
             {
-              "type": "link",
-              "text": "transactions",
-              "href": "https://en.wikipedia.org/wiki/Database_transaction"
+              "type": "text",
+              "text": "transactions"
             },
             {
               "type": "text",
@@ -3038,7 +2961,7 @@
               },
               {
                 "type": "text",
-                "text": " - Each transaction is all or nothing"
+                "text": "- Each transaction is all or nothing"
               }
             ],
             [
@@ -3048,7 +2971,7 @@
               },
               {
                 "type": "text",
-                "text": " - Any transaction will bring the database from one valid state to another"
+                "text": "- Any transaction will bring the database from one valid state to another"
               }
             ],
             [
@@ -3058,7 +2981,7 @@
               },
               {
                 "type": "text",
-                "text": " - Executing transactions concurrently has the same results as if the transactions were executed serially"
+                "text": "- Executing transactions concurrently has the same results as if the transactions were executed serially"
               }
             ],
             [
@@ -3068,7 +2991,7 @@
               },
               {
                 "type": "text",
-                "text": " - Once a transaction has been committed, it will remain so"
+                "text": "- Once a transaction has been committed, it will remain so"
               }
             ]
           ]
@@ -3078,7 +3001,7 @@
           "content": [
             {
               "type": "text",
-              "text": "There are many techniques to scale a relational database: "
+              "text": "There are many techniques to scale a relational database:"
             },
             {
               "type": "strong",
@@ -3086,7 +3009,7 @@
             },
             {
               "type": "text",
-              "text": ", "
+              "text": ","
             },
             {
               "type": "strong",
@@ -3094,7 +3017,7 @@
             },
             {
               "type": "text",
-              "text": ", "
+              "text": ","
             },
             {
               "type": "strong",
@@ -3102,7 +3025,7 @@
             },
             {
               "type": "text",
-              "text": ", "
+              "text": ","
             },
             {
               "type": "strong",
@@ -3110,7 +3033,7 @@
             },
             {
               "type": "text",
-              "text": ", "
+              "text": ","
             },
             {
               "type": "strong",
@@ -3118,7 +3041,7 @@
             },
             {
               "type": "text",
-              "text": ", and "
+              "text": ", and"
             },
             {
               "type": "strong",
@@ -3141,18 +3064,16 @@
           "content": [
             {
               "type": "text",
-              "text": "The master serves reads and writes, replicating writes to one or more slaves, which serve only reads.  Slaves can also replicate to additional slaves in a tree-like fashion.  If the master goes offline, the system can continue to operate in read-only mode until a slave is promoted to a master or a new master is provisioned."
+              "text": "The master serves reads and writes, replicating writes to one or more slaves, which serve only reads. Slaves can also replicate to additional slaves in a tree-like fashion. If the master goes offline, the system can continue to operate in read-only mode until a slave is promoted to a master or a new master is provisioned."
             }
           ]
         },
         {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "   Source: Scalability, availability, stability, patterns "
-            }
-          ]
+          "type": "figure",
+          "src": "primer/C9ioGtn.png",
+          "alt": "",
+          "caption": "",
+          "source": "Scalability, availability, stability, patterns"
         },
         {
           "type": "heading",
@@ -3173,7 +3094,7 @@
             [
               {
                 "type": "text",
-                "text": "See "
+                "text": "See"
               },
               {
                 "type": "link",
@@ -3182,7 +3103,7 @@
               },
               {
                 "type": "text",
-                "text": " for points related to "
+                "text": "for points related to"
               },
               {
                 "type": "strong",
@@ -3190,7 +3111,7 @@
               },
               {
                 "type": "text",
-                "text": " master-slave and master-master."
+                "text": "master-slave and master-master."
               }
             ]
           ]
@@ -3206,18 +3127,16 @@
           "content": [
             {
               "type": "text",
-              "text": "Both masters serve reads and writes and coordinate with each other on writes.  If either master goes down, the system can continue to operate with both reads and writes."
+              "text": "Both masters serve reads and writes and coordinate with each other on writes. If either master goes down, the system can continue to operate with both reads and writes."
             }
           ]
         },
         {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "   Source: Scalability, availability, stability, patterns "
-            }
-          ]
+          "type": "figure",
+          "src": "primer/krAHLGg.png",
+          "alt": "",
+          "caption": "",
+          "source": "Scalability, availability, stability, patterns"
         },
         {
           "type": "heading",
@@ -3250,7 +3169,7 @@
             [
               {
                 "type": "text",
-                "text": "See "
+                "text": "See"
               },
               {
                 "type": "link",
@@ -3259,7 +3178,7 @@
               },
               {
                 "type": "text",
-                "text": " for points related to "
+                "text": "for points related to"
               },
               {
                 "type": "strong",
@@ -3267,7 +3186,7 @@
               },
               {
                 "type": "text",
-                "text": " master-slave and master-master."
+                "text": "master-slave and master-master."
               }
             ]
           ]
@@ -3291,7 +3210,7 @@
             [
               {
                 "type": "text",
-                "text": "Writes are replayed to the read replicas.  If there are a lot of writes, the read replicas can get bogged down with replaying writes and can't do as many reads."
+                "text": "Writes are replayed to the read replicas. If there are a lot of writes, the read replicas can get bogged down with replaying writes and can't do as many reads."
               }
             ],
             [
@@ -3326,16 +3245,14 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "Scalability, availability, stability, patterns",
-                "href": "http://www.slideshare.net/jboner/scalability-availability-stability-patterns/"
+                "type": "text",
+                "text": "Scalability, availability, stability, patterns"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Multi-master replication",
-                "href": "https://en.wikipedia.org/wiki/Multi-master_replication"
+                "type": "text",
+                "text": "Multi-master replication"
               }
             ]
           ]
@@ -3347,20 +3264,18 @@
           "id": "federation"
         },
         {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "   Source: Scaling up to your first 10 million users "
-            }
-          ]
+          "type": "figure",
+          "src": "primer/U3qV33e.png",
+          "alt": "",
+          "caption": "",
+          "source": "Scaling up to your first 10 million users"
         },
         {
           "type": "paragraph",
           "content": [
             {
               "type": "text",
-              "text": "Federation (or functional partitioning) splits up databases by function.  For example, instead of a single, monolithic database, you could have three databases: "
+              "text": "Federation (or functional partitioning) splits up databases by function. For example, instead of a single, monolithic database, you could have three databases:"
             },
             {
               "type": "strong",
@@ -3368,7 +3283,7 @@
             },
             {
               "type": "text",
-              "text": ", "
+              "text": ","
             },
             {
               "type": "strong",
@@ -3376,7 +3291,7 @@
             },
             {
               "type": "text",
-              "text": ", and "
+              "text": ", and"
             },
             {
               "type": "strong",
@@ -3384,7 +3299,7 @@
             },
             {
               "type": "text",
-              "text": ", resulting in less read and write traffic to each database and therefore less replication lag.  Smaller databases result in more data that can fit in memory, which in turn results in more cache hits due to improved cache locality.  With no single central master serializing writes you can write in parallel, increasing throughput."
+              "text": ", resulting in less read and write traffic to each database and therefore less replication lag. Smaller databases result in more data that can fit in memory, which in turn results in more cache hits due to improved cache locality. With no single central master serializing writes you can write in parallel, increasing throughput."
             }
           ]
         },
@@ -3413,12 +3328,11 @@
             [
               {
                 "type": "text",
-                "text": "Joining data from two databases is more complex with a "
+                "text": "Joining data from two databases is more complex with a"
               },
               {
-                "type": "link",
-                "text": "server link",
-                "href": "http://stackoverflow.com/questions/5145637/querying-data-by-joining-two-tables-in-two-database-on-different-servers"
+                "type": "text",
+                "text": "server link"
               },
               {
                 "type": "text",
@@ -3445,9 +3359,8 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "Scaling up to your first 10 million users",
-                "href": "https://www.youtube.com/watch?v=kKjm4ehYiMs"
+                "type": "text",
+                "text": "Scaling up to your first 10 million users"
               }
             ]
           ]
@@ -3459,11 +3372,18 @@
           "id": "sharding"
         },
         {
+          "type": "figure",
+          "src": "primer/wU8x5Id.png",
+          "alt": "",
+          "caption": "",
+          "source": "Scalability, availability, stability, patterns"
+        },
+        {
           "type": "paragraph",
           "content": [
             {
               "type": "text",
-              "text": "   Source: Scalability, availability, stability, patterns "
+              "text": "Sharding distributes data across different databases such that each database can only manage a subset of the data. Taking a users database as an example, as the number of users increases, more shards are added to the cluster."
             }
           ]
         },
@@ -3472,16 +3392,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Sharding distributes data across different databases such that each database can only manage a subset of the data.  Taking a users database as an example, as the number of users increases, more shards are added to the cluster."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "Similar to the advantages of "
+              "text": "Similar to the advantages of"
             },
             {
               "type": "link",
@@ -3490,7 +3401,7 @@
             },
             {
               "type": "text",
-              "text": ", sharding results in less read and write traffic, less replication, and more cache hits.  Index size is also reduced, which generally improves performance with faster queries.  If one shard goes down, the other shards are still operational, although you'll want to add some form of replication to avoid data loss.  Like federation, there is no single central master serializing writes, allowing you to write in parallel with increased throughput."
+              "text": ", sharding results in less read and write traffic, less replication, and more cache hits. Index size is also reduced, which generally improves performance with faster queries. If one shard goes down, the other shards are still operational, although you'll want to add some form of replication to avoid data loss. Like federation, there is no single central master serializing writes, allowing you to write in parallel with increased throughput."
             }
           ]
         },
@@ -3522,7 +3433,7 @@
             [
               {
                 "type": "text",
-                "text": "Data distribution can become lopsided in a shard.  For example, a set of power users on a shard could result in increased load to that shard compared to others."
+                "text": "Data distribution can become lopsided in a shard. For example, a set of power users on a shard could result in increased load to that shard compared to others."
               }
             ]
           ]
@@ -3534,16 +3445,15 @@
             [
               {
                 "type": "text",
-                "text": "Rebalancing adds additional complexity.  A sharding function based on "
-              },
-              {
-                "type": "link",
-                "text": "consistent hashing",
-                "href": "http://www.paperplanes.de/2011/12/9/the-magic-of-consistent-hashing.html"
+                "text": "Rebalancing adds additional complexity. A sharding function based on"
               },
               {
                 "type": "text",
-                "text": " can reduce the amount of transferred data."
+                "text": "consistent hashing"
+              },
+              {
+                "type": "text",
+                "text": "can reduce the amount of transferred data."
               }
             ]
           ]
@@ -3578,16 +3488,14 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "The coming of the shard",
-                "href": "http://highscalability.com/blog/2009/8/6/an-unorthodox-approach-to-database-design-the-coming-of-the.html"
+                "type": "text",
+                "text": "The coming of the shard"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Shard database architecture",
-                "href": "https://en.wikipedia.org/wiki/Shard_(database_architecture"
+                "type": "text",
+                "text": "Shard database architecture"
               },
               {
                 "type": "text",
@@ -3596,9 +3504,8 @@
             ],
             [
               {
-                "type": "link",
-                "text": "Consistent hashing",
-                "href": "http://www.paperplanes.de/2011/12/9/the-magic-of-consistent-hashing.html"
+                "type": "text",
+                "text": "Consistent hashing"
               }
             ]
           ]
@@ -3614,25 +3521,23 @@
           "content": [
             {
               "type": "text",
-              "text": "Denormalization attempts to improve read performance at the expense of some write performance.  Redundant copies of the data are written in multiple tables to avoid expensive joins.  Some RDBMS such as "
-            },
-            {
-              "type": "link",
-              "text": "PostgreSQL",
-              "href": "https://en.wikipedia.org/wiki/PostgreSQL"
+              "text": "Denormalization attempts to improve read performance at the expense of some write performance. Redundant copies of the data are written in multiple tables to avoid expensive joins. Some RDBMS such as"
             },
             {
               "type": "text",
-              "text": " and Oracle support "
-            },
-            {
-              "type": "link",
-              "text": "materialized views",
-              "href": "https://en.wikipedia.org/wiki/Materialized_view"
+              "text": "PostgreSQL"
             },
             {
               "type": "text",
-              "text": " which handle the work of storing redundant information and keeping redundant copies consistent."
+              "text": "and Oracle support"
+            },
+            {
+              "type": "text",
+              "text": "materialized views"
+            },
+            {
+              "type": "text",
+              "text": "which handle the work of storing redundant information and keeping redundant copies consistent."
             }
           ]
         },
@@ -3641,7 +3546,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Once data becomes distributed with techniques such as "
+              "text": "Once data becomes distributed with techniques such as"
             },
             {
               "type": "link",
@@ -3650,7 +3555,7 @@
             },
             {
               "type": "text",
-              "text": " and "
+              "text": "and"
             },
             {
               "type": "link",
@@ -3659,7 +3564,7 @@
             },
             {
               "type": "text",
-              "text": ", managing joins across data centers further increases complexity.  Denormalization might circumvent the need for such complex joins."
+              "text": ", managing joins across data centers further increases complexity. Denormalization might circumvent the need for such complex joins."
             }
           ]
         },
@@ -3668,7 +3573,7 @@
           "content": [
             {
               "type": "text",
-              "text": "In most systems, reads can heavily outnumber writes 100:1 or even 1000:1.  A read resulting in a complex database join can be very expensive, spending a significant amount of time on disk operations."
+              "text": "In most systems, reads can heavily outnumber writes 100:1 or even 1000:1. A read resulting in a complex database join can be very expensive, spending a significant amount of time on disk operations."
             }
           ]
         },
@@ -3714,9 +3619,8 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "Denormalization",
-                "href": "https://en.wikipedia.org/wiki/Denormalization"
+                "type": "text",
+                "text": "Denormalization"
               }
             ]
           ]
@@ -3732,16 +3636,15 @@
           "content": [
             {
               "type": "text",
-              "text": "SQL tuning is a broad topic and many "
-            },
-            {
-              "type": "link",
-              "text": "books",
-              "href": "https://www.amazon.com/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=sql+tuning"
+              "text": "SQL tuning is a broad topic and many"
             },
             {
               "type": "text",
-              "text": " have been written as reference."
+              "text": "books"
+            },
+            {
+              "type": "text",
+              "text": "have been written as reference."
             }
           ]
         },
@@ -3750,7 +3653,7 @@
           "content": [
             {
               "type": "text",
-              "text": "It's important to "
+              "text": "It's important to"
             },
             {
               "type": "strong",
@@ -3758,7 +3661,7 @@
             },
             {
               "type": "text",
-              "text": " and "
+              "text": "and"
             },
             {
               "type": "strong",
@@ -3766,7 +3669,7 @@
             },
             {
               "type": "text",
-              "text": " to simulate and uncover bottlenecks."
+              "text": "to simulate and uncover bottlenecks."
             }
           ]
         },
@@ -3781,12 +3684,11 @@
               },
               {
                 "type": "text",
-                "text": " - Simulate high-load situations with tools such as "
+                "text": "- Simulate high-load situations with tools such as"
               },
               {
-                "type": "link",
-                "text": "ab",
-                "href": "http://httpd.apache.org/docs/2.2/programs/ab.html"
+                "type": "text",
+                "text": "ab"
               },
               {
                 "type": "text",
@@ -3800,16 +3702,15 @@
               },
               {
                 "type": "text",
-                "text": " - Enable tools such as the "
-              },
-              {
-                "type": "link",
-                "text": "slow query log",
-                "href": "http://dev.mysql.com/doc/refman/5.7/en/slow-query-log.html"
+                "text": "- Enable tools such as the"
               },
               {
                 "type": "text",
-                "text": " to help track performance issues."
+                "text": "slow query log"
+              },
+              {
+                "type": "text",
+                "text": "to help track performance issues."
               }
             ]
           ]
@@ -3842,7 +3743,7 @@
             [
               {
                 "type": "text",
-                "text": "Use "
+                "text": "Use"
               },
               {
                 "type": "code",
@@ -3850,7 +3751,7 @@
               },
               {
                 "type": "text",
-                "text": " instead of "
+                "text": "instead of"
               },
               {
                 "type": "code",
@@ -3858,7 +3759,7 @@
               },
               {
                 "type": "text",
-                "text": " for fixed-length fields."
+                "text": "for fixed-length fields."
               }
             ]
           ]
@@ -3874,7 +3775,7 @@
               },
               {
                 "type": "text",
-                "text": " effectively allows for fast, random access, whereas with "
+                "text": "effectively allows for fast, random access, whereas with"
               },
               {
                 "type": "code",
@@ -3894,7 +3795,7 @@
             [
               {
                 "type": "text",
-                "text": "Use "
+                "text": "Use"
               },
               {
                 "type": "code",
@@ -3902,7 +3803,7 @@
               },
               {
                 "type": "text",
-                "text": " for large blocks of text such as blog posts.  "
+                "text": "for large blocks of text such as blog posts."
               },
               {
                 "type": "code",
@@ -3910,7 +3811,7 @@
               },
               {
                 "type": "text",
-                "text": " also allows for boolean searches.  Using a "
+                "text": "also allows for boolean searches. Using a"
               },
               {
                 "type": "code",
@@ -3918,13 +3819,13 @@
               },
               {
                 "type": "text",
-                "text": " field results in storing a pointer on disk that is used to locate the text block."
+                "text": "field results in storing a pointer on disk that is used to locate the text block."
               }
             ],
             [
               {
                 "type": "text",
-                "text": "Use "
+                "text": "Use"
               },
               {
                 "type": "code",
@@ -3932,13 +3833,13 @@
               },
               {
                 "type": "text",
-                "text": " for larger numbers up to 2^32 or 4 billion."
+                "text": "for larger numbers up to 2^32 or 4 billion."
               }
             ],
             [
               {
                 "type": "text",
-                "text": "Use "
+                "text": "Use"
               },
               {
                 "type": "code",
@@ -3946,13 +3847,13 @@
               },
               {
                 "type": "text",
-                "text": " for currency to avoid floating point representation errors."
+                "text": "for currency to avoid floating point representation errors."
               }
             ],
             [
               {
                 "type": "text",
-                "text": "Avoid storing large "
+                "text": "Avoid storing large"
               },
               {
                 "type": "code",
@@ -3970,13 +3871,13 @@
               },
               {
                 "type": "text",
-                "text": " is the largest number of characters that can be counted in an 8 bit number, often maximizing the use of a byte in some RDBMS."
+                "text": "is the largest number of characters that can be counted in an 8 bit number, often maximizing the use of a byte in some RDBMS."
               }
             ],
             [
               {
                 "type": "text",
-                "text": "Set the "
+                "text": "Set the"
               },
               {
                 "type": "code",
@@ -3984,12 +3885,11 @@
               },
               {
                 "type": "text",
-                "text": " constraint where applicable to "
+                "text": "constraint where applicable to"
               },
               {
-                "type": "link",
-                "text": "improve search performance",
-                "href": "http://stackoverflow.com/questions/1017239/how-do-null-values-affect-performance-in-a-database-search"
+                "type": "text",
+                "text": "improve search performance"
               },
               {
                 "type": "text",
@@ -4019,7 +3919,7 @@
               },
               {
                 "type": "text",
-                "text": ", "
+                "text": ","
               },
               {
                 "type": "code",
@@ -4027,7 +3927,7 @@
               },
               {
                 "type": "text",
-                "text": ", "
+                "text": ","
               },
               {
                 "type": "code",
@@ -4035,7 +3935,7 @@
               },
               {
                 "type": "text",
-                "text": ", "
+                "text": ","
               },
               {
                 "type": "code",
@@ -4049,16 +3949,15 @@
             [
               {
                 "type": "text",
-                "text": "Indices are usually represented as self-balancing "
-              },
-              {
-                "type": "link",
-                "text": "B-tree",
-                "href": "https://en.wikipedia.org/wiki/B-tree"
+                "text": "Indices are usually represented as self-balancing"
               },
               {
                 "type": "text",
-                "text": " that keeps data sorted and allows searches, sequential access, insertions, and deletions in logarithmic time."
+                "text": "B-tree"
+              },
+              {
+                "type": "text",
+                "text": "that keeps data sorted and allows searches, sequential access, insertions, and deletions in logarithmic time."
               }
             ],
             [
@@ -4099,7 +3998,7 @@
               },
               {
                 "type": "text",
-                "text": " where performance demands it."
+                "text": "where performance demands it."
               }
             ]
           ]
@@ -4135,21 +4034,19 @@
             [
               {
                 "type": "text",
-                "text": "In some cases, the "
-              },
-              {
-                "type": "link",
-                "text": "query cache",
-                "href": "https://dev.mysql.com/doc/refman/5.7/en/query-cache.html"
+                "text": "In some cases, the"
               },
               {
                 "type": "text",
-                "text": " could lead to "
+                "text": "query cache"
               },
               {
-                "type": "link",
-                "text": "performance issues",
-                "href": "https://www.percona.com/blog/2016/10/12/mysql-5-7-performance-tuning-immediately-after-installation/"
+                "type": "text",
+                "text": "could lead to"
+              },
+              {
+                "type": "text",
+                "text": "performance issues"
               },
               {
                 "type": "text",
@@ -4170,30 +4067,26 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "Tips for optimizing MySQL queries",
-                "href": "http://aiddroid.com/10-tips-optimizing-mysql-queries-dont-suck/"
+                "type": "text",
+                "text": "Tips for optimizing MySQL queries"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Is there a good reason i see VARCHAR(255) used so often?",
-                "href": "http://stackoverflow.com/questions/1217466/is-there-a-good-reason-i-see-varchar255-used-so-often-as-opposed-to-another-l"
+                "type": "text",
+                "text": "Is there a good reason i see VARCHAR(255) used so often?"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "How do null values affect performance?",
-                "href": "http://stackoverflow.com/questions/1017239/how-do-null-values-affect-performance-in-a-database-search"
+                "type": "text",
+                "text": "How do null values affect performance?"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Slow query log",
-                "href": "http://dev.mysql.com/doc/refman/5.7/en/slow-query-log.html"
+                "type": "text",
+                "text": "Slow query log"
               }
             ]
           ]
@@ -4209,7 +4102,7 @@
           "content": [
             {
               "type": "text",
-              "text": "NoSQL is a collection of data items represented in a "
+              "text": "NoSQL is a collection of data items represented in a"
             },
             {
               "type": "strong",
@@ -4217,7 +4110,7 @@
             },
             {
               "type": "text",
-              "text": ", "
+              "text": ","
             },
             {
               "type": "strong",
@@ -4225,7 +4118,7 @@
             },
             {
               "type": "text",
-              "text": ", "
+              "text": ","
             },
             {
               "type": "strong",
@@ -4233,7 +4126,7 @@
             },
             {
               "type": "text",
-              "text": ", or a "
+              "text": ", or a"
             },
             {
               "type": "strong",
@@ -4241,7 +4134,7 @@
             },
             {
               "type": "text",
-              "text": ".  Data is denormalized, and joins are generally done in the application code.  Most NoSQL stores lack true ACID transactions and favor "
+              "text": ". Data is denormalized, and joins are generally done in the application code. Most NoSQL stores lack true ACID transactions and favor"
             },
             {
               "type": "link",
@@ -4263,7 +4156,7 @@
             },
             {
               "type": "text",
-              "text": " is often used to describe the properties of NoSQL databases.  In comparison with the "
+              "text": "is often used to describe the properties of NoSQL databases. In comparison with the"
             },
             {
               "type": "link",
@@ -4287,7 +4180,7 @@
               },
               {
                 "type": "text",
-                "text": " - the system guarantees availability."
+                "text": "- the system guarantees availability."
               }
             ],
             [
@@ -4297,7 +4190,7 @@
               },
               {
                 "type": "text",
-                "text": " - the state of the system may change over time, even without input."
+                "text": "- the state of the system may change over time, even without input."
               }
             ],
             [
@@ -4307,7 +4200,7 @@
               },
               {
                 "type": "text",
-                "text": " - the system will become consistent over a period of time, given that the system doesn't receive input during that period."
+                "text": "- the system will become consistent over a period of time, given that the system doesn't receive input during that period."
               }
             ]
           ]
@@ -4317,7 +4210,7 @@
           "content": [
             {
               "type": "text",
-              "text": "In addition to choosing between "
+              "text": "In addition to choosing between"
             },
             {
               "type": "link",
@@ -4326,7 +4219,7 @@
             },
             {
               "type": "text",
-              "text": ", it is helpful to understand which type of NoSQL database best fits your use case(s).  We'll review "
+              "text": ", it is helpful to understand which type of NoSQL database best fits your use case(s). We'll review"
             },
             {
               "type": "strong",
@@ -4334,7 +4227,7 @@
             },
             {
               "type": "text",
-              "text": ", "
+              "text": ","
             },
             {
               "type": "strong",
@@ -4342,7 +4235,7 @@
             },
             {
               "type": "text",
-              "text": ", "
+              "text": ","
             },
             {
               "type": "strong",
@@ -4350,7 +4243,7 @@
             },
             {
               "type": "text",
-              "text": ", and "
+              "text": ", and"
             },
             {
               "type": "strong",
@@ -4358,7 +4251,7 @@
             },
             {
               "type": "text",
-              "text": " in the next section."
+              "text": "in the next section."
             }
           ]
         },
@@ -4382,16 +4275,15 @@
           "content": [
             {
               "type": "text",
-              "text": "A key-value store generally allows for O(1) reads and writes and is often backed by memory or SSD.  Data stores can maintain keys in "
-            },
-            {
-              "type": "link",
-              "text": "lexicographic order",
-              "href": "https://en.wikipedia.org/wiki/Lexicographical_order"
+              "text": "A key-value store generally allows for O(1) reads and writes and is often backed by memory or SSD. Data stores can maintain keys in"
             },
             {
               "type": "text",
-              "text": ", allowing efficient retrieval of key ranges.  Key-value stores can allow for storing of metadata with a value."
+              "text": "lexicographic order"
+            },
+            {
+              "type": "text",
+              "text": ", allowing efficient retrieval of key ranges. Key-value stores can allow for storing of metadata with a value."
             }
           ]
         },
@@ -4400,7 +4292,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Key-value stores provide high performance and are often used for simple data models or for rapidly-changing data, such as an in-memory cache layer.  Since they offer only a limited set of operations, complexity is shifted to the application layer if additional operations are needed."
+              "text": "Key-value stores provide high performance and are often used for simple data models or for rapidly-changing data, such as an in-memory cache layer. Since they offer only a limited set of operations, complexity is shifted to the application layer if additional operations are needed."
             }
           ]
         },
@@ -4425,30 +4317,26 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "Key-value database",
-                "href": "https://en.wikipedia.org/wiki/Key-value_database"
+                "type": "text",
+                "text": "Key-value database"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Disadvantages of key-value stores",
-                "href": "http://stackoverflow.com/questions/4056093/what-are-the-disadvantages-of-using-a-key-value-table-over-nullable-columns-or"
+                "type": "text",
+                "text": "Disadvantages of key-value stores"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Redis architecture",
-                "href": "http://qnimate.com/overview-of-redis-architecture/"
+                "type": "text",
+                "text": "Redis architecture"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Memcached architecture",
-                "href": "https://adayinthelifeof.nl/2011/02/06/memcache-internals/"
+                "type": "text",
+                "text": "Memcached architecture"
               }
             ]
           ]
@@ -4473,7 +4361,7 @@
           "content": [
             {
               "type": "text",
-              "text": "A document store is centered around documents (XML, JSON, binary, etc), where a document stores all information for a given object.  Document stores provide APIs or a query language to query based on the internal structure of the document itself.  "
+              "text": "A document store is centered around documents (XML, JSON, binary, etc), where a document stores all information for a given object. Document stores provide APIs or a query language to query based on the internal structure of the document itself."
             },
             {
               "type": "emphasis",
@@ -4486,7 +4374,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Based on the underlying implementation, documents are organized by collections, tags, metadata, or directories.  Although documents can be organized or grouped together, documents may have fields that are completely different from each other."
+              "text": "Based on the underlying implementation, documents are organized by collections, tags, metadata, or directories. Although documents can be organized or grouped together, documents may have fields that are completely different from each other."
             }
           ]
         },
@@ -4495,34 +4383,31 @@
           "content": [
             {
               "type": "text",
-              "text": "Some document stores like "
-            },
-            {
-              "type": "link",
-              "text": "MongoDB",
-              "href": "https://www.mongodb.com/mongodb-architecture"
+              "text": "Some document stores like"
             },
             {
               "type": "text",
-              "text": " and "
-            },
-            {
-              "type": "link",
-              "text": "CouchDB",
-              "href": "https://blog.couchdb.org/2016/08/01/couchdb-2-0-architecture/"
+              "text": "MongoDB"
             },
             {
               "type": "text",
-              "text": " also provide a SQL-like language to perform complex queries.  "
-            },
-            {
-              "type": "link",
-              "text": "DynamoDB",
-              "href": "http://www.read.seas.harvard.edu/~kohler/class/cs239-w08/decandia07dynamo.pdf"
+              "text": "and"
             },
             {
               "type": "text",
-              "text": " supports both key-values and documents."
+              "text": "CouchDB"
+            },
+            {
+              "type": "text",
+              "text": "also provide a SQL-like language to perform complex queries."
+            },
+            {
+              "type": "text",
+              "text": "DynamoDB"
+            },
+            {
+              "type": "text",
+              "text": "supports both key-values and documents."
             }
           ]
         },
@@ -4547,30 +4432,26 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "Document-oriented database",
-                "href": "https://en.wikipedia.org/wiki/Document-oriented_database"
+                "type": "text",
+                "text": "Document-oriented database"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "MongoDB architecture",
-                "href": "https://www.mongodb.com/mongodb-architecture"
+                "type": "text",
+                "text": "MongoDB architecture"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "CouchDB architecture",
-                "href": "https://blog.couchdb.org/2016/08/01/couchdb-2-0-architecture/"
+                "type": "text",
+                "text": "CouchDB architecture"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Elasticsearch architecture",
-                "href": "https://www.elastic.co/blog/found-elasticsearch-from-the-bottom-up"
+                "type": "text",
+                "text": "Elasticsearch architecture"
               }
             ]
           ]
@@ -4582,20 +4463,18 @@
           "id": "wide-column-store"
         },
         {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "   Source: SQL & NoSQL, a brief history "
-            }
-          ]
+          "type": "figure",
+          "src": "primer/n16iOGk.png",
+          "alt": "",
+          "caption": "",
+          "source": "SQL & NoSQL, a brief history"
         },
         {
           "type": "quote",
           "content": [
             {
               "type": "text",
-              "text": "Abstraction: nested map "
+              "text": "Abstraction: nested map"
             },
             {
               "type": "code",
@@ -4608,7 +4487,7 @@
           "content": [
             {
               "type": "text",
-              "text": "A wide column store's basic unit of data is a column (name/value pair).  A column can be grouped in column families (analogous to a SQL table).  Super column families further group column families.  You can access each column independently with a row key, and columns with the same row key form a row.  Each value contains a timestamp for versioning and for conflict resolution."
+              "text": "A wide column store's basic unit of data is a column (name/value pair). A column can be grouped in column families (analogous to a SQL table). Super column families further group column families. You can access each column independently with a row key, and columns with the same row key form a row. Each value contains a timestamp for versioning and for conflict resolution."
             }
           ]
         },
@@ -4617,34 +4496,31 @@
           "content": [
             {
               "type": "text",
-              "text": "Google introduced "
-            },
-            {
-              "type": "link",
-              "text": "Bigtable",
-              "href": "http://www.read.seas.harvard.edu/~kohler/class/cs239-w08/chang06bigtable.pdf"
+              "text": "Google introduced"
             },
             {
               "type": "text",
-              "text": " as the first wide column store, which influenced the open-source "
-            },
-            {
-              "type": "link",
-              "text": "HBase",
-              "href": "https://www.edureka.co/blog/hbase-architecture/"
+              "text": "Bigtable"
             },
             {
               "type": "text",
-              "text": " often-used in the Hadoop ecosystem, and "
-            },
-            {
-              "type": "link",
-              "text": "Cassandra",
-              "href": "http://docs.datastax.com/en/cassandra/3.0/cassandra/architecture/archIntro.html"
+              "text": "as the first wide column store, which influenced the open-source"
             },
             {
               "type": "text",
-              "text": " from Facebook.  Stores such as BigTable, HBase, and Cassandra maintain keys in lexicographic order, allowing efficient retrieval of selective key ranges."
+              "text": "HBase"
+            },
+            {
+              "type": "text",
+              "text": "often-used in the Hadoop ecosystem, and"
+            },
+            {
+              "type": "text",
+              "text": "Cassandra"
+            },
+            {
+              "type": "text",
+              "text": "from Facebook. Stores such as BigTable, HBase, and Cassandra maintain keys in lexicographic order, allowing efficient retrieval of selective key ranges."
             }
           ]
         },
@@ -4653,7 +4529,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Wide column stores offer high availability and high scalability.  They are often used for very large data sets."
+              "text": "Wide column stores offer high availability and high scalability. They are often used for very large data sets."
             }
           ]
         },
@@ -4669,30 +4545,26 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "SQL & NoSQL, a brief history",
-                "href": "http://blog.grio.com/2015/11/sql-nosql-a-brief-history.html"
+                "type": "text",
+                "text": "SQL & NoSQL, a brief history"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Bigtable architecture",
-                "href": "http://www.read.seas.harvard.edu/~kohler/class/cs239-w08/chang06bigtable.pdf"
+                "type": "text",
+                "text": "Bigtable architecture"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "HBase architecture",
-                "href": "https://www.edureka.co/blog/hbase-architecture/"
+                "type": "text",
+                "text": "HBase architecture"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Cassandra architecture",
-                "href": "http://docs.datastax.com/en/cassandra/3.0/cassandra/architecture/archIntro.html"
+                "type": "text",
+                "text": "Cassandra architecture"
               }
             ]
           ]
@@ -4704,13 +4576,11 @@
           "id": "graph-database"
         },
         {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "   Source: Graph database "
-            }
-          ]
+          "type": "figure",
+          "src": "primer/fNcl65g.png",
+          "alt": "",
+          "caption": "",
+          "source": "Graph database"
         },
         {
           "type": "quote",
@@ -4726,7 +4596,7 @@
           "content": [
             {
               "type": "text",
-              "text": "In a graph database, each node is a record and each arc is a relationship between two nodes.  Graph databases are optimized to represent complex relationships with many foreign keys or many-to-many relationships."
+              "text": "In a graph database, each node is a record and each arc is a relationship between two nodes. Graph databases are optimized to represent complex relationships with many foreign keys or many-to-many relationships."
             }
           ]
         },
@@ -4735,7 +4605,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Graphs databases offer high performance for data models with complex relationships, such as a social network.  They are relatively new and are not yet widely-used; it might be more difficult to find development tools and resources.  Many graphs can only be accessed with "
+              "text": "Graphs databases offer high performance for data models with complex relationships, such as a social network. They are relatively new and are not yet widely-used; it might be more difficult to find development tools and resources. Many graphs can only be accessed with"
             },
             {
               "type": "link",
@@ -4760,23 +4630,20 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "Graph database",
-                "href": "https://en.wikipedia.org/wiki/Graph_database"
+                "type": "text",
+                "text": "Graph database"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Neo4j",
-                "href": "https://neo4j.com/"
+                "type": "text",
+                "text": "Neo4j"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "FlockDB",
-                "href": "https://blog.twitter.com/2010/introducing-flockdb"
+                "type": "text",
+                "text": "FlockDB"
               }
             ]
           ]
@@ -4793,37 +4660,32 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "Explanation of base terminology",
-                "href": "http://stackoverflow.com/questions/3342497/explanation-of-base-terminology"
+                "type": "text",
+                "text": "Explanation of base terminology"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "NoSQL databases a survey and decision guidance",
-                "href": "https://medium.com/baqend-blog/nosql-databases-a-survey-and-decision-guidance-ea7823a822d#.wskogqenq"
+                "type": "text",
+                "text": "NoSQL databases a survey and decision guidance"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Scalability",
-                "href": "https://web.archive.org/web/20220602114024/https://www.lecloud.net/post/7994751381/scalability-for-dummies-part-2-database"
+                "type": "text",
+                "text": "Scalability"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Introduction to NoSQL",
-                "href": "https://www.youtube.com/watch?v=qI_g07C_Q5I"
+                "type": "text",
+                "text": "Introduction to NoSQL"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "NoSQL patterns",
-                "href": "http://horicky.blogspot.com/2009/11/nosql-patterns.html"
+                "type": "text",
+                "text": "NoSQL patterns"
               }
             ]
           ]
@@ -4835,20 +4697,18 @@
           "id": "sql-or-nosql"
         },
         {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "   Source: Transitioning from RDBMS to NoSQL "
-            }
-          ]
+          "type": "figure",
+          "src": "primer/wXGqG5f.png",
+          "alt": "",
+          "caption": "",
+          "source": "Transitioning from RDBMS to NoSQL"
         },
         {
           "type": "paragraph",
           "content": [
             {
               "type": "text",
-              "text": "Reasons for "
+              "text": "Reasons for"
             },
             {
               "type": "strong",
@@ -4919,7 +4779,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Reasons for "
+              "text": "Reasons for"
             },
             {
               "type": "strong",
@@ -5036,16 +4896,14 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "Scaling up to your first 10 million users",
-                "href": "https://www.youtube.com/watch?v=kKjm4ehYiMs"
+                "type": "text",
+                "text": "Scaling up to your first 10 million users"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "SQL vs NoSQL differences",
-                "href": "https://www.sitepoint.com/sql-vs-nosql-differences/"
+                "type": "text",
+                "text": "SQL vs NoSQL differences"
               }
             ]
           ]
@@ -5057,11 +4915,18 @@
       "title": "Cache",
       "nodes": [
         {
+          "type": "figure",
+          "src": "primer/Q6z24La.png",
+          "alt": "",
+          "caption": "",
+          "source": "Scalable system design patterns"
+        },
+        {
           "type": "paragraph",
           "content": [
             {
               "type": "text",
-              "text": "   Source: Scalable system design patterns "
+              "text": "Caching improves page load times and can reduce the load on your servers and databases. In this model, the dispatcher will first lookup if the request has been made before and try to find the previous result to return, in order to save the actual execution."
             }
           ]
         },
@@ -5070,16 +4935,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Caching improves page load times and can reduce the load on your servers and databases.  In this model, the dispatcher will first lookup if the request has been made before and try to find the previous result to return, in order to save the actual execution."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "Databases often benefit from a uniform distribution of reads and writes across its partitions.  Popular items can skew the distribution, causing bottlenecks.  Putting a cache in front of a database can help absorb uneven loads and spikes in traffic."
+              "text": "Databases often benefit from a uniform distribution of reads and writes across its partitions. Popular items can skew the distribution, causing bottlenecks. Putting a cache in front of a database can help absorb uneven loads and spikes in traffic."
             }
           ]
         },
@@ -5094,7 +4950,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Caches can be located on the client side (OS or browser), "
+              "text": "Caches can be located on the client side (OS or browser),"
             },
             {
               "type": "link",
@@ -5123,7 +4979,7 @@
             },
             {
               "type": "text",
-              "text": " are considered a type of cache."
+              "text": "are considered a type of cache."
             }
           ]
         },
@@ -5143,16 +4999,15 @@
             },
             {
               "type": "text",
-              "text": " and caches such as "
-            },
-            {
-              "type": "link",
-              "text": "Varnish",
-              "href": "https://www.varnish-cache.org/"
+              "text": "and caches such as"
             },
             {
               "type": "text",
-              "text": " can serve static and dynamic content directly.  Web servers can also cache requests, returning responses without having to contact application servers."
+              "text": "Varnish"
+            },
+            {
+              "type": "text",
+              "text": "can serve static and dynamic content directly. Web servers can also cache requests, returning responses without having to contact application servers."
             }
           ]
         },
@@ -5167,7 +5022,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Your database usually includes some level of caching in a default configuration, optimized for a generic use case.  Tweaking these settings for specific usage patterns can further boost performance."
+              "text": "Your database usually includes some level of caching in a default configuration, optimized for a generic use case. Tweaking these settings for specific usage patterns can further boost performance."
             }
           ]
         },
@@ -5182,21 +5037,19 @@
           "content": [
             {
               "type": "text",
-              "text": "In-memory caches such as Memcached and Redis are key-value stores between your application and your data storage.  Since the data is held in RAM, it is much faster than typical databases where data is stored on disk.  RAM is more limited than disk, so "
-            },
-            {
-              "type": "link",
-              "text": "cache invalidation",
-              "href": "https://en.wikipedia.org/wiki/Cache_algorithms"
+              "text": "In-memory caches such as Memcached and Redis are key-value stores between your application and your data storage. Since the data is held in RAM, it is much faster than typical databases where data is stored on disk. RAM is more limited than disk, so"
             },
             {
               "type": "text",
-              "text": " algorithms such as "
+              "text": "cache invalidation"
             },
             {
-              "type": "link",
-              "text": "least recently used (LRU)",
-              "href": "https://en.wikipedia.org/wiki/Cache_replacement_policies#Least_recently_used_(LRU"
+              "type": "text",
+              "text": "algorithms such as"
+            },
+            {
+              "type": "text",
+              "text": "least recently used (LRU)"
             },
             {
               "type": "text",
@@ -5236,7 +5089,7 @@
           "content": [
             {
               "type": "text",
-              "text": "There are multiple levels you can cache that fall into two general categories: "
+              "text": "There are multiple levels you can cache that fall into two general categories:"
             },
             {
               "type": "strong",
@@ -5244,7 +5097,7 @@
             },
             {
               "type": "text",
-              "text": " and "
+              "text": "and"
             },
             {
               "type": "strong",
@@ -5306,7 +5159,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Whenever you query the database, hash the query as a key and store the result to the cache.  This approach suffers from expiration issues:"
+              "text": "Whenever you query the database, hash the query as a key and store the result to the cache. This approach suffers from expiration issues:"
             }
           ]
         },
@@ -5339,7 +5192,7 @@
           "content": [
             {
               "type": "text",
-              "text": "See your data as an object, similar to what you do with your application code.  Have your application assemble the dataset from the database into a class instance or a data structure(s):"
+              "text": "See your data as an object, similar to what you do with your application code. Have your application assemble the dataset from the database into a class instance or a data structure(s):"
             }
           ]
         },
@@ -5422,20 +5275,18 @@
           "id": "cache-aside"
         },
         {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "   Source: From cache to in-memory data grid "
-            }
-          ]
+          "type": "figure",
+          "src": "primer/ONjORqk.png",
+          "alt": "",
+          "caption": "",
+          "source": "From cache to in-memory data grid"
         },
         {
           "type": "paragraph",
           "content": [
             {
               "type": "text",
-              "text": "The application is responsible for reading and writing from storage.  The cache does not interact with storage directly.  The application does the following:"
+              "text": "The application is responsible for reading and writing from storage. The cache does not interact with storage directly. The application does the following:"
             }
           ]
         },
@@ -5478,13 +5329,12 @@
           "type": "paragraph",
           "content": [
             {
-              "type": "link",
-              "text": "Memcached",
-              "href": "https://memcached.org/"
+              "type": "text",
+              "text": "Memcached"
             },
             {
               "type": "text",
-              "text": " is generally used in this manner."
+              "text": "is generally used in this manner."
             }
           ]
         },
@@ -5493,7 +5343,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Subsequent reads of data added to cache are fast.  Cache-aside is also referred to as lazy loading.  Only requested data is cached, which avoids filling up the cache with data that isn't requested."
+              "text": "Subsequent reads of data added to cache are fast. Cache-aside is also referred to as lazy loading. Only requested data is cached, which avoids filling up the cache with data that isn't requested."
             }
           ]
         },
@@ -5516,7 +5366,7 @@
             [
               {
                 "type": "text",
-                "text": "Data can become stale if it is updated in the database.  This issue is mitigated by setting a time-to-live (TTL) which forces an update of the cache entry, or by using write-through."
+                "text": "Data can become stale if it is updated in the database. This issue is mitigated by setting a time-to-live (TTL) which forces an update of the cache entry, or by using write-through."
               }
             ],
             [
@@ -5534,13 +5384,11 @@
           "id": "write-through"
         },
         {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "   Source: Scalability, availability, stability, patterns "
-            }
-          ]
+          "type": "figure",
+          "src": "primer/0vBc0hN.png",
+          "alt": "",
+          "caption": "",
+          "source": "Scalability, availability, stability, patterns"
         },
         {
           "type": "paragraph",
@@ -5608,7 +5456,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Write-through is a slow overall operation due to the write operation, but subsequent reads of just written data are fast.  Users are generally more tolerant of latency when updating data than reading data.  Data in the cache is not stale."
+              "text": "Write-through is a slow overall operation due to the write operation, but subsequent reads of just written data are fast. Users are generally more tolerant of latency when updating data than reading data. Data in the cache is not stale."
             }
           ]
         },
@@ -5625,7 +5473,7 @@
             [
               {
                 "type": "text",
-                "text": "When a new node is created due to failure or scaling, the new node will not cache entries until the entry is updated in the database.  Cache-aside in conjunction with write through can mitigate this issue."
+                "text": "When a new node is created due to failure or scaling, the new node will not cache entries until the entry is updated in the database. Cache-aside in conjunction with write through can mitigate this issue."
               }
             ],
             [
@@ -5643,13 +5491,11 @@
           "id": "write-behind-write-back"
         },
         {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "   Source: Scalability, availability, stability, patterns "
-            }
-          ]
+          "type": "figure",
+          "src": "primer/rgSrvjG.png",
+          "alt": "",
+          "caption": "",
+          "source": "Scalability, availability, stability, patterns"
         },
         {
           "type": "paragraph",
@@ -5709,13 +5555,11 @@
           "id": "refresh-ahead"
         },
         {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "   Source: From cache to in-memory data grid "
-            }
-          ]
+          "type": "figure",
+          "src": "primer/kxtjqgE.png",
+          "alt": "",
+          "caption": "",
+          "source": "From cache to in-memory data grid"
         },
         {
           "type": "paragraph",
@@ -5766,12 +5610,11 @@
             [
               {
                 "type": "text",
-                "text": "Need to maintain consistency between caches and the source of truth such as the database through "
+                "text": "Need to maintain consistency between caches and the source of truth such as the database through"
               },
               {
-                "type": "link",
-                "text": "cache invalidation",
-                "href": "https://en.wikipedia.org/wiki/Cache_algorithms"
+                "type": "text",
+                "text": "cache invalidation"
               },
               {
                 "type": "text",
@@ -5804,51 +5647,44 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "From cache to in-memory data grid",
-                "href": "http://www.slideshare.net/tmatyashovsky/from-cache-to-in-memory-data-grid-introduction-to-hazelcast"
+                "type": "text",
+                "text": "From cache to in-memory data grid"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Scalable system design patterns",
-                "href": "http://horicky.blogspot.com/2010/10/scalable-system-design-patterns.html"
+                "type": "text",
+                "text": "Scalable system design patterns"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Introduction to architecting systems for scale",
-                "href": "http://lethain.com/introduction-to-architecting-systems-for-scale/"
+                "type": "text",
+                "text": "Introduction to architecting systems for scale"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Scalability, availability, stability, patterns",
-                "href": "http://www.slideshare.net/jboner/scalability-availability-stability-patterns/"
+                "type": "text",
+                "text": "Scalability, availability, stability, patterns"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Scalability",
-                "href": "https://web.archive.org/web/20230126233752/https://www.lecloud.net/post/9246290032/scalability-for-dummies-part-3-cache"
+                "type": "text",
+                "text": "Scalability"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "AWS ElastiCache strategies",
-                "href": "http://docs.aws.amazon.com/AmazonElastiCache/latest/UserGuide/Strategies.html"
+                "type": "text",
+                "text": "AWS ElastiCache strategies"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Wikipedia",
-                "href": "https://en.wikipedia.org/wiki/Cache_(computing"
+                "type": "text",
+                "text": "Wikipedia"
               },
               {
                 "type": "text",
@@ -5864,20 +5700,18 @@
       "title": "Asynchronism",
       "nodes": [
         {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "   Source: Intro to architecting systems for scale "
-            }
-          ]
+          "type": "figure",
+          "src": "primer/54GYsSx.png",
+          "alt": "",
+          "caption": "",
+          "source": "Intro to architecting systems for scale"
         },
         {
           "type": "paragraph",
           "content": [
             {
               "type": "text",
-              "text": "Asynchronous workflows help reduce request times for expensive operations that would otherwise be performed in-line.  They can also help by doing time-consuming work in advance, such as periodic aggregation of data."
+              "text": "Asynchronous workflows help reduce request times for expensive operations that would otherwise be performed in-line. They can also help by doing time-consuming work in advance, such as periodic aggregation of data."
             }
           ]
         },
@@ -5892,7 +5726,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Message queues receive, hold, and deliver messages.  If an operation is too slow to perform inline, you can use a message queue with the following workflow:"
+              "text": "Message queues receive, hold, and deliver messages. If an operation is too slow to perform inline, you can use a message queue with the following workflow:"
             }
           ]
         },
@@ -5919,7 +5753,7 @@
           "content": [
             {
               "type": "text",
-              "text": "The user is not blocked and the job is processed in the background.  During this time, the client might optionally do a small amount of processing to make it seem like the task has completed.  For example, if posting a tweet, the tweet could be instantly posted to your timeline, but it could take some time before your tweet is actually delivered to all of your followers."
+              "text": "The user is not blocked and the job is processed in the background. During this time, the client might optionally do a small amount of processing to make it seem like the task has completed. For example, if posting a tweet, the tweet could be instantly posted to your timeline, but it could take some time before your tweet is actually delivered to all of your followers."
             }
           ]
         },
@@ -5932,7 +5766,7 @@
             },
             {
               "type": "text",
-              "text": " is useful as a simple message broker but messages can be lost."
+              "text": "is useful as a simple message broker but messages can be lost."
             }
           ]
         },
@@ -5945,7 +5779,7 @@
             },
             {
               "type": "text",
-              "text": " is popular but requires you to adapt to the 'AMQP' protocol and manage your own nodes."
+              "text": "is popular but requires you to adapt to the 'AMQP' protocol and manage your own nodes."
             }
           ]
         },
@@ -5958,7 +5792,7 @@
             },
             {
               "type": "text",
-              "text": " is hosted but can have high latency and has the possibility of messages being delivered twice."
+              "text": "is hosted but can have high latency and has the possibility of messages being delivered twice."
             }
           ]
         },
@@ -5973,7 +5807,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Tasks queues receive tasks and their related data, runs them, then delivers their results.  They can support scheduling and can be used to run computationally-intensive jobs in the background."
+              "text": "Tasks queues receive tasks and their related data, runs them, then delivers their results. They can support scheduling and can be used to run computationally-intensive jobs in the background."
             }
           ]
         },
@@ -5986,7 +5820,7 @@
             },
             {
               "type": "text",
-              "text": " has support for scheduling and primarily has python support."
+              "text": "has support for scheduling and primarily has python support."
             }
           ]
         },
@@ -6001,21 +5835,19 @@
           "content": [
             {
               "type": "text",
-              "text": "If queues start to grow significantly, the queue size can become larger than memory, resulting in cache misses, disk reads, and even slower performance.  "
-            },
-            {
-              "type": "link",
-              "text": "Back pressure",
-              "href": "http://mechanical-sympathy.blogspot.com/2012/05/apply-back-pressure-when-overloaded.html"
+              "text": "If queues start to grow significantly, the queue size can become larger than memory, resulting in cache misses, disk reads, and even slower performance."
             },
             {
               "type": "text",
-              "text": " can help by limiting the queue size, thereby maintaining a high throughput rate and good response times for jobs already in the queue.  Once the queue fills up, clients get a server busy or HTTP 503 status code to try again later.  Clients can retry the request at a later time, perhaps with "
+              "text": "Back pressure"
             },
             {
-              "type": "link",
-              "text": "exponential backoff",
-              "href": "https://en.wikipedia.org/wiki/Exponential_backoff"
+              "type": "text",
+              "text": "can help by limiting the queue size, thereby maintaining a high throughput rate and good response times for jobs already in the queue. Once the queue fills up, clients get a server busy or HTTP 503 status code to try again later. Clients can retry the request at a later time, perhaps with"
+            },
+            {
+              "type": "text",
+              "text": "exponential backoff"
             },
             {
               "type": "text",
@@ -6053,30 +5885,26 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "It's all a numbers game",
-                "href": "https://www.youtube.com/watch?v=1KRYH75wgy4"
+                "type": "text",
+                "text": "It's all a numbers game"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Applying back pressure when overloaded",
-                "href": "http://mechanical-sympathy.blogspot.com/2012/05/apply-back-pressure-when-overloaded.html"
+                "type": "text",
+                "text": "Applying back pressure when overloaded"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Little's law",
-                "href": "https://en.wikipedia.org/wiki/Little%27s_law"
+                "type": "text",
+                "text": "Little's law"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "What is the difference between a message queue and a task queue?",
-                "href": "https://www.quora.com/What-is-the-difference-between-a-message-queue-and-a-task-queue-Why-would-a-task-queue-require-a-message-broker-like-RabbitMQ-Redis-Celery-or-IronMQ-to-function"
+                "type": "text",
+                "text": "What is the difference between a message queue and a task queue?"
               }
             ]
           ]
@@ -6088,13 +5916,11 @@
       "title": "Communication",
       "nodes": [
         {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "   Source: OSI 7 layer model "
-            }
-          ]
+          "type": "figure",
+          "src": "primer/5KeocQs.jpg",
+          "alt": "",
+          "caption": "",
+          "source": "OSI 7 layer model"
         },
         {
           "type": "heading",
@@ -6107,7 +5933,7 @@
           "content": [
             {
               "type": "text",
-              "text": "HTTP is a method for encoding and transporting data between a client and a server.  It is a request/response protocol: clients issue requests and servers issue responses with relevant content and completion status info about the request.  HTTP is self-contained, allowing requests and responses to flow through many intermediate routers and servers that perform load balancing, caching, encryption, and compression."
+              "text": "HTTP is a method for encoding and transporting data between a client and a server. It is a request/response protocol: clients issue requests and servers issue responses with relevant content and completion status info about the request. HTTP is self-contained, allowing requests and responses to flow through many intermediate routers and servers that perform load balancing, caching, encryption, and compression."
             }
           ]
         },
@@ -6116,7 +5942,7 @@
           "content": [
             {
               "type": "text",
-              "text": "A basic HTTP request consists of a verb (method) and a resource (endpoint).  Below are common HTTP verbs:"
+              "text": "A basic HTTP request consists of a verb (method) and a resource (endpoint). Below are common HTTP verbs:"
             }
           ]
         },
@@ -6331,7 +6157,7 @@
           "content": [
             {
               "type": "text",
-              "text": "HTTP is an application layer protocol relying on lower-level protocols such as "
+              "text": "HTTP is an application layer protocol relying on lower-level protocols such as"
             },
             {
               "type": "strong",
@@ -6339,7 +6165,7 @@
             },
             {
               "type": "text",
-              "text": " and "
+              "text": "and"
             },
             {
               "type": "strong",
@@ -6363,23 +6189,20 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "What is HTTP?",
-                "href": "https://www.nginx.com/resources/glossary/http/"
+                "type": "text",
+                "text": "What is HTTP?"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Difference between HTTP and TCP",
-                "href": "https://www.quora.com/What-is-the-difference-between-HTTP-protocol-and-TCP-protocol"
+                "type": "text",
+                "text": "Difference between HTTP and TCP"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Difference between PUT and PATCH",
-                "href": "https://laracasts.com/discuss/channels/general-discussion/whats-the-differences-between-put-and-patch?page=1"
+                "type": "text",
+                "text": "Difference between PUT and PATCH"
               }
             ]
           ]
@@ -6391,38 +6214,34 @@
           "id": "transmission-control-protocol-tcp"
         },
         {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "   Source: How to make a multiplayer game "
-            }
-          ]
+          "type": "figure",
+          "src": "primer/JdAsdvG.jpg",
+          "alt": "",
+          "caption": "",
+          "source": "How to make a multiplayer game"
         },
         {
           "type": "paragraph",
           "content": [
             {
               "type": "text",
-              "text": "TCP is a connection-oriented protocol over an "
-            },
-            {
-              "type": "link",
-              "text": "IP network",
-              "href": "https://en.wikipedia.org/wiki/Internet_Protocol"
+              "text": "TCP is a connection-oriented protocol over an"
             },
             {
               "type": "text",
-              "text": ".  Connection is established and terminated using a "
-            },
-            {
-              "type": "link",
-              "text": "handshake",
-              "href": "https://en.wikipedia.org/wiki/Handshaking"
+              "text": "IP network"
             },
             {
               "type": "text",
-              "text": ".  All packets sent are guaranteed to reach the destination in the original order and without corruption through:"
+              "text": ". Connection is established and terminated using a"
+            },
+            {
+              "type": "text",
+              "text": "handshake"
+            },
+            {
+              "type": "text",
+              "text": ". All packets sent are guaranteed to reach the destination in the original order and without corruption through:"
             }
           ]
         },
@@ -6433,23 +6252,21 @@
             [
               {
                 "type": "text",
-                "text": "Sequence numbers and "
-              },
-              {
-                "type": "link",
-                "text": "checksum fields",
-                "href": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol#Checksum_computation"
+                "text": "Sequence numbers and"
               },
               {
                 "type": "text",
-                "text": " for each packet"
+                "text": "checksum fields"
+              },
+              {
+                "type": "text",
+                "text": "for each packet"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Acknowledgement",
-                "href": "https://en.wikipedia.org/wiki/Acknowledgement_(data_networks"
+                "type": "text",
+                "text": "Acknowledgement"
               },
               {
                 "type": "text",
@@ -6463,25 +6280,23 @@
           "content": [
             {
               "type": "text",
-              "text": "If the sender does not receive a correct response, it will resend the packets.  If there are multiple timeouts, the connection is dropped.  TCP also implements "
-            },
-            {
-              "type": "link",
-              "text": "flow control",
-              "href": "https://en.wikipedia.org/wiki/Flow_control_(data"
+              "text": "If the sender does not receive a correct response, it will resend the packets. If there are multiple timeouts, the connection is dropped. TCP also implements"
             },
             {
               "type": "text",
-              "text": ") and "
-            },
-            {
-              "type": "link",
-              "text": "congestion control",
-              "href": "https://en.wikipedia.org/wiki/Network_congestion#Congestion_control"
+              "text": "flow control"
             },
             {
               "type": "text",
-              "text": ".  These guarantees cause delays and generally result in less efficient transmission than UDP."
+              "text": ") and"
+            },
+            {
+              "type": "text",
+              "text": "congestion control"
+            },
+            {
+              "type": "text",
+              "text": ". These guarantees cause delays and generally result in less efficient transmission than UDP."
             }
           ]
         },
@@ -6490,25 +6305,23 @@
           "content": [
             {
               "type": "text",
-              "text": "To ensure high throughput, web servers can keep a large number of TCP connections open, resulting in high memory usage.  It can be expensive to have a large number of open connections between web server threads and say, a "
-            },
-            {
-              "type": "link",
-              "text": "memcached",
-              "href": "https://memcached.org/"
+              "text": "To ensure high throughput, web servers can keep a large number of TCP connections open, resulting in high memory usage. It can be expensive to have a large number of open connections between web server threads and say, a"
             },
             {
               "type": "text",
-              "text": " server.  "
-            },
-            {
-              "type": "link",
-              "text": "Connection pooling",
-              "href": "https://en.wikipedia.org/wiki/Connection_pool"
+              "text": "memcached"
             },
             {
               "type": "text",
-              "text": " can help in addition to switching to UDP where applicable."
+              "text": "server."
+            },
+            {
+              "type": "text",
+              "text": "Connection pooling"
+            },
+            {
+              "type": "text",
+              "text": "can help in addition to switching to UDP where applicable."
             }
           ]
         },
@@ -6517,7 +6330,7 @@
           "content": [
             {
               "type": "text",
-              "text": "TCP is useful for applications that require high reliability but are less time critical.  Some examples include web servers, database info, SMTP, FTP, and SSH."
+              "text": "TCP is useful for applications that require high reliability but are less time critical. Some examples include web servers, database info, SMTP, FTP, and SSH."
             }
           ]
         },
@@ -6555,11 +6368,18 @@
           "id": "user-datagram-protocol-udp"
         },
         {
+          "type": "figure",
+          "src": "primer/yzDrJtA.jpg",
+          "alt": "",
+          "caption": "",
+          "source": "How to make a multiplayer game"
+        },
+        {
           "type": "paragraph",
           "content": [
             {
               "type": "text",
-              "text": "   Source: How to make a multiplayer game "
+              "text": "UDP is connectionless. Datagrams (analogous to packets) are guaranteed only at the datagram level. Datagrams might reach their destination out of order or not at all. UDP does not support congestion control. Without the guarantees that TCP support, UDP is generally more efficient."
             }
           ]
         },
@@ -6568,25 +6388,15 @@
           "content": [
             {
               "type": "text",
-              "text": "UDP is connectionless.  Datagrams (analogous to packets) are guaranteed only at the datagram level.  Datagrams might reach their destination out of order or not at all.  UDP does not support congestion control.  Without the guarantees that TCP support, UDP is generally more efficient."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "UDP can broadcast, sending datagrams to all devices on the subnet.  This is useful with "
-            },
-            {
-              "type": "link",
-              "text": "DHCP",
-              "href": "https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol"
+              "text": "UDP can broadcast, sending datagrams to all devices on the subnet. This is useful with"
             },
             {
               "type": "text",
-              "text": " because the client has not yet received an IP address, thus preventing a way for TCP to stream without the IP address."
+              "text": "DHCP"
+            },
+            {
+              "type": "text",
+              "text": "because the client has not yet received an IP address, thus preventing a way for TCP to stream without the IP address."
             }
           ]
         },
@@ -6644,44 +6454,38 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "Networking for game programming",
-                "href": "https://gafferongames.com/post/udp_vs_tcp/"
+                "type": "text",
+                "text": "Networking for game programming"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Key differences between TCP and UDP protocols",
-                "href": "http://www.cyberciti.biz/faq/key-differences-between-tcp-and-udp-protocols/"
+                "type": "text",
+                "text": "Key differences between TCP and UDP protocols"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Difference between TCP and UDP",
-                "href": "http://stackoverflow.com/questions/5970383/difference-between-tcp-and-udp"
+                "type": "text",
+                "text": "Difference between TCP and UDP"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Transmission control protocol",
-                "href": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+                "type": "text",
+                "text": "Transmission control protocol"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "User datagram protocol",
-                "href": "https://en.wikipedia.org/wiki/User_Datagram_Protocol"
+                "type": "text",
+                "text": "User datagram protocol"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Scaling memcache at Facebook",
-                "href": "http://www.cs.bu.edu/~jappavoo/jappavoo.github.com/451/papers/memcache-fb.pdf"
+                "type": "text",
+                "text": "Scaling memcache at Facebook"
               }
             ]
           ]
@@ -6693,43 +6497,38 @@
           "id": "remote-procedure-call-rpc"
         },
         {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": "   Source: Crack the system design interview "
-            }
-          ]
+          "type": "figure",
+          "src": "primer/iF4Mkb5.png",
+          "alt": "",
+          "caption": "",
+          "source": "Crack the system design interview"
         },
         {
           "type": "paragraph",
           "content": [
             {
               "type": "text",
-              "text": "In an RPC, a client causes a procedure to execute on a different address space, usually a remote server.  The procedure is coded as if it were a local procedure call, abstracting away the details of how to communicate with the server from the client program.  Remote calls are usually slower and less reliable than local calls so it is helpful to distinguish RPC calls from local calls.  Popular RPC frameworks include "
-            },
-            {
-              "type": "link",
-              "text": "Protobuf",
-              "href": "https://developers.google.com/protocol-buffers/"
+              "text": "In an RPC, a client causes a procedure to execute on a different address space, usually a remote server. The procedure is coded as if it were a local procedure call, abstracting away the details of how to communicate with the server from the client program. Remote calls are usually slower and less reliable than local calls so it is helpful to distinguish RPC calls from local calls. Popular RPC frameworks include"
             },
             {
               "type": "text",
-              "text": ", "
-            },
-            {
-              "type": "link",
-              "text": "Thrift",
-              "href": "https://thrift.apache.org/"
+              "text": "Protobuf"
             },
             {
               "type": "text",
-              "text": ", and "
+              "text": ","
             },
             {
-              "type": "link",
-              "text": "Avro",
-              "href": "https://avro.apache.org/docs/current/"
+              "type": "text",
+              "text": "Thrift"
+            },
+            {
+              "type": "text",
+              "text": ", and"
+            },
+            {
+              "type": "text",
+              "text": "Avro"
             },
             {
               "type": "text",
@@ -6757,7 +6556,7 @@
               },
               {
                 "type": "text",
-                "text": " - Calls the client stub procedure.  The parameters are pushed onto the stack like a local procedure call."
+                "text": "- Calls the client stub procedure. The parameters are pushed onto the stack like a local procedure call."
               }
             ],
             [
@@ -6767,7 +6566,7 @@
               },
               {
                 "type": "text",
-                "text": " - Marshals (packs) procedure id and arguments into a request message."
+                "text": "- Marshals (packs) procedure id and arguments into a request message."
               }
             ],
             [
@@ -6777,7 +6576,7 @@
               },
               {
                 "type": "text",
-                "text": " - OS sends the message from the client to the server."
+                "text": "- OS sends the message from the client to the server."
               }
             ],
             [
@@ -6787,7 +6586,7 @@
               },
               {
                 "type": "text",
-                "text": " - OS passes the incoming packets to the server stub procedure."
+                "text": "- OS passes the incoming packets to the server stub procedure."
               }
             ],
             [
@@ -6797,7 +6596,7 @@
               },
               {
                 "type": "text",
-                "text": " -  Unmarshalls the results, calls the server procedure matching the procedure id and passes the given arguments."
+                "text": "- Unmarshalls the results, calls the server procedure matching the procedure id and passes the given arguments."
               }
             ],
             [
@@ -6827,7 +6626,7 @@
           "content": [
             {
               "type": "text",
-              "text": "RPC is focused on exposing behaviors.  RPCs are often used for performance reasons with internal communications, as you can hand-craft native calls to better fit your use cases."
+              "text": "RPC is focused on exposing behaviors. RPCs are often used for performance reasons with internal communications, as you can hand-craft native calls to better fit your use cases."
             }
           ]
         },
@@ -6875,7 +6674,7 @@
           "content": [
             {
               "type": "text",
-              "text": "HTTP APIs following "
+              "text": "HTTP APIs following"
             },
             {
               "type": "strong",
@@ -6883,7 +6682,7 @@
             },
             {
               "type": "text",
-              "text": " tend to be used more often for public APIs."
+              "text": "tend to be used more often for public APIs."
             }
           ]
         },
@@ -6918,21 +6717,19 @@
             [
               {
                 "type": "text",
-                "text": "You might not be able to leverage existing technologies out of the box.  For example, it might require additional effort to ensure "
-              },
-              {
-                "type": "link",
-                "text": "RPC calls are properly cached",
-                "href": "https://web.archive.org/web/20170608193645/http://etherealbits.com/2012/12/debunking-the-myths-of-rpc-rest/"
+                "text": "You might not be able to leverage existing technologies out of the box. For example, it might require additional effort to ensure"
               },
               {
                 "type": "text",
-                "text": " on caching servers such as "
+                "text": "RPC calls are properly cached"
               },
               {
-                "type": "link",
-                "text": "Squid",
-                "href": "http://www.squid-cache.org/"
+                "type": "text",
+                "text": "on caching servers such as"
+              },
+              {
+                "type": "text",
+                "text": "Squid"
               },
               {
                 "type": "text",
@@ -6952,7 +6749,7 @@
           "content": [
             {
               "type": "text",
-              "text": "REST is an architectural style enforcing a client/server model where the client acts on a set of resources managed by the server.  The server provides a representation of resources and actions that can either manipulate or get a new representation of resources.  All communication must be stateless and cacheable."
+              "text": "REST is an architectural style enforcing a client/server model where the client acts on a set of resources managed by the server. The server provides a representation of resources and actions that can either manipulate or get a new representation of resources. All communication must be stateless and cacheable."
             }
           ]
         },
@@ -6976,7 +6773,7 @@
               },
               {
                 "type": "text",
-                "text": " - use the same URI regardless of any operation."
+                "text": "- use the same URI regardless of any operation."
               }
             ],
             [
@@ -6986,7 +6783,7 @@
               },
               {
                 "type": "text",
-                "text": " - use verbs, headers, and body."
+                "text": "- use verbs, headers, and body."
               }
             ],
             [
@@ -6996,7 +6793,7 @@
               },
               {
                 "type": "text",
-                "text": " - Use status codes, don't reinvent the wheel."
+                "text": "- Use status codes, don't reinvent the wheel."
               }
             ],
             [
@@ -7006,7 +6803,7 @@
               },
               {
                 "type": "text",
-                "text": " - your web service should be fully accessible in a browser."
+                "text": "- your web service should be fully accessible in a browser."
               }
             ]
           ]
@@ -7030,16 +6827,15 @@
           "content": [
             {
               "type": "text",
-              "text": "REST is focused on exposing data.  It minimizes the coupling between client/server and is often used for public HTTP APIs.  REST uses a more generic and uniform method of exposing resources through URIs, "
-            },
-            {
-              "type": "link",
-              "text": "representation through headers",
-              "href": "https://github.com/for-GET/know-your-http-well/blob/master/headers.md"
+              "text": "REST is focused on exposing data. It minimizes the coupling between client/server and is often used for public HTTP APIs. REST uses a more generic and uniform method of exposing resources through URIs,"
             },
             {
               "type": "text",
-              "text": ", and actions through verbs such as GET, POST, PUT, DELETE, and PATCH.  Being stateless, REST is great for horizontal scaling and partitioning."
+              "text": "representation through headers"
+            },
+            {
+              "type": "text",
+              "text": ", and actions through verbs such as GET, POST, PUT, DELETE, and PATCH. Being stateless, REST is great for horizontal scaling and partitioning."
             }
           ]
         },
@@ -7056,13 +6852,13 @@
             [
               {
                 "type": "text",
-                "text": "With REST being focused on exposing data, it might not be a good fit if resources are not naturally organized or accessed in a simple hierarchy.  For example, returning all updated records from the past hour matching a particular set of events is not easily expressed as a path.  With REST, it is likely to be implemented with a combination of URI path, query parameters, and possibly the request body."
+                "text": "With REST being focused on exposing data, it might not be a good fit if resources are not naturally organized or accessed in a simple hierarchy. For example, returning all updated records from the past hour matching a particular set of events is not easily expressed as a path. With REST, it is likely to be implemented with a combination of URI path, query parameters, and possibly the request body."
               }
             ],
             [
               {
                 "type": "text",
-                "text": "REST typically relies on a few verbs (GET, POST, PUT, DELETE, and PATCH) which sometimes doesn't fit your use case.  For example, moving expired documents to the archive folder might not cleanly fit within these verbs."
+                "text": "REST typically relies on a few verbs (GET, POST, PUT, DELETE, and PATCH) which sometimes doesn't fit your use case. For example, moving expired documents to the archive folder might not cleanly fit within these verbs."
               }
             ],
             [
@@ -7122,7 +6918,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " /signup"
+                  "text": "/signup"
                 }
               ],
               [
@@ -7132,7 +6928,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " /persons"
+                  "text": "/persons"
                 }
               ]
             ],
@@ -7150,7 +6946,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " /resign{\"personid\": \"1234\"}"
+                  "text": "/resign{\"personid\": \"1234\"}"
                 }
               ],
               [
@@ -7160,7 +6956,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " /persons/1234"
+                  "text": "/persons/1234"
                 }
               ]
             ],
@@ -7178,7 +6974,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " /readPerson?personid=1234"
+                  "text": "/readPerson?personid=1234"
                 }
               ],
               [
@@ -7188,7 +6984,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " /persons/1234"
+                  "text": "/persons/1234"
                 }
               ]
             ],
@@ -7206,7 +7002,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " /readUsersItemsList?personid=1234"
+                  "text": "/readUsersItemsList?personid=1234"
                 }
               ],
               [
@@ -7216,7 +7012,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " /persons/1234/items"
+                  "text": "/persons/1234/items"
                 }
               ]
             ],
@@ -7234,7 +7030,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " /addItemToUsersItemsList{\"personid\": \"1234\";\"itemid\": \"456\"}"
+                  "text": "/addItemToUsersItemsList{\"personid\": \"1234\";\"itemid\": \"456\"}"
                 }
               ],
               [
@@ -7244,7 +7040,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " /persons/1234/items{\"itemid\": \"456\"}"
+                  "text": "/persons/1234/items{\"itemid\": \"456\"}"
                 }
               ]
             ],
@@ -7262,7 +7058,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " /modifyItem{\"itemid\": \"456\";\"key\": \"value\"}"
+                  "text": "/modifyItem{\"itemid\": \"456\";\"key\": \"value\"}"
                 }
               ],
               [
@@ -7272,7 +7068,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " /items/456{\"key\": \"value\"}"
+                  "text": "/items/456{\"key\": \"value\"}"
                 }
               ]
             ],
@@ -7290,7 +7086,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " /removeItem{\"itemid\": \"456\"}"
+                  "text": "/removeItem{\"itemid\": \"456\"}"
                 }
               ],
               [
@@ -7300,19 +7096,10 @@
                 },
                 {
                   "type": "text",
-                  "text": " /items/456"
+                  "text": "/items/456"
                 }
               ]
             ]
-          ]
-        },
-        {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "text": " Source: Do you really know why you prefer REST over RPC "
-            }
           ]
         },
         {
@@ -7327,58 +7114,50 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "Do you really know why you prefer REST over RPC",
-                "href": "https://apihandyman.io/do-you-really-know-why-you-prefer-rest-over-rpc/"
+                "type": "text",
+                "text": "Do you really know why you prefer REST over RPC"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "When are RPC-ish approaches more appropriate than REST?",
-                "href": "http://programmers.stackexchange.com/a/181186"
+                "type": "text",
+                "text": "When are RPC-ish approaches more appropriate than REST?"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "REST vs JSON-RPC",
-                "href": "http://stackoverflow.com/questions/15056878/rest-vs-json-rpc"
+                "type": "text",
+                "text": "REST vs JSON-RPC"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Debunking the myths of RPC and REST",
-                "href": "https://web.archive.org/web/20170608193645/http://etherealbits.com/2012/12/debunking-the-myths-of-rpc-rest/"
+                "type": "text",
+                "text": "Debunking the myths of RPC and REST"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "What are the drawbacks of using REST",
-                "href": "https://www.quora.com/What-are-the-drawbacks-of-using-RESTful-APIs"
+                "type": "text",
+                "text": "What are the drawbacks of using REST"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Crack the system design interview",
-                "href": "http://www.puncsky.com/blog/2016-02-13-crack-the-system-design-interview"
+                "type": "text",
+                "text": "Crack the system design interview"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Thrift",
-                "href": "https://code.facebook.com/posts/1468950976659943/"
+                "type": "text",
+                "text": "Thrift"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Why REST for internal use and not RPC",
-                "href": "http://arstechnica.com/civis/viewtopic.php?t=1190508"
+                "type": "text",
+                "text": "Why REST for internal use and not RPC"
               }
             ]
           ]
@@ -7394,12 +7173,12 @@
           "content": [
             {
               "type": "text",
-              "text": "This section could use some updates.  Consider "
+              "text": "This section could use some updates. Consider"
             },
             {
               "type": "link",
               "text": "contributing",
-              "href": "#/topics?section=contributing"
+              "href": "#/path"
             },
             {
               "type": "text",
@@ -7412,7 +7191,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Security is a broad topic.  Unless you have considerable experience, a security background, or are applying for a position that requires knowledge of security, you probably won't need to know more than the basics:"
+              "text": "Security is a broad topic. Unless you have considerable experience, a security background, or are applying for a position that requires knowledge of security, you probably won't need to know more than the basics:"
             }
           ]
         },
@@ -7429,21 +7208,19 @@
             [
               {
                 "type": "text",
-                "text": "Sanitize all user inputs or any input parameters exposed to user to prevent "
-              },
-              {
-                "type": "link",
-                "text": "XSS",
-                "href": "https://en.wikipedia.org/wiki/Cross-site_scripting"
+                "text": "Sanitize all user inputs or any input parameters exposed to user to prevent"
               },
               {
                 "type": "text",
-                "text": " and "
+                "text": "XSS"
               },
               {
-                "type": "link",
-                "text": "SQL injection",
-                "href": "https://en.wikipedia.org/wiki/SQL_injection"
+                "type": "text",
+                "text": "and"
+              },
+              {
+                "type": "text",
+                "text": "SQL injection"
               },
               {
                 "type": "text",
@@ -7459,12 +7236,11 @@
             [
               {
                 "type": "text",
-                "text": "Use the principle of "
+                "text": "Use the principle of"
               },
               {
-                "type": "link",
-                "text": "least privilege",
-                "href": "https://en.wikipedia.org/wiki/Principle_of_least_privilege"
+                "type": "text",
+                "text": "least privilege"
               },
               {
                 "type": "text",
@@ -7485,23 +7261,20 @@
           "items": [
             [
               {
-                "type": "link",
-                "text": "API security checklist",
-                "href": "https://github.com/shieldfy/API-Security-Checklist"
+                "type": "text",
+                "text": "API security checklist"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "Security guide for developers",
-                "href": "https://github.com/FallibleInc/security-guide-for-developers"
+                "type": "text",
+                "text": "Security guide for developers"
               }
             ],
             [
               {
-                "type": "link",
-                "text": "OWASP top ten",
-                "href": "https://www.owasp.org/index.php/OWASP_Top_Ten_Cheat_Sheet"
+                "type": "text",
+                "text": "OWASP top ten"
               }
             ]
           ]
