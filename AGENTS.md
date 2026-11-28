@@ -4,7 +4,7 @@ Instructions for coding agents and people working in this repository.
 
 ## Project
 
-Primer Lab is a client side rendered course about system design: Svelte 5 (runes), TypeScript, Vite, Threlte and three.js. No server, no SvelteKit, no CSS framework. Content comes from The System Design Primer (CC BY 4.0).
+Primer Lab is a client side rendered course about system design: Svelte 5 (runes), TypeScript, Vite, Threlte and three.js. No server, no SvelteKit, no CSS framework. Content comes from The System Design Primer (CC BY 4.0). It is an ordered path of small lessons, not a wall of prose. The footer is the only outbound link.
 
 ## Setup and commands
 
@@ -128,3 +128,5 @@ Plain, short English. Headings name the thing. Buttons are a verb and an object.
 - Do not edit `pnpm-lock.yaml` by hand.
 - Do not rename flashcard ids or the storage prefix: saved schedules and themes depend on them.
 - Do not remove the footer credit.
+- Do not add outbound links to content; sources are plain text citations and videos are click-to-load notes.
+- Do not rename `primer-lab:path`; saved progress depends on it.

@@ -2,12 +2,13 @@
 
 ## Overview
 
-Primer Lab is a static single page app. Svelte renders every screen in the browser, three.js draws two diagrams, and `localStorage` keeps the theme and the flashcard schedule.
+Primer Lab is a static single page app. Svelte renders every screen in the browser, three.js draws the request map and data-driven topic topologies, and `localStorage` keeps the theme, flashcard schedule and learning-path progress.
 
 ```mermaid
 flowchart TD
   main[main.ts] --> app[app/App.svelte]
   app --> pages[app/pages.ts]
+  pages --> path[features/path]
   pages --> map[features/map]
   pages --> lesson[features/lesson]
   pages --> lab[features/lab]
@@ -109,6 +110,7 @@ those deep links.
 | ---------------------------- | ----------------------------------- | ------------------------- |
 | `primer-lab:theme`           | `"paper"` or `"night"`              | Follow the system setting |
 | `primer-lab:review-schedule` | Card id to due time in milliseconds | All cards are due         |
+| `primer-lab:path`            | Versioned path progress and depth   | Empty progress            |
 
 `index.html` repeats the theme rule in a small inline script, so the first paint has the right theme. If you change `resolveTheme()`, change the script too. A strict Content Security Policy would need a hash for that script.
 
@@ -129,4 +131,5 @@ those deep links.
 
 - Without WebGL the map shows no packets, so its motion button changes nothing visible.
 - Lesson, lab and map choices reset when you leave the page.
+- Lesson progress is stored; step position inside a question is in the hash.
 - The simulator and capacity numbers are teaching values.

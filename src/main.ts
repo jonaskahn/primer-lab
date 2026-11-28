@@ -5,6 +5,7 @@ import '@fontsource/outfit/400.css';
 import '@fontsource/outfit/500.css';
 import '$shared/styles/tokens.css';
 import '$shared/styles/base.css';
+import '$shared/styles/typography.css';
 import { mount } from 'svelte';
 import App from './app/App.svelte';
 import { theme } from '$shared/theme/theme.svelte';

@@ -1,0 +1,49 @@
+/*
+ * Shared type and link roles. Components use these classes instead of repeating raw sizes.
+ * Values mirror DESIGN.md; the design docs check compares the token block with this file.
+ */
+:root {
+  --text-display: clamp(38px, 5vw, 64px);
+  --text-page: clamp(36px, 4vw, 48px);
+  --text-section: clamp(28px, 3vw, 40px);
+  --text-heading: 20px;
+  --text-body: 16px;
+  --text-control: 15px;
+  --text-small: 14px;
+}
+
+.prose {
+  max-width: 60ch;
+  font-size: var(--text-body);
+  line-height: 1.6;
+}
+
+.type-small {
+  color: var(--color-muted);
+  font-size: var(--text-small);
+}
+
+.type-control {
+  font: 500 var(--text-control) var(--font-sans);
+}
+
+.link-inline {
+  color: var(--color-ink);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.link-row {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+.link-row:hover,
+.link-row[aria-current='page'] {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
