@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Review</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500&display=swap">
+<style>
+body{margin:0}
+a{color:inherit}a:hover{color:inherit}
+.app{--g:#F2EFE8;--card:#FBF9F4;--ink:#1A1815;--muted:#5C574E;--line:rgba(26,24,21,.14);--strong:rgba(26,24,21,.38);--stage:#E9E5DB;--shade:rgba(26,24,21,.09);--action:#B81D17;--on-action:#FFFFFF;background:var(--g);color:var(--ink);min-height:100vh;font-family:Outfit,sans-serif;font-size:16px;line-height:1.6;font-variant-numeric:tabular-nums}
+.app.night{--g:#0F0E0D;--card:#181715;--ink:#F1EDE3;--muted:#ABA598;--line:rgba(241,237,227,.14);--strong:rgba(241,237,227,.38);--stage:#131210;--shade:rgba(241,237,227,.08);--action:#FF5A4E;--on-action:#1A0503}
+.app *{box-sizing:border-box}
+.app h1,.app h2,.app h3,.app p{margin:0;font-weight:500}
+.app h1{font-size:clamp(36px,4vw,48px);line-height:1.1;letter-spacing:-.03em}
+.app h2{font-size:20px;line-height:1.3}
+.app p{font-weight:400;max-width:60ch}
+.app :focus-visible{outline:2px solid var(--action);outline-offset:2px}
+.wrap{width:min(100% - 48px,1280px);margin:0 auto}
+.nav{border-bottom:1px solid var(--line)}
+.navrow{min-height:72px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 32px}
+.brand{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:500;margin-right:16px}
+.navlink{display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:500;text-decoration:none;border-bottom:2px solid transparent}
+.navlink:hover{border-bottom-color:var(--strong)}
+.navlink[aria-current=page]{border-bottom-color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 24px;border:1px solid var(--strong);border-radius:8px;background:transparent;color:var(--ink);font:500 16px Outfit,sans-serif;cursor:pointer;transition:transform .15s cubic-bezier(.2,.8,.2,1),background-color .15s}
+.btn--primary{background:var(--action);border-color:var(--action);color:var(--on-action)}
+.btn:active{transform:translateY(1px) scale(.985)}
+@media (hover:hover) and (pointer:fine){.btn:hover{transform:translateY(-1px);background-color:var(--shade)}.btn--primary:hover{background-color:color-mix(in srgb,var(--action) 86%,var(--ink))}}
+.seg{display:inline-flex;flex-wrap:wrap;gap:4px;padding:4px;border:1px solid var(--line);border-radius:12px}
+.seg button{min-height:44px;padding:0 14px;border:0;border-radius:8px;background:transparent;color:var(--ink);font:500 15px Outfit,sans-serif;cursor:pointer}
+.seg button:hover{background:var(--shade)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--g)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px}
+.split{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:stretch}
+.major{grid-column:span 8;min-width:0}.minor{grid-column:span 4;min-width:0}
+@media (max-width:1023px){.major,.minor{grid-column:1/-1}}
+.part{padding:24px 32px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.part:last-child{border-bottom:0}
+.ladder{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr) 112px;gap:24px;align-items:center;min-height:48px;border-bottom:1px solid var(--line)}
+@media (max-width:639px){.ladder{grid-template-columns:minmax(0,1fr) 96px;gap:4px 12px;padding:8px 0}.bar{grid-column:1/-1;grid-row:2}}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes settle{from{transform:scale(.98)}to{transform:none}}
+.in{animation:rise .7s cubic-bezier(.22,1,.36,1) both}.in2{animation-delay:.1s}
+.settle{animation:settle .9s cubic-bezier(.22,1,.36,1) both}
+@media (prefers-reduced-motion:reduce){.app *{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div class="{{ themeClass }}">
+<header class="nav">
+<div class="wrap navrow">
+<span class="brand"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 22 V2 A20 20 0 0 1 22 22 Z" style="fill: var(--action)"></path></svg>Primer Lab</span>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 24px; margin-right: auto">
+<a class="navlink" href="Main.dc.html">Map</a>
+<a class="navlink" href="Lesson.dc.html">Lesson</a>
+<a class="navlink" href="Lab.dc.html">Lab</a>
+<a class="navlink" href="Review.dc.html" aria-current="page">Review</a>
+</nav>
+<button type="button" class="btn" onClick="{{ toggleTheme }}">{{ themeLabel }}</button>
+</div>
+</header>
+
+<main class="wrap" style="display: flex; flex-direction: column; gap: 64px; padding: 48px 0 64px">
+<div style="display: flex; flex-direction: column; gap: 32px">
+<div class="split" style="align-items: end">
+<h1 class="major in">System design flashcards</h1>
+<p class="minor in in2" style="font-size: 18px">Answer five cards, test two services for uptime and compare nine delays.</p>
+</div>
+<div class="split">
+<section class="major card settle" aria-labelledby="card-h" style="display: flex; flex-direction: column; min-height: 400px">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 20px 48px; border-bottom: 1px solid var(--line)">
+<h2 id="card-h">Card {{ cardNo }} of 5</h2>
+<span style="color: var(--muted); font-size: 14px">{{ side }}</span>
+</div>
+<div aria-live="polite" style="flex-grow: 1; display: flex; align-items: center; padding: 48px">
+<p style="font-size: 32px; line-height: 1.3; letter-spacing: -.02em; max-width: 28ch">{{ cardText }}</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 20px 48px; border-top: 1px solid var(--line)">
+<button type="button" class="btn btn--primary" onClick="{{ flip }}">{{ flipLabel }}</button>
+<sc-if value="{{ flipped }}" hint-placeholder-val="{{ false }}">
+<button type="button" class="btn" onClick="{{ again }}">Repeat in 1 minute</button>
+<button type="button" class="btn" onClick="{{ good }}">Repeat in 1 day</button>
+<button type="button" class="btn" onClick="{{ easy }}">Repeat in 4 days</button>
+</sc-if>
+</div>
+</section>
+
+<aside class="minor card" aria-labelledby="up-h" style="display: flex; flex-direction: column">
+<div class="part">
+<h2 id="up-h">Uptime of two services</h2>
+<span>First service</span>
+<div class="seg" role="group" aria-label="Uptime of the first service" style="align-self: flex-start"><sc-for list="{{ fooOpts }}" as="o" hint-placeholder-count="3"><button type="button" aria-pressed="{{ o.pressed }}" onClick="{{ o.pick }}">{{ o.label }}</button></sc-for></div>
+<span>Second service</span>
+<div class="seg" role="group" aria-label="Uptime of the second service" style="align-self: flex-start"><sc-for list="{{ barOpts }}" as="o" hint-placeholder-count="3"><button type="button" aria-pressed="{{ o.pressed }}" onClick="{{ o.pick }}">{{ o.label }}</button></sc-for></div>
+</div>
+<div class="part" aria-live="polite" style="flex-grow: 1; gap: 4px">
+<h2>In sequence</h2>
+<p style="font-size: 38px; line-height: 1.2">{{ seq.total }}</p>
+<p>Down for {{ seq.down }} a year</p>
+</div>
+<div class="part" aria-live="polite" style="flex-grow: 1; gap: 4px">
+<h2>In parallel</h2>
+<p style="font-size: 38px; line-height: 1.2">{{ par.total }}</p>
+<p>Down for {{ par.down }} a year</p>
+</div>
+</aside>
+</div>
+</div>
+
+<section aria-labelledby="lat-h" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<h2 id="lat-h" style="font-size: 32px">Latency numbers on a log scale</h2>
+<button type="button" class="btn" onClick="{{ toggleHuman }}">{{ humanLabel }}</button>
+</div>
+<p>{{ scaleNote }}</p>
+<div style="border-top: 1px solid var(--line)">
+<sc-for list="{{ ladder }}" as="r" hint-placeholder-count="9">
+<div class="ladder">
+<span>{{ r.name }}</span>
+<div class="bar" style="height: 8px; border-radius: 8px; background: var(--stage); overflow: hidden"><div style="height: 100%; width: {{ r.width }}; background: var(--ink); border-radius: 8px"></div></div>
+<span style="text-align: right; font-weight: 500">{{ r.value }}</span>
+</div>
+</sc-for>
+</div>
+</section>
+</main>
+
+<footer style="border-top: 1px solid var(--line)"><div class="wrap" style="padding: 24px 0 32px; font-size: 14px; color: var(--muted)">Content adapted from <a href="https://github.com/donnemartin/system-design-primer">The System Design Primer</a> by Donne Martin, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</div></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["paper","night"],"default":"paper"},"$preview":{"width":1440,"height":1600}}'>
+class Component extends DCLogic {
+renderVals() {
+const st = this.state || {};
+const theme = st.theme || this.props.theme || 'paper';
+const cards = [
+['When the network splits, what must a system choose between?', 'Consistency or availability. Networks fail, so the system has to tolerate the split.'],
+['How do latency and throughput differ?', 'Latency is the time for one action. Throughput is the number of actions in a unit of time.'],
+['How does cache-aside read data?', 'The app checks the cache. On a miss it loads from the database, saves the result in the cache and returns it.'],
+['Which CDN type suits a busy site, push or pull?', 'Pull. Traffic spreads out and only recently requested content stays on the CDN.'],
+['What does back pressure do?', 'It limits the queue size. A full queue tells clients to retry later, for example with HTTP 503.']
+];
+const i = st.i || 0;
+const flipped = !!st.flipped;
+const next = () => this.setState({ i: (i + 1) % cards.length, flipped: false });
+const human = !!st.human;
+const rows = [['L1 cache reference', 0.5], ['L2 cache reference', 7], ['Main memory reference', 100], ['Read 4 KB at random from SSD', 150000], ['Read 1 MB in order from memory', 250000], ['Round trip inside one data centre', 500000], ['Read 1 MB in order from SSD', 1000000], ['Hard disk seek', 10000000], ['Packet from California to the Netherlands and back', 150000000]];
+const one = (v) => String(Math.round(v * 10) / 10);
+const real = (ns) => ns < 1000 ? ns + ' ns' : ns < 1000000 ? (ns / 1000) + ' µs' : (ns / 1000000) + ' ms';
+const scaled = (ns) => {
+const s = ns * 2;
+if (s < 60) return one(s) + ' s';
+if (s < 3600) return one(s / 60) + ' min';
+if (s < 86400) return one(s / 3600) + ' hours';
+if (s < 31557600) return one(s / 86400) + ' days';
+return one(s / 31557600) + ' years';
+};
+const ladder = rows.map((r) => ({ name: r[0], value: human ? scaled(r[1]) : real(r[1]), width: ((Math.log10(r[1]) + 0.6) / 8.8 * 100) + '%' }));
+const foo = st.foo || 99.9, bar = st.bar || 99.9;
+const opts = (key, cur) => [99, 99.9, 99.99].map((v) => ({ label: v + '%', pressed: v === cur ? 'true' : 'false', pick: () => this.setState({ [key]: v }) }));
+const result = (a) => {
+const secs = (1 - a) * 365.2425 * 86400;
+const down = secs >= 86400 ? one(secs / 86400) + ' days' : secs >= 3600 ? one(secs / 3600) + ' hours' : secs >= 60 ? one(secs / 60) + ' minutes' : one(secs) + ' seconds';
+return { total: String(Number((a * 100).toFixed(6))) + '%', down };
+};
+return {
+themeClass: theme === 'night' ? 'app night' : 'app', themeLabel: theme === 'night' ? 'Use paper theme' : 'Use night theme', toggleTheme: () => this.setState({ theme: theme === 'night' ? 'paper' : 'night' }),
+cardNo: i + 1, side: flipped ? 'Answer' : 'Question', cardText: cards[i][flipped ? 1 : 0], flipped,
+flip: () => this.setState({ flipped: !flipped }), flipLabel: flipped ? 'See question' : 'See answer',
+again: next, good: next, easy: next,
+ladder, toggleHuman: () => this.setState({ human: !human }), humanLabel: human ? 'See real time' : 'See human time',
+scaleNote: human ? 'Times are stretched so that one L1 cache reference lasts one second.' : 'Bars use a log scale, so a little more length means a much longer wait.',
+fooOpts: opts('foo', foo), barOpts: opts('bar', bar),
+seq: result((foo / 100) * (bar / 100)), par: result(1 - (1 - foo / 100) * (1 - bar / 100))
+};
+}
+}
+</script>
+</body>
+</html>

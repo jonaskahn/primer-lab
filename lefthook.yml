@@ -1,0 +1,20 @@
+# Git hooks. Install them once with `make hooks`.
+pre-commit:
+  parallel: true
+  commands:
+    format:
+      glob: '*.{js,mjs,ts,svelte,css,json,md,yml,yaml,html}'
+      run: pnpm exec prettier --write --ignore-unknown {staged_files}
+      stage_fixed: true
+    lint:
+      glob: '*.{js,mjs,ts,svelte}'
+      run: pnpm exec eslint --max-warnings 0 {staged_files}
+    docs:
+      run: pnpm run arch:check && pnpm run docs:check
+
+pre-push:
+  commands:
+    typecheck:
+      run: pnpm run typecheck
+    test:
+      run: pnpm run test

@@ -1,0 +1,66 @@
+/*
+ * Design tokens: the single source of truth for colour, type, shape and motion.
+ * DESIGN.md lists the same colours, and `make docs-check` fails if the two drift apart.
+ */
+:root {
+  color-scheme: light;
+
+  --color-ground: #f2efe8;
+  --color-card: #fbf9f4;
+  --color-ink: #1a1815;
+  --color-muted: #5c574e;
+  --color-line: rgba(26, 24, 21, 0.14);
+  --color-line-strong: rgba(26, 24, 21, 0.38);
+  --color-hover: rgba(26, 24, 21, 0.09);
+  --color-stage: #e9e5db;
+  --color-action: #b81d17;
+  --color-on-action: #ffffff;
+
+  --color-block-top: #fffdf9;
+  --color-block-left: #d5cebf;
+  --color-block-right: #b8b0a0;
+  --color-wire: #9a9487;
+  --color-shadow: #1a1815;
+  --shadow-strength: 0.09;
+
+  --font-sans: 'Outfit', system-ui, sans-serif;
+
+  --radius-s: 8px;
+  --radius-m: 12px;
+  --radius-l: 20px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+
+  --ease-enter: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-press: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+:root[data-theme='night'] {
+  color-scheme: dark;
+
+  --color-ground: #0f0e0d;
+  --color-card: #181715;
+  --color-ink: #f1ede3;
+  --color-muted: #aba598;
+  --color-line: rgba(241, 237, 227, 0.14);
+  --color-line-strong: rgba(241, 237, 227, 0.38);
+  --color-hover: rgba(241, 237, 227, 0.08);
+  --color-stage: #131210;
+  --color-action: #ff5a4e;
+  --color-on-action: #1a0503;
+
+  --color-block-top: #4a4740;
+  --color-block-left: #302e29;
+  --color-block-right: #22201d;
+  --color-wire: #625f57;
+  --color-shadow: #000000;
+  --shadow-strength: 0.5;
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="An interactive system design course with live diagrams, adapted from The System Design Primer."
+    />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <title>Primer Lab</title>
+    <script>
+      // Sets the theme before the first paint. Mirrors resolveTheme() in shared/theme/theme.svelte.ts.
+      (function () {
+        var stored = null;
+        try {
+          stored = JSON.parse(localStorage.getItem('primer-lab:theme'));
+        } catch (error) {
+          stored = null;
+        }
+        var night = matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme =
+          stored === 'paper' || stored === 'night' ? stored : night ? 'night' : 'paper';
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

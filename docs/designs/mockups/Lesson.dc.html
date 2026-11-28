@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Load balancer lesson</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500&display=swap">
+<style>
+body{margin:0}
+a{color:inherit}a:hover{color:inherit}
+.app{--g:#F2EFE8;--card:#FBF9F4;--ink:#1A1815;--muted:#5C574E;--line:rgba(26,24,21,.14);--strong:rgba(26,24,21,.38);--stage:#E9E5DB;--top:#FFFDF9;--left:#D5CEBF;--right:#B8B0A0;--shade:rgba(26,24,21,.09);--action:#B81D17;--on-action:#FFFFFF;background:var(--g);color:var(--ink);min-height:100vh;font-family:Outfit,sans-serif;font-size:16px;line-height:1.6;font-variant-numeric:tabular-nums}
+.app.night{--g:#0F0E0D;--card:#181715;--ink:#F1EDE3;--muted:#ABA598;--line:rgba(241,237,227,.14);--strong:rgba(241,237,227,.38);--stage:#131210;--top:#4A4740;--left:#302E29;--right:#22201D;--shade:rgba(241,237,227,.08);--action:#FF5A4E;--on-action:#1A0503}
+.app *{box-sizing:border-box}
+.app h1,.app h2,.app h3,.app p{margin:0;font-weight:500}
+.app h1{font-size:clamp(36px,4vw,48px);line-height:1.1;letter-spacing:-.03em}
+.app h2{font-size:20px;line-height:1.3}
+.app p{font-weight:400;max-width:60ch}
+.app :focus-visible{outline:2px solid var(--action);outline-offset:2px}
+.wrap{width:min(100% - 48px,1280px);margin:0 auto}
+.nav{border-bottom:1px solid var(--line)}
+.navrow{min-height:72px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 32px}
+.brand{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:500;margin-right:16px}
+.navlink{display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:500;text-decoration:none;border-bottom:2px solid transparent}
+.navlink:hover{border-bottom-color:var(--strong)}
+.navlink[aria-current=page]{border-bottom-color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 24px;border:1px solid var(--strong);border-radius:8px;background:transparent;color:var(--ink);font:500 16px Outfit,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s cubic-bezier(.2,.8,.2,1),background-color .15s}
+.btn--primary{background:var(--action);border-color:var(--action);color:var(--on-action)}
+.btn[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--g)}
+.btn:active{transform:translateY(1px) scale(.985)}
+@media (hover:hover) and (pointer:fine){.btn:hover{transform:translateY(-1px);background-color:var(--shade)}.btn[aria-pressed=true]:hover{background-color:var(--ink)}.btn--primary:hover{color:var(--on-action);background-color:color-mix(in srgb,var(--action) 86%,var(--ink))}}
+.seg{display:inline-flex;flex-wrap:wrap;gap:4px;padding:4px;border:1px solid var(--line);border-radius:12px}
+.seg button{min-height:44px;padding:0 14px;border:0;border-radius:8px;background:transparent;color:var(--ink);font:500 15px Outfit,sans-serif;cursor:pointer}
+.seg button:hover{background:var(--shade)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--g)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px}
+.split{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:stretch}
+.major{grid-column:span 8;min-width:0}.minor{grid-column:span 4;min-width:0}
+@media (max-width:1023px){.major,.minor{grid-column:1/-1}}
+.part{padding:24px 32px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.part:last-child{border-bottom:0}
+.node polygon{stroke:var(--strong);stroke-width:1;stroke-linejoin:round}
+.node .t{fill:var(--top)}.node .l{fill:var(--left)}.node .r{fill:var(--right)}
+.node.down polygon{fill:none;stroke:var(--action);stroke-width:2;stroke-dasharray:6 6}
+.shade{fill:var(--shade)}
+.wire{fill:none;stroke:var(--strong);stroke-width:1.5}
+.lbl{fill:var(--ink);font:500 17px Outfit,sans-serif;text-anchor:middle}
+.packet{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:999px;background:var(--action)}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes settle{from{transform:scale(.98)}to{transform:none}}
+.in{animation:rise .7s cubic-bezier(.22,1,.36,1) both}.in2{animation-delay:.1s}
+.settle{animation:settle .9s cubic-bezier(.22,1,.36,1) both}
+@media (prefers-reduced-motion:reduce){.app *{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div class="{{ themeClass }}">
+<header class="nav">
+<div class="wrap navrow">
+<span class="brand"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 22 V2 A20 20 0 0 1 22 22 Z" style="fill: var(--action)"></path></svg>Primer Lab</span>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 24px; margin-right: auto">
+<a class="navlink" href="Main.dc.html">Map</a>
+<a class="navlink" href="Lesson.dc.html" aria-current="page">Lesson</a>
+<a class="navlink" href="Lab.dc.html">Lab</a>
+<a class="navlink" href="Review.dc.html">Review</a>
+</nav>
+<button type="button" class="btn" onClick="{{ toggleTheme }}">{{ themeLabel }}</button>
+</div>
+</header>
+
+<main class="wrap" style="display: flex; flex-direction: column; gap: 32px; padding: 48px 0 64px">
+<div class="split" style="align-items: end">
+<h1 class="major in">Load balancer lesson</h1>
+<p class="minor in in2" style="font-size: 18px">Server C takes three times longer than A and B. Compare how each algorithm copes.</p>
+</div>
+
+<div class="split">
+<section class="major card settle" aria-label="Load balancer simulator" style="overflow: hidden; display: flex; flex-direction: column">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 24px; border-bottom: 1px solid var(--line)">
+<div class="seg" role="group" aria-label="Algorithm">
+<sc-for list="{{ algos }}" as="a" hint-placeholder-count="3"><button type="button" aria-pressed="{{ a.pressed }}" onClick="{{ a.pick }}">{{ a.label }}</button></sc-for>
+</div>
+<label style="display: flex; align-items: center; gap: 12px; font-weight: 500; min-height: 44px">Requests
+<input type="range" min="1" max="8" step="1" value="{{ rate }}" onChange="{{ setRate }}" style="accent-color: var(--action); width: 140px; height: 44px">
+<span style="min-width: 80px">{{ rate }} a second</span>
+</label>
+</div>
+<div style="overflow-x: auto; background: var(--stage); flex-grow: 1; display: flex; align-items: center">
+<div style="position: relative; width: 100%; min-width: 700px">
+<svg viewBox="0 0 880 460" width="100%" style="display: block" role="img" aria-label="Three clients send requests through a load balancer to servers A, B and C">
+<polygon class="shade" points="72,152 106,135 140,152 106,169"></polygon>
+<polygon class="shade" points="72,262 106,245 140,262 106,279"></polygon>
+<polygon class="shade" points="72,372 106,355 140,372 106,389"></polygon>
+<polygon class="shade" points="326,270 396,235 466,270 396,305"></polygon>
+<polygon class="shade" points="662,143 716,116 770,143 716,170"></polygon>
+<polygon class="shade" points="662,273 716,246 770,273 716,300"></polygon>
+<polygon class="shade" points="662,403 716,376 770,403 716,430"></polygon>
+<path class="wire" d="M124 132 L380 210 L660 105 M124 242 L380 210 L660 235 M124 352 L380 210 L660 365"></path>
+<g class="node"><polygon class="l" points="56,120 90,137 90,161 56,144"></polygon><polygon class="r" points="90,137 124,120 124,144 90,161"></polygon><polygon class="t" points="56,120 90,103 124,120 90,137"></polygon></g>
+<g class="node"><polygon class="l" points="56,230 90,247 90,271 56,254"></polygon><polygon class="r" points="90,247 124,230 124,254 90,271"></polygon><polygon class="t" points="56,230 90,213 124,230 90,247"></polygon></g>
+<g class="node"><polygon class="l" points="56,340 90,357 90,381 56,364"></polygon><polygon class="r" points="90,357 124,340 124,364 90,381"></polygon><polygon class="t" points="56,340 90,323 124,340 90,357"></polygon></g>
+<g class="node"><polygon class="l" points="310,210 380,245 380,295 310,260"></polygon><polygon class="r" points="380,245 450,210 450,260 380,295"></polygon><polygon class="t" points="310,210 380,175 450,210 380,245"></polygon></g>
+<g class="node"><polygon class="l" points="646,90 700,117 700,162 646,135"></polygon><polygon class="r" points="700,117 754,90 754,135 700,162"></polygon><polygon class="t" points="646,90 700,63 754,90 700,117"></polygon></g>
+<g class="{{ bClass }}"><polygon class="l" points="646,220 700,247 700,292 646,265"></polygon><polygon class="r" points="700,247 754,220 754,265 700,292"></polygon><polygon class="t" points="646,220 700,193 754,220 700,247"></polygon></g>
+<g class="node"><polygon class="l" points="646,350 700,377 700,422 646,395"></polygon><polygon class="r" points="700,377 754,350 754,395 700,422"></polygon><polygon class="t" points="646,350 700,323 754,350 700,377"></polygon></g>
+<text class="lbl" x="90" y="415">Clients</text>
+<text class="lbl" x="380" y="335">Load balancer</text>
+<text class="lbl" x="814" y="115">A</text>
+<text class="lbl" x="814" y="245">B</text>
+<text class="lbl" x="814" y="375">C, slow</text>
+</svg>
+<sc-for list="{{ packets }}" as="p" hint-placeholder-count="4"><span class="packet" aria-hidden="true" style="left: {{ p.left }}; top: {{ p.top }}"></span></sc-for>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 16px 24px; border-top: 1px solid var(--line)">
+<button type="button" class="btn btn--primary" onClick="{{ toggleB }}">{{ bLabel }}</button>
+<button type="button" class="btn" onClick="{{ togglePlay }}">{{ playLabel }}</button>
+<span style="margin-left: auto; font-weight: 500">Served {{ served }}, rejected {{ rejected }}</span>
+</div>
+</section>
+
+<aside class="minor card" style="display: flex; flex-direction: column">
+<div class="part">
+<h2>Server load</h2>
+<sc-for list="{{ servers }}" as="s" hint-placeholder-count="3">
+<div style="display: grid; grid-template-columns: 72px minmax(0, 1fr) 112px; align-items: center; gap: 12px">
+<span>Server {{ s.name }}</span>
+<div style="height: 8px; border-radius: 8px; background: var(--stage); overflow: hidden"><div style="height: 100%; width: {{ s.load }}; background: var(--ink)"></div></div>
+<span style="text-align: right; font-weight: 500">{{ s.status }}</span>
+</div>
+</sc-for>
+</div>
+<div class="part" style="flex-grow: 1">
+<div class="seg" role="group" aria-label="Notes" style="align-self: flex-start">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="3"><button type="button" aria-pressed="{{ t.pressed }}" onClick="{{ t.pick }}">{{ t.label }}</button></sc-for>
+</div>
+<ul style="margin: 0; padding-left: 20px; min-height: 176px">
+<sc-for list="{{ points }}" as="x" hint-placeholder-count="3"><li style="margin-bottom: 8px">{{ x }}</li></sc-for>
+</ul>
+</div>
+<div class="part">
+<h2>Routing by message content</h2>
+<p>Video requests must go to video servers. Which balancer can read the message and decide?</p>
+<div style="display: flex; gap: 12px; flex-wrap: wrap">
+<button type="button" class="btn" aria-pressed="{{ p4 }}" onClick="{{ answer4 }}">Layer 4</button>
+<button type="button" class="btn" aria-pressed="{{ p7 }}" onClick="{{ answer7 }}">Layer 7</button>
+</div>
+<p aria-live="polite" style="min-height: 52px">{{ feedback }}</p>
+</div>
+</aside>
+</div>
+</main>
+
+<footer style="border-top: 1px solid var(--line)"><div class="wrap" style="padding: 24px 0 32px; font-size: 14px; color: var(--muted)">Content adapted from <a href="https://github.com/donnemartin/system-design-primer">The System Design Primer</a> by Donne Martin, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The simulator is a teaching model with simplified speeds and limits.</div></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["paper","night"],"default":"night"},"$preview":{"width":1440,"height":1160}}'>
+class Component extends DCLogic {
+getSim() {
+if (!this.sim) {
+this.sim = { acc: 0, n: 3, rr: 0, rejected: 0, packets: [{ id: 0, c: 0, p: 0.2, s: null }, { id: 1, c: 1, p: 0.68, s: 0 }, { id: 2, c: 2, p: 0.82, s: 2 }], jobs: [[], [], []], served: [0, 0, 0] };
+}
+return this.sim;
+}
+componentDidMount() {
+const still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (still) this.setState({ paused: true });
+this.timer = setInterval(() => this.step(0.06), 60);
+}
+componentWillUnmount() { clearInterval(this.timer); }
+inFlight(i) {
+const m = this.getSim();
+return m.jobs[i].length + m.packets.filter((p) => p.s === i).length;
+}
+choose() {
+const m = this.getSim();
+const st = this.state || {};
+const up = st.bDown ? [0, 2] : [0, 1, 2];
+const algo = st.algo || 'rr';
+if (algo === 'random') return up[Math.floor(Math.random() * up.length)];
+if (algo === 'least') {
+let best = up[0];
+up.forEach((i) => { if (this.inFlight(i) < this.inFlight(best)) best = i; });
+return best;
+}
+const pick = up[m.rr % up.length];
+m.rr += 1;
+return pick;
+}
+step(dt) {
+const st = this.state || {};
+if (st.paused) return;
+const m = this.getSim();
+m.acc += (st.rate || 4) * dt;
+while (m.acc >= 1) {
+m.acc -= 1;
+m.packets.push({ id: m.n, c: m.n % 3, p: 0, s: null });
+m.n += 1;
+}
+const keep = [];
+m.packets.forEach((p) => {
+p.p += dt / 1.4;
+if (p.s === null && p.p >= 0.5) p.s = this.choose();
+if (p.s === 1 && st.bDown) p.s = this.choose();
+if (p.p >= 1) {
+if (m.jobs[p.s].length >= 12) m.rejected += 1;
+else m.jobs[p.s].push(p.s === 2 ? 2.4 : 0.8);
+} else keep.push(p);
+});
+m.packets = keep;
+m.jobs = m.jobs.map((list, i) => {
+const next = [];
+list.forEach((left, k) => {
+const rest = k < 2 ? left - dt : left;
+if (rest <= 0) m.served[i] += 1; else next.push(rest);
+});
+return next;
+});
+this.setState({ frame: ((this.state && this.state.frame) || 0) + 1 });
+}
+renderVals() {
+const st = this.state || {};
+const m = this.getSim();
+const theme = st.theme || this.props.theme || 'night';
+const algo = st.algo || 'rr';
+const tab = st.tab || 'idea';
+const bDown = !!st.bDown;
+const from = [[124, 132], [124, 242], [124, 352]];
+const to = [[660, 105], [660, 235], [660, 365]];
+const packets = m.packets.map((p) => {
+let a = from[p.c], b = [380, 210], t = p.p * 2;
+if (p.s !== null) { a = [380, 210]; b = to[p.s]; t = (p.p - 0.5) * 2; }
+return { left: ((a[0] + (b[0] - a[0]) * t) / 880 * 100) + '%', top: ((a[1] + (b[1] - a[1]) * t) / 460 * 100) + '%' };
+});
+const servers = ['A', 'B', 'C'].map((name, i) => {
+const active = m.jobs[i].length;
+const down = i === 1 && bDown;
+return { name, load: Math.min(100, active / 12 * 100) + '%', status: down ? 'Down' : active >= 6 ? 'Overloaded' : active >= 3 ? 'Busy' : 'Healthy' };
+});
+const algoNames = { rr: 'Round robin', least: 'Least loaded', random: 'Random' };
+const algos = Object.keys(algoNames).map((k) => ({ label: algoNames[k], pressed: k === algo ? 'true' : 'false', pick: () => this.setState({ algo: k }) }));
+const notes = {
+idea: ['Purpose', ['It sends each request to a server and returns the answer to the client.', 'It stops requests from reaching unhealthy servers.', 'It helps you add servers and remove a single point of failure.']],
+layers: ['Layers', ['Layer 4 reads IP addresses and ports, and leaves packet content alone.', 'Layer 7 reads headers, messages and cookies.', 'Layer 4 needs less computing power and is less flexible.']],
+cost: ['Risks', ['A weak or badly set up balancer becomes the bottleneck.', 'A single balancer is a single point of failure, and a second one adds complexity.', 'Cloned servers should keep no sessions. Store them in a database or cache.']]
+};
+const tabs = Object.keys(notes).map((k) => ({ label: notes[k][0], pressed: k === tab ? 'true' : 'false', pick: () => this.setState({ tab: k }) }));
+const ans = st.ans;
+return {
+themeClass: theme === 'night' ? 'app night' : 'app', themeLabel: theme === 'night' ? 'Use paper theme' : 'Use night theme', toggleTheme: () => this.setState({ theme: theme === 'night' ? 'paper' : 'night' }),
+packets, servers, algos, tabs, points: notes[tab][1],
+served: m.served[0] + m.served[1] + m.served[2], rejected: m.rejected,
+rate: st.rate || 4, setRate: (e) => this.setState({ rate: Number(e.target.value) }),
+playLabel: st.paused ? 'Run traffic' : 'Pause traffic', togglePlay: () => this.setState({ paused: !st.paused }),
+bLabel: bDown ? 'Restore server B' : 'Take server B down',
+bClass: bDown ? 'node down' : 'node',
+toggleB: () => { if (!bDown) { m.rejected += m.jobs[1].length; m.jobs[1] = []; } this.setState({ bDown: !bDown }); },
+p4: ans === 4 ? 'true' : 'false', p7: ans === 7 ? 'true' : 'false',
+answer4: () => this.setState({ ans: 4 }), answer7: () => this.setState({ ans: 7 }),
+feedback: ans === 7 ? 'Correct. Layer 7 reads application data, so it can route by content.' : ans === 4 ? 'Try again. Layer 4 sees only addresses and ports.' : 'Choose one layer.'
+};
+}
+}
+</script>
+</body>
+</html>

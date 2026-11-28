@@ -1,0 +1,1970 @@
+[
+  {
+    "id": "appendix",
+    "title": "appendix",
+    "nodes": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "You'll sometimes be asked to do 'back-of-the-envelope' estimates.  For example, you might need to determine how long it will take to generate 100 image thumbnails from disk or how much memory a data structure will take.  The "
+          },
+          {
+            "type": "strong",
+            "text": "Powers of two table"
+          },
+          {
+            "type": "text",
+            "text": " and "
+          },
+          {
+            "type": "strong",
+            "text": "Latency numbers every programmer should know"
+          },
+          {
+            "type": "text",
+            "text": " are handy references."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "powers-of-two-table",
+    "title": "Powers of two table",
+    "nodes": [
+      {
+        "type": "code",
+        "language": "",
+        "text": "Power           Exact Value         Approx Value        Bytes\n---------------------------------------------------------------\n7                             128\n8                             256\n10                           1024   1 thousand           1 KB\n16                         65,536                       64 KB\n20                      1,048,576   1 million            1 MB\n30                  1,073,741,824   1 billion            1 GB\n32                  4,294,967,296                        4 GB\n40              1,099,511,627,776   1 trillion           1 TB"
+      },
+      {
+        "type": "heading",
+        "level": 4,
+        "text": "Source(s) and further reading",
+        "id": "sources-and-further-reading"
+      },
+      {
+        "type": "list",
+        "depth": 0,
+        "items": [
+          [
+            {
+              "type": "link",
+              "text": "Powers of two",
+              "href": "https://en.wikipedia.org/wiki/Power_of_two"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "latency-numbers-every-programmer-should-know",
+    "title": "Latency numbers every programmer should know",
+    "nodes": [
+      {
+        "type": "code",
+        "language": "",
+        "text": "Latency Comparison Numbers\n--------------------------\nL1 cache reference                           0.5 ns\nBranch mispredict                            5   ns\nL2 cache reference                           7   ns                      14x L1 cache\nMutex lock/unlock                           25   ns\nMain memory reference                      100   ns                      20x L2 cache, 200x L1 cache\nCompress 1K bytes with Zippy            10,000   ns       10 us\nSend 1 KB bytes over 1 Gbps network     10,000   ns       10 us\nRead 4 KB randomly from SSD*           150,000   ns      150 us          ~1GB/sec SSD\nRead 1 MB sequentially from memory     250,000   ns      250 us\nRound trip within same datacenter      500,000   ns      500 us\nRead 1 MB sequentially from SSD*     1,000,000   ns    1,000 us    1 ms  ~1GB/sec SSD, 4X memory\nHDD seek                            10,000,000   ns   10,000 us   10 ms  20x datacenter roundtrip\nRead 1 MB sequentially from 1 Gbps  10,000,000   ns   10,000 us   10 ms  40x memory, 10X SSD\nRead 1 MB sequentially from HDD     30,000,000   ns   30,000 us   30 ms 120x memory, 30X SSD\nSend packet CA->Netherlands->CA    150,000,000   ns  150,000 us  150 ms\n\nNotes\n-----\n1 ns = 10^-9 seconds\n1 us = 10^-6 seconds = 1,000 ns\n1 ms = 10^-3 seconds = 1,000 us = 1,000,000 ns"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Handy metrics based on numbers above:"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "depth": 0,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Read sequentially from HDD at 30 MB/s"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Read sequentially from 1 Gbps Ethernet at 100 MB/s"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Read sequentially from SSD at 1 GB/s"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Read sequentially from main memory at 4 GB/s"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "6-7 world-wide round trips per second"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2,000 round trips per second within a data center"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 4,
+        "text": "Latency numbers visualized",
+        "id": "latency-numbers-visualized"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "image",
+            "alt": "",
+            "src": "primer/687474703a2f2f692e696d6775722e636f6d2f6b307431652e706e67"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 4,
+        "text": "Source(s) and further reading",
+        "id": "sources-and-further-reading"
+      },
+      {
+        "type": "list",
+        "depth": 0,
+        "items": [
+          [
+            {
+              "type": "link",
+              "text": "Latency numbers every programmer should know - 1",
+              "href": "https://gist.github.com/jboner/2841832"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Latency numbers every programmer should know - 2",
+              "href": "https://gist.github.com/hellerbarde/2843375"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Designs, lessons, and advice from building large distributed systems",
+              "href": "http://www.cs.cornell.edu/projects/ladis2009/talks/dean-keynote-ladis2009.pdf"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Software Engineering Advice from Building Large-Scale Distributed Systems",
+              "href": "https://static.googleusercontent.com/media/research.google.com/en//people/jeff/stanford-295-talk.pdf"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "additional-system-design-interview-questions",
+    "title": "Additional system design interview questions",
+    "nodes": [
+      {
+        "type": "quote",
+        "content": [
+          {
+            "type": "text",
+            "text": "Common system design interview questions, with links to resources on how to solve each."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            [
+              {
+                "type": "text",
+                "text": "Question"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Reference(s)"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design a file sync service like Dropbox"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "youtube.com",
+                "href": "https://www.youtube.com/watch?v=PE4gwstWhmc"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design a search engine like Google"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "queue.acm.org",
+                "href": "http://queue.acm.org/detail.cfm?id=988407"
+              },
+              {
+                "type": "link",
+                "text": "stackexchange.com",
+                "href": "http://programmers.stackexchange.com/questions/38324/interview-question-how-would-you-implement-google-search"
+              },
+              {
+                "type": "link",
+                "text": "ardendertat.com",
+                "href": "http://www.ardendertat.com/2012/01/11/implementing-search-engines/"
+              },
+              {
+                "type": "link",
+                "text": "stanford.edu",
+                "href": "http://infolab.stanford.edu/~backrub/google.html"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design a scalable web crawler like Google"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "quora.com",
+                "href": "https://www.quora.com/How-can-I-build-a-web-crawler-from-scratch"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design Google docs"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "code.google.com",
+                "href": "https://code.google.com/p/google-mobwrite/"
+              },
+              {
+                "type": "link",
+                "text": "neil.fraser.name",
+                "href": "https://neil.fraser.name/writing/sync/"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design a key-value store like Redis"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "codecapsule.com",
+                "href": "http://codecapsule.com/2012/11/07/ikvs-implementing-a-key-value-store-table-of-contents/"
+              },
+              {
+                "type": "link",
+                "text": "allthingsdistributed.com",
+                "href": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design a cache system like Memcached"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "slideshare.net",
+                "href": "http://www.slideshare.net/oemebamo/introduction-to-memcached"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design a recommendation system like Amazon's"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "hulu.com",
+                "href": "https://web.archive.org/web/20170406065247/http://tech.hulu.com/blog/2011/09/19/recommendation-system.html"
+              },
+              {
+                "type": "link",
+                "text": "ijcai13.org",
+                "href": "http://ijcai13.org/files/tutorial_slides/td3.pdf"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design a tinyurl system like Bitly"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "n00tc0d3r.blogspot.com",
+                "href": "http://n00tc0d3r.blogspot.com/"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design a chat app like WhatsApp"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "highscalability.com",
+                "href": "http://highscalability.com/blog/2014/2/26/the-whatsapp-architecture-facebook-bought-for-19-billion.html"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design a picture sharing system like Instagram"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "highscalability.com",
+                "href": "http://highscalability.com/flickr-architecture"
+              },
+              {
+                "type": "link",
+                "text": "highscalability.com",
+                "href": "http://highscalability.com/blog/2011/12/6/instagram-architecture-14-million-users-terabytes-of-photos.html"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design the Facebook news feed function"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "quora.com",
+                "href": "http://www.quora.com/What-are-best-practices-for-building-something-like-a-News-Feed"
+              },
+              {
+                "type": "link",
+                "text": "quora.com",
+                "href": "http://www.quora.com/Activity-Streams/What-are-the-scaling-issues-to-keep-in-mind-while-developing-a-social-network-feed"
+              },
+              {
+                "type": "link",
+                "text": "slideshare.net",
+                "href": "http://www.slideshare.net/danmckinley/etsy-activity-feeds-architecture"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design the Facebook timeline function"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "facebook.com",
+                "href": "https://www.facebook.com/note.php?note_id=10150468255628920"
+              },
+              {
+                "type": "link",
+                "text": "highscalability.com",
+                "href": "http://highscalability.com/blog/2012/1/23/facebook-timeline-brought-to-you-by-the-power-of-denormaliza.html"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design the Facebook chat function"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "erlang-factory.com",
+                "href": "http://www.erlang-factory.com/upload/presentations/31/EugeneLetuchy-ErlangatFacebook.pdf"
+              },
+              {
+                "type": "link",
+                "text": "facebook.com",
+                "href": "https://www.facebook.com/note.php?note_id=14218138919&id=9445547199&index=0"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design a graph search function like Facebook's"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "facebook.com",
+                "href": "https://www.facebook.com/notes/facebook-engineering/under-the-hood-building-out-the-infrastructure-for-graph-search/10151347573598920"
+              },
+              {
+                "type": "link",
+                "text": "facebook.com",
+                "href": "https://www.facebook.com/notes/facebook-engineering/under-the-hood-indexing-and-ranking-in-graph-search/10151361720763920"
+              },
+              {
+                "type": "link",
+                "text": "facebook.com",
+                "href": "https://www.facebook.com/notes/facebook-engineering/under-the-hood-the-natural-language-interface-of-graph-search/10151432733048920"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design a content delivery network like CloudFlare"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "figshare.com",
+                "href": "https://figshare.com/articles/Globally_distributed_content_delivery/6605972"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design a trending topic system like Twitter's"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "michael-noll.com",
+                "href": "http://www.michael-noll.com/blog/2013/01/18/implementing-real-time-trending-topics-in-storm/"
+              },
+              {
+                "type": "link",
+                "text": "snikolov .wordpress.com",
+                "href": "http://snikolov.wordpress.com/2012/11/14/early-detection-of-twitter-trends/"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design a random ID generation system"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "blog.twitter.com",
+                "href": "https://blog.twitter.com/2010/announcing-snowflake"
+              },
+              {
+                "type": "link",
+                "text": "github.com",
+                "href": "https://github.com/twitter/snowflake/"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Return the top k requests during a time interval"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "cs.ucsb.edu",
+                "href": "https://www.cs.ucsb.edu/sites/default/files/documents/2005-23.pdf"
+              },
+              {
+                "type": "link",
+                "text": "wpi.edu",
+                "href": "http://davis.wpi.edu/xmdv/docs/EDBT11-diyang.pdf"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design a system that serves data from multiple data centers"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "highscalability.com",
+                "href": "http://highscalability.com/blog/2009/8/24/how-google-serves-data-from-multiple-datacenters.html"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design an online multiplayer card game"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "indieflashblog.com",
+                "href": "https://web.archive.org/web/20180929181117/http://www.indieflashblog.com/how-to-create-an-asynchronous-multiplayer-game.html"
+              },
+              {
+                "type": "link",
+                "text": "buildnewgames.com",
+                "href": "http://buildnewgames.com/real-time-multiplayer/"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design a garbage collection system"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "stuffwithstuff.com",
+                "href": "http://journal.stuffwithstuff.com/2013/12/08/babys-first-garbage-collector/"
+              },
+              {
+                "type": "link",
+                "text": "washington.edu",
+                "href": "http://courses.cs.washington.edu/courses/csep521/07wi/prj/rick.pdf"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design an API rate limiter"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "https://stripe.com/blog/",
+                "href": "https://stripe.com/blog/rate-limiters"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Design a Stock Exchange (like NASDAQ or Binance)"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "Jane Street",
+                "href": "https://youtu.be/b1e4t2k2KJY"
+              },
+              {
+                "type": "link",
+                "text": "Golang Implementation",
+                "href": "https://around25.com/blog/building-a-trading-engine-for-a-crypto-exchange/"
+              },
+              {
+                "type": "link",
+                "text": "Go Implementation",
+                "href": "http://bhomnick.net/building-a-simple-limit-order-in-go/"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Add a system design question"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "Contribute",
+                "href": "#contributing"
+              }
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "real-world-architectures",
+    "title": "Real world architectures",
+    "nodes": [
+      {
+        "type": "quote",
+        "content": [
+          {
+            "type": "text",
+            "text": "Articles on how real world systems are designed."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "   Source: Twitter timelines at scale "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "strong",
+            "text": "Don't focus on nitty gritty details for the following articles, instead:"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "depth": 0,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Identify shared principles, common technologies, and patterns within these articles"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Study what problems are solved by each component, where it works, where it doesn't"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Review the lessons learned"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            [
+              {
+                "type": "text",
+                "text": "Type"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "System"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Reference(s)"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Data processing"
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "MapReduce"
+              },
+              {
+                "type": "text",
+                "text": " - Distributed data processing from Google"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "research.google.com",
+                "href": "http://static.googleusercontent.com/media/research.google.com/zh-CN/us/archive/mapreduce-osdi04.pdf"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Data processing"
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Spark"
+              },
+              {
+                "type": "text",
+                "text": " - Distributed data processing from Databricks"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "slideshare.net",
+                "href": "http://www.slideshare.net/AGrishchenko/apache-spark-architecture"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Data processing"
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Storm"
+              },
+              {
+                "type": "text",
+                "text": " - Distributed data processing from Twitter"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "slideshare.net",
+                "href": "http://www.slideshare.net/previa/storm-16094009"
+              }
+            ]
+          ],
+          [[], [], []],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Data store"
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Bigtable"
+              },
+              {
+                "type": "text",
+                "text": " - Distributed column-oriented database from Google"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "harvard.edu",
+                "href": "http://www.read.seas.harvard.edu/~kohler/class/cs239-w08/chang06bigtable.pdf"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Data store"
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "HBase"
+              },
+              {
+                "type": "text",
+                "text": " - Open source implementation of Bigtable"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "slideshare.net",
+                "href": "http://www.slideshare.net/alexbaranau/intro-to-hbase"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Data store"
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Cassandra"
+              },
+              {
+                "type": "text",
+                "text": " - Distributed column-oriented database from Facebook"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "slideshare.net",
+                "href": "http://www.slideshare.net/planetcassandra/cassandra-introduction-features-30103666"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Data store"
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "DynamoDB"
+              },
+              {
+                "type": "text",
+                "text": " - Document-oriented database from Amazon"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "harvard.edu",
+                "href": "http://www.read.seas.harvard.edu/~kohler/class/cs239-w08/decandia07dynamo.pdf"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Data store"
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "MongoDB"
+              },
+              {
+                "type": "text",
+                "text": " - Document-oriented database"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "slideshare.net",
+                "href": "http://www.slideshare.net/mdirolf/introduction-to-mongodb"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Data store"
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Spanner"
+              },
+              {
+                "type": "text",
+                "text": " - Globally-distributed database from Google"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "research.google.com",
+                "href": "http://research.google.com/archive/spanner-osdi2012.pdf"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Data store"
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Memcached"
+              },
+              {
+                "type": "text",
+                "text": " - Distributed memory caching system"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "slideshare.net",
+                "href": "http://www.slideshare.net/oemebamo/introduction-to-memcached"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Data store"
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Redis"
+              },
+              {
+                "type": "text",
+                "text": " - Distributed memory caching system with persistence and value types"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "slideshare.net",
+                "href": "http://www.slideshare.net/dvirsky/introduction-to-redis"
+              }
+            ]
+          ],
+          [[], [], []],
+          [
+            [
+              {
+                "type": "text",
+                "text": "File system"
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Google File System (GFS)"
+              },
+              {
+                "type": "text",
+                "text": " - Distributed file system"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "research.google.com",
+                "href": "http://static.googleusercontent.com/media/research.google.com/zh-CN/us/archive/gfs-sosp2003.pdf"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "File system"
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Hadoop File System (HDFS)"
+              },
+              {
+                "type": "text",
+                "text": " - Open source implementation of GFS"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "apache.org",
+                "href": "http://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html"
+              }
+            ]
+          ],
+          [[], [], []],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Misc"
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Chubby"
+              },
+              {
+                "type": "text",
+                "text": " - Lock service for loosely-coupled distributed systems from Google"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "research.google.com",
+                "href": "http://static.googleusercontent.com/external_content/untrusted_dlcp/research.google.com/en/us/archive/chubby-osdi06.pdf"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Misc"
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Dapper"
+              },
+              {
+                "type": "text",
+                "text": " - Distributed systems tracing infrastructure"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "research.google.com",
+                "href": "http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36356.pdf"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Misc"
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Kafka"
+              },
+              {
+                "type": "text",
+                "text": " - Pub/sub message queue from LinkedIn"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "slideshare.net",
+                "href": "http://www.slideshare.net/mumrah/kafka-talk-tri-hug"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Misc"
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Zookeeper"
+              },
+              {
+                "type": "text",
+                "text": " - Centralized infrastructure and services enabling synchronization"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "slideshare.net",
+                "href": "http://www.slideshare.net/sauravhaloi/introduction-to-apache-zookeeper"
+              }
+            ]
+          ],
+          [
+            [],
+            [
+              {
+                "type": "text",
+                "text": "Add an architecture"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "Contribute",
+                "href": "#contributing"
+              }
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "company-architectures",
+    "title": "Company architectures",
+    "nodes": [
+      {
+        "type": "table",
+        "rows": [
+          [
+            [
+              {
+                "type": "text",
+                "text": "Company"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Reference(s)"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Amazon"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "Amazon architecture",
+                "href": "http://highscalability.com/amazon-architecture"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Cinchcast"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "Producing 1,500 hours of audio every day",
+                "href": "http://highscalability.com/blog/2012/7/16/cinchcast-architecture-producing-1500-hours-of-audio-every-d.html"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "DataSift"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "Realtime datamining At 120,000 tweets per second",
+                "href": "http://highscalability.com/blog/2011/11/29/datasift-architecture-realtime-datamining-at-120000-tweets-p.html"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Dropbox"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "How we've scaled Dropbox",
+                "href": "https://www.youtube.com/watch?v=PE4gwstWhmc"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "ESPN"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "Operating At 100,000 duh nuh nuhs per second",
+                "href": "http://highscalability.com/blog/2013/11/4/espns-architecture-at-scale-operating-at-100000-duh-nuh-nuhs.html"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Google"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "Google architecture",
+                "href": "http://highscalability.com/google-architecture"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Instagram"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "14 million users, terabytes of photos",
+                "href": "http://highscalability.com/blog/2011/12/6/instagram-architecture-14-million-users-terabytes-of-photos.html"
+              },
+              {
+                "type": "link",
+                "text": "What powers Instagram",
+                "href": "http://instagram-engineering.tumblr.com/post/13649370142/what-powers-instagram-hundreds-of-instances"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Justin.tv"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "Justin.Tv's live video broadcasting architecture",
+                "href": "http://highscalability.com/blog/2010/3/16/justintvs-live-video-broadcasting-architecture.html"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Facebook"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "Scaling memcached at Facebook",
+                "href": "https://cs.uwaterloo.ca/~brecht/courses/854-Emerging-2014/readings/key-value/fb-memcached-nsdi-2013.pdf"
+              },
+              {
+                "type": "link",
+                "text": "TAO: Facebook’s distributed data store for the social graph",
+                "href": "https://cs.uwaterloo.ca/~brecht/courses/854-Emerging-2014/readings/data-store/tao-facebook-distributed-datastore-atc-2013.pdf"
+              },
+              {
+                "type": "link",
+                "text": "Facebook’s photo storage",
+                "href": "https://www.usenix.org/legacy/event/osdi10/tech/full_papers/Beaver.pdf"
+              },
+              {
+                "type": "link",
+                "text": "How Facebook Live Streams To 800,000 Simultaneous Viewers",
+                "href": "http://highscalability.com/blog/2016/6/27/how-facebook-live-streams-to-800000-simultaneous-viewers.html"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Flickr"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "Flickr architecture",
+                "href": "http://highscalability.com/flickr-architecture"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Mailbox"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "From 0 to one million users in 6 weeks",
+                "href": "http://highscalability.com/blog/2013/6/18/scaling-mailbox-from-0-to-one-million-users-in-6-weeks-and-1.html"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Netflix"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "A 360 Degree View Of The Entire Netflix Stack",
+                "href": "http://highscalability.com/blog/2015/11/9/a-360-degree-view-of-the-entire-netflix-stack.html"
+              },
+              {
+                "type": "link",
+                "text": "Netflix: What Happens When You Press Play?",
+                "href": "http://highscalability.com/blog/2017/12/11/netflix-what-happens-when-you-press-play.html"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Pinterest"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "From 0 To 10s of billions of page views a month",
+                "href": "http://highscalability.com/blog/2013/4/15/scaling-pinterest-from-0-to-10s-of-billions-of-page-views-a.html"
+              },
+              {
+                "type": "link",
+                "text": "18 million visitors, 10x growth, 12 employees",
+                "href": "http://highscalability.com/blog/2012/5/21/pinterest-architecture-update-18-million-visitors-10x-growth.html"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Playfish"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "50 million monthly users and growing",
+                "href": "http://highscalability.com/blog/2010/9/21/playfishs-social-gaming-architecture-50-million-monthly-user.html"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "PlentyOfFish"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "PlentyOfFish architecture",
+                "href": "http://highscalability.com/plentyoffish-architecture"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Salesforce"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "How they handle 1.3 billion transactions a day",
+                "href": "http://highscalability.com/blog/2013/9/23/salesforce-architecture-how-they-handle-13-billion-transacti.html"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Stack Overflow"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "Stack Overflow architecture",
+                "href": "http://highscalability.com/blog/2009/8/5/stack-overflow-architecture.html"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "TripAdvisor"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "40M visitors, 200M dynamic page views, 30TB data",
+                "href": "http://highscalability.com/blog/2011/6/27/tripadvisor-architecture-40m-visitors-200m-dynamic-page-view.html"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Tumblr"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "15 billion page views a month",
+                "href": "http://highscalability.com/blog/2012/2/13/tumblr-architecture-15-billion-page-views-a-month-and-harder.html"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Twitter"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "Making Twitter 10000 percent faster",
+                "href": "http://highscalability.com/scaling-twitter-making-twitter-10000-percent-faster"
+              },
+              {
+                "type": "link",
+                "text": "Storing 250 million tweets a day using MySQL",
+                "href": "http://highscalability.com/blog/2011/12/19/how-twitter-stores-250-million-tweets-a-day-using-mysql.html"
+              },
+              {
+                "type": "link",
+                "text": "150M active users, 300K QPS, a 22 MB/S firehose",
+                "href": "http://highscalability.com/blog/2013/7/8/the-architecture-twitter-uses-to-deal-with-150m-active-users.html"
+              },
+              {
+                "type": "link",
+                "text": "Timelines at scale",
+                "href": "https://www.infoq.com/presentations/Twitter-Timeline-Scalability"
+              },
+              {
+                "type": "link",
+                "text": "Big and small data at Twitter",
+                "href": "https://www.youtube.com/watch?v=5cKTP36HVgI"
+              },
+              {
+                "type": "link",
+                "text": "Operations at Twitter: scaling beyond 100 million users",
+                "href": "https://www.youtube.com/watch?v=z8LU0Cj6BOU"
+              },
+              {
+                "type": "link",
+                "text": "How Twitter Handles 3,000 Images Per Second",
+                "href": "http://highscalability.com/blog/2016/4/20/how-twitter-handles-3000-images-per-second.html"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "Uber"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "How Uber scales their real-time market platform",
+                "href": "http://highscalability.com/blog/2015/9/14/how-uber-scales-their-real-time-market-platform.html"
+              },
+              {
+                "type": "link",
+                "text": "Lessons Learned From Scaling Uber To 2000 Engineers, 1000 Services, And 8000 Git Repositories",
+                "href": "http://highscalability.com/blog/2016/10/12/lessons-learned-from-scaling-uber-to-2000-engineers-1000-ser.html"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "WhatsApp"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "The WhatsApp architecture Facebook bought for $19 billion",
+                "href": "http://highscalability.com/blog/2014/2/26/the-whatsapp-architecture-facebook-bought-for-19-billion.html"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "YouTube"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "YouTube scalability",
+                "href": "https://www.youtube.com/watch?v=w5WVu624fY8"
+              },
+              {
+                "type": "link",
+                "text": "YouTube architecture",
+                "href": "http://highscalability.com/youtube-architecture"
+              }
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "company-engineering-blogs",
+    "title": "Company engineering blogs",
+    "nodes": [
+      {
+        "type": "quote",
+        "content": [
+          {
+            "type": "text",
+            "text": "Architectures for companies you are interviewing with.  Questions you encounter might be from the same domain."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "depth": 0,
+        "items": [
+          [
+            {
+              "type": "link",
+              "text": "Airbnb Engineering",
+              "href": "http://nerds.airbnb.com/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Atlassian Developers",
+              "href": "https://developer.atlassian.com/blog/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "AWS Blog",
+              "href": "https://aws.amazon.com/blogs/aws/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Bitly Engineering Blog",
+              "href": "http://word.bitly.com/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Box Blogs",
+              "href": "https://blog.box.com/blog/category/engineering"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Cloudera Developer Blog",
+              "href": "http://blog.cloudera.com/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Dropbox Tech Blog",
+              "href": "https://tech.dropbox.com/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Engineering at Quora",
+              "href": "https://www.quora.com/q/quoraengineering"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Ebay Tech Blog",
+              "href": "http://www.ebaytechblog.com/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Evernote Tech Blog",
+              "href": "https://blog.evernote.com/tech/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Etsy Code as Craft",
+              "href": "http://codeascraft.com/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Facebook Engineering",
+              "href": "https://www.facebook.com/Engineering"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Flickr Code",
+              "href": "http://code.flickr.net/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Foursquare Engineering Blog",
+              "href": "http://engineering.foursquare.com/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "GitHub Engineering Blog",
+              "href": "https://github.blog/category/engineering"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Google Research Blog",
+              "href": "http://googleresearch.blogspot.com/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Groupon Engineering Blog",
+              "href": "https://engineering.groupon.com/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Heroku Engineering Blog",
+              "href": "https://engineering.heroku.com/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Hubspot Engineering Blog",
+              "href": "http://product.hubspot.com/blog/topic/engineering"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "High Scalability",
+              "href": "http://highscalability.com/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Instagram Engineering",
+              "href": "http://instagram-engineering.tumblr.com/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Intel Software Blog",
+              "href": "https://software.intel.com/en-us/blogs/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Jane Street Tech Blog",
+              "href": "https://blogs.janestreet.com/category/ocaml/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "LinkedIn Engineering",
+              "href": "http://engineering.linkedin.com/blog"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Microsoft Engineering",
+              "href": "https://engineering.microsoft.com/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Microsoft Python Engineering",
+              "href": "https://blogs.msdn.microsoft.com/pythonengineering/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Netflix Tech Blog",
+              "href": "http://techblog.netflix.com/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Paypal Developer Blog",
+              "href": "https://developer.paypal.com/community/blog/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Pinterest Engineering Blog",
+              "href": "https://medium.com/@Pinterest_Engineering"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Reddit Blog",
+              "href": "http://www.redditblog.com/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Salesforce Engineering Blog",
+              "href": "https://developer.salesforce.com/blogs/engineering/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Slack Engineering Blog",
+              "href": "https://slack.engineering/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Spotify Labs",
+              "href": "https://labs.spotify.com/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Stripe Engineering Blog",
+              "href": "https://stripe.com/blog/engineering"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Twilio Engineering Blog",
+              "href": "http://www.twilio.com/engineering"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Twitter Engineering",
+              "href": "https://blog.twitter.com/engineering/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Uber Engineering Blog",
+              "href": "http://eng.uber.com/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Yahoo Engineering Blog",
+              "href": "http://yahooeng.tumblr.com/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Yelp Engineering Blog",
+              "href": "http://engineeringblog.yelp.com/"
+            }
+          ],
+          [
+            {
+              "type": "link",
+              "text": "Zynga Engineering Blog",
+              "href": "https://www.zynga.com/blogs/engineering"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 4,
+        "text": "Source(s) and further reading",
+        "id": "sources-and-further-reading"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Looking to add a blog?  To avoid duplicating work, consider adding your company blog to the following repo:"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "depth": 0,
+        "items": [
+          [
+            {
+              "type": "link",
+              "text": "kilimchoi/engineering-blogs",
+              "href": "https://github.com/kilimchoi/engineering-blogs"
+            }
+          ]
+        ]
+      }
+    ]
+  }
+]

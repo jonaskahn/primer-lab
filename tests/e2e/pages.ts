@@ -1,0 +1,12 @@
+/** The address and main heading of every page, shared by the browser tests. */
+export const PAGES = [
+  { path: '/#/', heading: 'System design course for engineering interviews' },
+  { path: '/#/lesson', heading: 'Load balancer lesson' },
+  { path: '/#/lab', heading: 'Pastebin system design exercise' },
+  { path: '/#/review', heading: 'System design flashcards' },
+  { path: '/#/topics', heading: 'System design topics' },
+  { path: '/#/questions', heading: 'Interview questions with solutions' },
+  { path: '/#/ood', heading: 'Object-oriented design' },
+  { path: '/#/appendix', heading: 'Appendix' },
+  { path: '/#/missing', heading: 'Page not found' },
+];

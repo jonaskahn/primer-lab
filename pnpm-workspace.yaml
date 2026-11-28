@@ -1,0 +1,4 @@
+# Lefthook ships its binary as an optional dependency, so its install script is not needed.
+# Git hooks are installed explicitly with `make hooks`.
+ignoredBuiltDependencies:
+  - lefthook
