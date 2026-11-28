@@ -7,6 +7,9 @@ import LabPage from '$features/lab/LabPage.svelte';
 import LessonPage from '$features/lesson/LessonPage.svelte';
 import MapPage from '$features/map/MapPage.svelte';
 import NotFoundPage from '$features/not-found/NotFoundPage.svelte';
+import ItemPage from '$features/path/ItemPage.svelte';
+import LearnPage from '$features/path/LearnPage.svelte';
+import PathPage from '$features/path/PathPage.svelte';
 import OodPage from '$features/ood/OodPage.svelte';
 import QuestionsPage from '$features/questions/QuestionsPage.svelte';
 import ReviewPage from '$features/review/ReviewPage.svelte';
@@ -15,6 +18,12 @@ import type { RouteId } from '$shared/router/route';
 
 export const PAGES: Record<RouteId, { component: Component; note?: string }> = {
   map: { component: MapPage },
+  path: { component: PathPage },
+  learn: { component: LearnPage },
+  practice: { component: ItemPage },
+  object: { component: ItemPage },
+  reference: { component: ItemPage },
+  glossary: { component: ItemPage },
   topics: { component: TopicsPage, note: 'Full text adapted from the primer.' },
   lesson: {
     component: LessonPage,

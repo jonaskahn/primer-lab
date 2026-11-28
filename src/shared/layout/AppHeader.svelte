@@ -1,8 +1,12 @@
 <!--
 @component
-Topbar navigation: grouped dropdowns, search and the theme switch.
+Topbar navigation: grouped dropdowns, the current lesson, search and the theme switch.
 -->
 <script lang="ts">
+  import { PATH } from '$shared/content/path/content';
+  import { progress } from '$shared/state/progress.svelte';
+  import { resumeLesson } from '$shared/state/progress';
+  import { LESSONS } from '$shared/content/path/content';
   import NavDropdown from './NavDropdown.svelte';
   import SearchDialog from './SearchDialog.svelte';
   import { hrefFor, type PageId, type RouteId } from '$shared/router/route';
@@ -22,6 +26,7 @@ Topbar navigation: grouped dropdowns, search and the theme switch.
 
   interface Item {
     label: string;
+    href: string;
     id: PageId;
   }
 
@@ -29,31 +34,33 @@ Topbar navigation: grouped dropdowns, search and the theme switch.
     {
       label: 'Learn',
       items: [
-        { label: 'Learning map', id: 'map' },
-        { label: 'System design topics', id: 'topics' },
-        { label: 'Load balancer lesson', id: 'lesson' },
+        { label: 'Learning path', href: '#/path', id: 'path' },
+        ...PATH.chapters.slice(0, 5).map((chapter) => ({
+          label: chapter.title,
+          href: chapter.lessons[0]?.href ?? '#/path',
+          id: 'learn' as PageId,
+        })),
       ],
     },
     {
       label: 'Practice',
       items: [
-        { label: 'Pastebin exercise', id: 'lab' },
-        { label: 'Interview questions', id: 'questions' },
-        { label: 'Object-oriented design', id: 'ood' },
+        { label: 'Interview questions', href: '#/practice/pastebin', id: 'practice' },
+        { label: 'Pastebin exercise', href: hrefFor('lab'), id: 'lab' },
+        { label: 'Object design', href: '#/object/hash_table', id: 'object' },
       ],
     },
     {
       label: 'Review',
       items: [
-        { label: 'Flashcards', id: 'review' },
-        { label: 'Appendix', id: 'appendix' },
+        { label: 'Flashcards', href: hrefFor('review'), id: 'review' },
+        { label: 'Glossary', href: hrefFor('glossary'), id: 'glossary' },
+        { label: 'Reference', href: '#/reference/powers-of-two-table', id: 'reference' },
       ],
     },
   ];
 
-  function isCurrent(ids: PageId[]): boolean {
-    return ids.some((id) => id === current);
-  }
+  const next = $derived(resumeLesson(progress.state, LESSONS));
 </script>
 
 <header>
@@ -69,20 +76,20 @@ Topbar navigation: grouped dropdowns, search and the theme switch.
     </button>
     <nav aria-label="Main" class:open={menuOpen}>
       {#each groups as group (group.label)}
-        <NavDropdown label={group.label} current={isCurrent(group.items.map((item) => item.id))}>
-          {#each group.items as item (item.id)}
-            <a
-              href={hrefFor(item.id)}
-              aria-current={item.id === current ? 'page' : undefined}
-              onclick={() => (menuOpen = false)}
-            >
-              {item.label}
-            </a>
+        <NavDropdown
+          label={group.label}
+          current={group.items.some(
+            (item) => item.id === current || (current === 'learn' && item.id === 'learn'),
+          )}
+        >
+          {#each group.items as item (item.label)}
+            <a href={item.href} onclick={() => (menuOpen = false)}>{item.label}</a>
           {/each}
         </NavDropdown>
       {/each}
     </nav>
     <div class="actions">
+      {#if next}<a class="continue" href={next.href}>Continue: {next.title}</a>{/if}
       <button type="button" class="action" onclick={() => (searchOpen = true)}>Search</button>
       <button type="button" class="action" onclick={ontoggletheme}>
         {themeName === 'night' ? 'Use paper theme' : 'Use night theme'}
@@ -131,8 +138,22 @@ Topbar navigation: grouped dropdowns, search and the theme switch.
     cursor: pointer;
   }
 
+  .continue {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--color-ink);
+    font-size: 14px;
+  }
+
   .menu-toggle {
     display: none;
+  }
+
+  @media (max-width: 1100px) {
+    .continue {
+      display: none;
+    }
   }
 
   @media (max-width: 900px) {

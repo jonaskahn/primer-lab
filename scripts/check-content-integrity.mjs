@@ -22,6 +22,7 @@ const topics = data('topics.json');
 const questions = data('questions.json');
 const appendix = data('appendix.json');
 const manifest = data('manifest.json');
+const path = data('path.json');
 
 const sectionIds = topics.sections.map((section) => section.id);
 const sourceIds = [...manifest.topics, ...manifest.appendix];
@@ -34,6 +35,10 @@ const targets = {
     '/',
     '/path',
     '/topics',
+    '/learn',
+    '/practice',
+    '/object',
+    '/reference',
     '/lesson',
     '/lab',
     '/questions',
@@ -44,6 +49,13 @@ const targets = {
   sections: new Set([...sectionIds, ...headingIds]),
   questions: new Set(questionNames),
   sources: new Set(sourceIds),
+  lessons: new Set(
+    path.chapters.flatMap((chapter) =>
+      chapter.lessons.flatMap((lesson) =>
+        (lesson.blocks ?? []).map((block) => `${lesson.id}/${block.id}`),
+      ),
+    ),
+  ),
 };
 
 const groups = [

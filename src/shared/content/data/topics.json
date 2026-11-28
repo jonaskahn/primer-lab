@@ -946,7 +946,7 @@
             {
               "type": "link",
               "text": "eventual consistency",
-              "href": "#/topics?section=eventual-consistency"
+              "href": "#/learn/consistency-patterns/eventual-consistency"
             },
             {
               "type": "text",
@@ -1006,7 +1006,7 @@
             {
               "type": "link",
               "text": "CAP theorem",
-              "href": "#/topics?section=cap-theorem"
+              "href": "#/learn/availability-vs-consistency/cap-theorem"
             },
             {
               "type": "text",
@@ -1269,14 +1269,14 @@
               {
                 "type": "link",
                 "text": "Master-slave replication",
-                "href": "#/topics?section=master-slave-replication"
+                "href": "#/learn/database/master-slave-replication"
               }
             ],
             [
               {
                 "type": "link",
                 "text": "Master-master replication",
-                "href": "#/topics?section=master-master-replication"
+                "href": "#/learn/database/master-master-replication"
               }
             ]
           ]
@@ -2827,7 +2827,7 @@
             {
               "type": "link",
               "text": "key-value store",
-              "href": "#/topics?section=key-value-store"
+              "href": "#/learn/database/key-value-store"
             },
             {
               "type": "text",
@@ -3397,7 +3397,7 @@
             {
               "type": "link",
               "text": "federation",
-              "href": "#/topics?section=federation"
+              "href": "#/learn/database/federation"
             },
             {
               "type": "text",
@@ -3551,7 +3551,7 @@
             {
               "type": "link",
               "text": "federation",
-              "href": "#/topics?section=federation"
+              "href": "#/learn/database/federation"
             },
             {
               "type": "text",
@@ -3560,7 +3560,7 @@
             {
               "type": "link",
               "text": "sharding",
-              "href": "#/topics?section=sharding"
+              "href": "#/learn/database/sharding"
             },
             {
               "type": "text",
@@ -3994,7 +3994,7 @@
               {
                 "type": "link",
                 "text": "Denormalize",
-                "href": "#/topics?section=denormalization"
+                "href": "#/learn/database/denormalization"
               },
               {
                 "type": "text",
@@ -4139,7 +4139,7 @@
             {
               "type": "link",
               "text": "eventual consistency",
-              "href": "#/topics?section=eventual-consistency"
+              "href": "#/learn/consistency-patterns/eventual-consistency"
             },
             {
               "type": "text",
@@ -4161,7 +4161,7 @@
             {
               "type": "link",
               "text": "CAP Theorem",
-              "href": "#/topics?section=cap-theorem"
+              "href": "#/learn/availability-vs-consistency/cap-theorem"
             },
             {
               "type": "text",
@@ -4215,7 +4215,7 @@
             {
               "type": "link",
               "text": "SQL or NoSQL",
-              "href": "#/topics?section=sql-or-nosql"
+              "href": "#/learn/database/sql-or-nosql"
             },
             {
               "type": "text",

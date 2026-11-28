@@ -43,6 +43,27 @@ const BLOCK_ANCHORS = new Map(
   ].map((id) => [id, id]),
 );
 
+/** Maps heading anchors to their topic section for nested lesson links. */
+const BLOCK_SECTIONS = {
+  'cap-theorem': 'availability-vs-consistency',
+  'weak-consistency': 'consistency-patterns',
+  'eventual-consistency': 'consistency-patterns',
+  'strong-consistency': 'consistency-patterns',
+  'fail-over': 'availability-patterns',
+  replication: 'availability-patterns',
+  'master-slave-replication': 'database',
+  'master-master-replication': 'database',
+  federation: 'database',
+  sharding: 'database',
+  denormalization: 'database',
+  'sql-tuning': 'database',
+  'key-value-store': 'database',
+  'document-store': 'database',
+  'wide-column-store': 'database',
+  'graph-database': 'database',
+  'sql-or-nosql': 'database',
+};
+
 /**
  * Rewrites an anchor from the primer into an internal link. Returns null when the anchor has no
  * representation in the app, so callers can leave it as plain text.
@@ -50,7 +71,10 @@ const BLOCK_ANCHORS = new Map(
 export function rewriteAnchor(anchor) {
   if (!anchor) return null;
   if (PAGE_ANCHORS.has(anchor)) return PAGE_ANCHORS.get(anchor);
-  if (BLOCK_ANCHORS.has(anchor)) return `#/topics?section=${BLOCK_ANCHORS.get(anchor)}`;
+  if (BLOCK_ANCHORS.has(anchor)) {
+    const section = BLOCK_SECTIONS[anchor];
+    return section ? `#/learn/${section}/${anchor}` : `#/topics?section=${anchor}`;
+  }
   return `#/topics?section=${slugify(anchor)}`;
 }
 

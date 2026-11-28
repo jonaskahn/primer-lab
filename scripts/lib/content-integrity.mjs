@@ -35,7 +35,13 @@ export function allImages(nodes) {
 export function parseLocalHref(href) {
   if (!href.startsWith(LOCAL_PREFIX)) return null;
   const [path = '/', query = ''] = href.slice(1).split('?');
-  return { path, params: new URLSearchParams(query) };
+  const segments = path.split('/').filter(Boolean);
+  const route = `/${segments[0] ?? ''}`;
+  return {
+    path: route,
+    paths: segments.slice(1),
+    params: new URLSearchParams(query),
+  };
 }
 
 /** The valid targets for internal links: page routes, sections, blocks and questions. */
@@ -55,6 +61,9 @@ export function brokenLinks(nodes, targets) {
     const parsed = parseLocalHref(link.href);
     if (!parsed) return false;
     if (targets.routes.has(parsed.path)) {
+      if (parsed.path === '/learn' && !targets.lessons.has(parsed.paths?.join('/') ?? '')) {
+        return true;
+      }
       const section = parsed.params.get('section');
       if (section !== null && !targets.sources.has(section) && !targets.sections.has(section)) {
         return true;

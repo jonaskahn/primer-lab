@@ -17,6 +17,9 @@ Each document names its source file and covers purpose, layout, props, states, a
 | [QuestionsPage](pages/QuestionsPage.md) | `#/questions`     | Read all eight worked interview solutions.                                                                                             |
 | [OodPage](pages/OodPage.md)             | `#/ood`           | Read the six object-oriented design solutions.                                                                                         |
 | [AppendixPage](pages/AppendixPage.md)   | `#/appendix`      | Read the primer appendix.                                                                                                              |
+| [PathPage](pages/PathPage.md)           | `#/path`          | Follow the ordered learning path with saved progress.                                                                                  |
+| [LearnPage](pages/LearnPage.md)         | `#/learn/...`     | Read one lesson block at a time.                                                                                                       |
+| [ItemPage](pages/ItemPage.md)           | `#/practice/...`  | Read one step of a design or solution.                                                                                                 |
 
 ## App shell
 
@@ -37,6 +40,9 @@ Each document names its source file and covers purpose, layout, props, states, a
 | [Split](components/shared-layout/Split.md)               | The one page grid: twelve columns split eight and four, stacked below 1024 pixels.          |
 | [NavDropdown](components/shared-layout/NavDropdown.md)   | A topbar menu with a button and a panel of links.                                           |
 | [SearchDialog](components/shared-layout/SearchDialog.md) | A dialog that searches the generated course index.                                          |
+| [Figure](components/shared-content/Figure.md)            | A source figure with its credit as text.                                                    |
+| [VideoNote](components/shared-content/VideoNote.md)      | A click-to-load lecture player with a ported note.                                          |
+| [PathNav](components/path/PathNav.md)                    | Previous and Next across the learning path.                                                 |
 
 ## Shared controls
 

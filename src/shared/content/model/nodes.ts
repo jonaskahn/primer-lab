@@ -15,7 +15,8 @@ export type Node =
   | { type: 'quote'; content: Inline[] }
   | { type: 'list'; depth: number; items: Inline[][] }
   | { type: 'code'; language: string; text: string }
-  | { type: 'table'; rows: Inline[][][] };
+  | { type: 'table'; rows: Inline[][][] }
+  | { type: 'figure'; src: string; alt: string; caption: string; source: string };
 
 export interface Section {
   id: string;

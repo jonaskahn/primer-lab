@@ -12,9 +12,14 @@ describe('parseHash', () => {
     expect(parseHash('#/review?card=2')).toBe('review');
   });
 
+  it('resolves nested lesson paths to their parent route', () => {
+    expect(parseHash('#/learn/cache/write-through')).toBe('learn');
+    expect(parseHash('#/practice/twitter/step-2')).toBe('practice');
+  });
+
   it('reports unknown paths', () => {
     expect(parseHash('#/nowhere')).toBe('not-found');
-    expect(parseHash('#/lab/extra')).toBe('not-found');
+    expect(parseHash('#/lab/extra')).toBe('lab');
   });
 
   it('round trips every route', () => {

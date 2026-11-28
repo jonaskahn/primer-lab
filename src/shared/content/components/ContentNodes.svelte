@@ -4,6 +4,7 @@ Renders the generated node tree as readable prose, lists, tables, code and image
 -->
 <script lang="ts">
   import type { Node } from '../model/nodes';
+  import Figure from './Figure.svelte';
   import InlineText from './InlineText.svelte';
 
   interface Props {
@@ -33,6 +34,8 @@ Renders the generated node tree as readable prose, lists, tables, code and image
   {:else if node.type === 'code'}
     <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
     <pre tabindex="0" role="region" aria-label="Code block"><code>{node.text}</code></pre>
+  {:else if node.type === 'figure'}
+    <Figure src={node.src} alt={node.alt} caption={node.caption} source={node.source} />
   {:else if node.type === 'table'}
     <div class="table-scroll">
       <table>

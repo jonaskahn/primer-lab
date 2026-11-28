@@ -15,7 +15,6 @@ import {
   citation,
   rewriteAnchor,
   takeCredit,
-  videoId,
 } from './lib/content-transform.mjs';
 import { CHAPTERS, VIDEO_NOTES, BLOCK_BOUNDARIES } from './path.data.mjs';
 import { parseMarkdown, slugify, splitSections } from './lib/markdown.mjs';
@@ -436,23 +435,10 @@ write('search-index.json', searchIndex);
 
 // Video references become notes in the app, never outbound links in the data.
 const videos = [];
-const walkVideos = (nodes, lessonId) => {
-  for (const node of nodes) {
-    if (node.type !== 'paragraph' && node.type !== 'list') continue;
-    const parts = node.type === 'list' ? node.items.flat() : node.content;
-    for (const part of parts) {
-      if (part.type !== 'text' || !part.href) continue;
-      const id = videoId(part.href);
-      if (id && VIDEO_NOTES[id]) videos.push({ id, lessonId, title: cleanText(part.text) });
-    }
-  }
-};
-for (const lesson of path.chapters.flatMap((chapter) => chapter.lessons)) {
-  const section = topicById.get(lesson.id) ?? appendixById.get(lesson.id) ?? studyGuide;
-  if (!section) continue;
-  walkVideos(section.nodes, lesson.id);
+for (const [id, note] of Object.entries(VIDEO_NOTES)) {
+  videos.push({ id, note, title: note.split('.')[0] });
 }
-write('videos.json', [...new Map(videos.map((video) => [video.id, video])).values()]);
+write('videos.json', videos);
 write('study-guide.json', studyGuide);
 
 // A coverage manifest is used by a test so a source cannot silently disappear.

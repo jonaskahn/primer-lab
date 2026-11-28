@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "id": "-W9F__D3oY4",
+    "note": "This lecture introduces vertical and horizontal scaling, caching, load balancing, replication and partitioning. It is a broad first pass; the lessons here explain each idea in detail.",
+    "title": "This lecture introduces vertical and horizontal scaling, caching, load balancing, replication and partitioning"
+  },
+  {
+    "id": "ZgdS0EUmn70",
+    "note": "An interview is a conversation you lead. State assumptions, sketch a high-level design, dive into a few components and then address bottlenecks.",
+    "title": "An interview is a conversation you lead"
+  },
+  {
+    "id": "k-Yaq8AHlFA",
+    "note": "CAP explains why a partitioned system must choose between consistent reads and available reads. Networks fail, so partition tolerance is not optional.",
+    "title": "CAP explains why a partitioned system must choose between consistent reads and available reads"
+  },
+  {
+    "id": "kKjm4ehYiMs",
+    "note": "Scaling means adding clones, splitting data, caching hot reads and moving slow work to queues. Each step trades complexity for capacity.",
+    "title": "Scaling means adding clones, splitting data, caching hot reads and moving slow work to queues"
+  },
+  {
+    "id": "qI_g07C_Q5I",
+    "note": "NoSQL stores trade relational queries and joins for simpler scaling. Choose the data model that matches access patterns.",
+    "title": "NoSQL stores trade relational queries and joins for simpler scaling"
+  },
+  {
+    "id": "1KRYH75wgy4",
+    "note": "Back-of-the-envelope estimates turn vague capacity questions into numbers you can design against.",
+    "title": "Back-of-the-envelope estimates turn vague capacity questions into numbers you can design against"
+  },
+  {
+    "id": "PE4gwstWhmc",
+    "note": "Dropbox's growth shows why object storage, deduplication and careful metadata design matter at large scale.",
+    "title": "Dropbox's growth shows why object storage, deduplication and careful metadata design matter at large scale"
+  },
+  {
+    "id": "b1e4t2k2KJY",
+    "note": "A stock exchange needs ordered matching, low latency and strict correctness under bursts of orders.",
+    "title": "A stock exchange needs ordered matching, low latency and strict correctness under bursts of orders"
+  },
+  {
+    "id": "5cKTP36HVgI",
+    "note": "Twitter moved timeline reads into caches and fan-out services so writes could reach many followers efficiently.",
+    "title": "Twitter moved timeline reads into caches and fan-out services so writes could reach many followers efficiently"
+  },
+  {
+    "id": "z8LU0Cj6BOU",
+    "note": "Operations at scale depend on visibility, gradual rollouts and the ability to isolate failing components.",
+    "title": "Operations at scale depend on visibility, gradual rollouts and the ability to isolate failing components"
+  },
+  {
+    "id": "w5WVu624fY8",
+    "note": "YouTube separates serving from storage and relies on CDNs for the bulk of video traffic.",
+    "title": "YouTube separates serving from storage and relies on CDNs for the bulk of video traffic"
+  }
+]

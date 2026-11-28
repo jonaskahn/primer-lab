@@ -3,7 +3,7 @@
 The single credit line required by the content licence, with an optional note about a page.
 -->
 <script lang="ts">
-  import { LICENSE_URL, PRIMER_URL } from '$shared/content/primer';
+  import { PRIMER_URL } from '$shared/content/primer';
 
   interface Props {
     note?: string;
@@ -14,8 +14,8 @@ The single credit line required by the content licence, with an optional note ab
 
 <footer>
   <div class="wrap line">
-    Content adapted from <a href={PRIMER_URL}>The System Design Primer</a> by Donne Martin,
-    <a href={LICENSE_URL}>CC BY 4.0</a>.
+    Content adapted from <a href={PRIMER_URL}>The System Design Primer</a> by Donne Martin, CC BY
+    4.0.
     {#if note}<span>{note}</span>{/if}
   </div>
 </footer>

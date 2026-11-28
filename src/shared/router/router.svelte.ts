@@ -5,6 +5,7 @@ import { parseHash, type RouteId } from './route';
 
 class Router {
   current = $state<RouteId>('map');
+  currentHash = $state('');
   query = $state.raw(new URLSearchParams());
   /** Increments on every hash change, including query-only changes on the same page. */
   version = $state(0);
@@ -12,6 +13,7 @@ class Router {
   /** Reads the current hash and follows later changes. Returns a cleanup function. */
   start(): () => void {
     const sync = () => {
+      this.currentHash = window.location.hash;
       this.current = parseHash(window.location.hash);
       const question = window.location.hash.split('?')[1] ?? '';
       this.query = new URLSearchParams(question);
