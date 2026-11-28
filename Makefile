@@ -6,7 +6,7 @@ PORT  ?= 8080
 
 .PHONY: help install setup hooks dev build preview \
         typecheck lint lint-fix format format-check arch-check docs-check design-lint check \
-        content content-test test test-watch coverage e2e-install e2e ci \
+        content content-test content-lint test test-watch coverage e2e-install e2e ci \
         docker-build docker-run clean distclean
 
 ##@ Start
@@ -70,6 +70,9 @@ content: ## Regenerate content JSON from the English primer sources
 
 content-test: ## Check generated content covers the source material
 	$(PNPM) run content:test
+
+content-lint: ## Check links, figures and credits in generated content
+	$(PNPM) run content:lint
 
 ##@ Test
 

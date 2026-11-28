@@ -20,10 +20,11 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "content": "node scripts/build-content.mjs .. .",
-    "content:test": "node --test scripts/lib/markdown.test.mjs scripts/content.test.mjs",
+    "content:test": "node scripts/check-content-integrity.mjs && node --test scripts/lib/markdown.test.mjs scripts/content.test.mjs",
     "coverage": "vitest run --coverage",
     "e2e": "playwright test",
     "arch:check": "node scripts/check-architecture.mjs",
+    "content:lint": "node scripts/check-content-integrity.mjs",
     "docs:check": "node scripts/check-design-docs.mjs",
     "design:lint": "design.md lint DESIGN.md"
   },
