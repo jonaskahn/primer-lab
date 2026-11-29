@@ -5,18 +5,21 @@
  * The generated JSON is committed so the app builds without the source repository.
  */
 import { copyFileSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { basename, join, resolve } from 'node:path';
-import { blocksFor } from './lib/blocks.mjs';
+import { blocksFor, wordCount } from './lib/blocks.mjs';
 import { extractFigures, restoreFigures } from './lib/figures.mjs';
 import { readDeck } from './lib/anki.mjs';
 import {
   attachCredit,
-  cleanText,
   citation,
+  cleanParts,
+  cleanText,
   rewriteAnchor,
   takeCredit,
 } from './lib/content-transform.mjs';
-import { CHAPTERS, VIDEO_NOTES, BLOCK_BOUNDARIES } from './path.data.mjs';
+import { CHAPTERS, VIDEO_NOTES, BLOCK_BOUNDARIES, FACETS } from './path.data.mjs';
+import { loadEnrichment } from './lib/enrichment.mjs';
 import { parseMarkdown, slugify, splitSections } from './lib/markdown.mjs';
 
 const repo = resolve(process.argv[2] ?? '..');
@@ -89,28 +92,30 @@ function rewritePart(part, anchors = true) {
     return href ? { ...part, href } : citation(part.text);
   }
   if (part.type === 'image') return { ...part, src: `primer/${basename(part.src)}` };
-  if (part.type === 'text' || part.type === 'strong' || part.type === 'emphasis') {
-    return { ...part, text: cleanText(part.text) };
-  }
   return part;
 }
 
 function rewriteAll(nodes, anchors = true) {
   return nodes.map((node) => {
     if (node.type === 'paragraph' || node.type === 'quote') {
-      return { ...node, content: node.content.map((part) => rewritePart(part, anchors)) };
+      return {
+        ...node,
+        content: cleanParts(node.content.map((part) => rewritePart(part, anchors))),
+      };
     }
     if (node.type === 'list') {
       return {
         ...node,
-        items: node.items.map((items) => items.map((part) => rewritePart(part, anchors))),
+        items: node.items.map((items) =>
+          cleanParts(items.map((part) => rewritePart(part, anchors))),
+        ),
       };
     }
     if (node.type === 'table') {
       return {
         ...node,
         rows: node.rows.map((row) =>
-          row.map((cell) => cell.map((part) => rewritePart(part, anchors))),
+          row.map((cell) => cleanParts(cell.map((part) => rewritePart(part, anchors)))),
         ),
       };
     }
@@ -314,6 +319,125 @@ const questionById = new Map(questions.map((question) => [question.name, questio
 const oodById = new Map(ood.map((item) => [item.id, item]));
 const appendixById = new Map(appendix.map((section) => [section.id, section]));
 
+// Hand-authored enrichment: one markdown file per lesson, parsed and validated here. A missing
+// required facet fails the build so no lesson ships without its top-down structure.
+const enrichmentLessonIds = CHAPTERS.flatMap((chapter) =>
+  chapter.lessons
+    .filter((lesson) => ['topic', 'question', 'ood'].includes(lesson.kind ?? 'topic'))
+    .map((lesson) => lesson.id),
+);
+const enrichment = loadEnrichment(
+  join(project, 'scripts', 'content', 'enrichment'),
+  FACETS,
+  enrichmentLessonIds,
+);
+
+/** Source-derived "Source(s) and further reading" tails, folded into the resources facet. */
+function takeSources(nodes) {
+  const kept = [];
+  const sourceItems = [];
+  let inSourceTail = false;
+  for (const node of nodes) {
+    const isSourceHeading = node.type === 'heading' && /^source\(s\)/i.test(node.text.trim());
+    const isSourceParagraph =
+      node.type === 'paragraph' &&
+      node.content.length === 1 &&
+      node.content[0]?.type === 'text' &&
+      /^source\(s\)/i.test(node.content[0].text);
+    if (isSourceHeading || isSourceParagraph) {
+      inSourceTail = true;
+      if (isSourceParagraph) sourceItems.push(node.content);
+      continue;
+    }
+    if (inSourceTail && node.type === 'list') {
+      sourceItems.push(...node.items);
+      continue;
+    }
+    inSourceTail = false;
+    kept.push(node);
+  }
+  return { nodes: kept, sourceItems };
+}
+
+/** Turns one validated facet into a real path block with a stable reserved id. */
+function facetBlock(facet, sourceItems = []) {
+  let nodes = facet.nodes;
+  if (facet.id === 'resources' && sourceItems.length) {
+    const existing = new Set(
+      facet.nodes
+        .filter((node) => node.type === 'list')
+        .flatMap((node) => node.items)
+        .map((item) =>
+          item
+            .map((part) => part.text ?? '')
+            .join('')
+            .trim()
+            .toLowerCase(),
+        ),
+    );
+    const extras = sourceItems
+      .filter(
+        (item) =>
+          !existing.has(
+            item
+              .map((part) => part.text ?? '')
+              .join('')
+              .trim()
+              .toLowerCase(),
+          ),
+      )
+      .map((item) => item.map((part) => ({ ...part })));
+    nodes = [...facet.nodes, ...(extras.length ? [{ type: 'list', depth: 0, items: extras }] : [])];
+  }
+  return {
+    id: facet.id,
+    title: facet.title,
+    kind: 'facet',
+    facet: facet.id,
+    nodes,
+    words: wordCount(nodes),
+  };
+}
+
+/** Merges a lesson's enrichment facets with its source-derived blocks in canonical order. */
+function mergeFacets(lessonId, sourceBlocks) {
+  const facets = enrichment.get(lessonId);
+  if (!facets) return sourceBlocks;
+  const byId = new Map(facets.map((facet) => [facet.id, facet]));
+  const { sourceItems } = takeSources(sourceBlocks.flatMap((block) => block.nodes));
+
+  // Canonical top-down order: keypoints, explain, how, [source blocks], visualize, why, when,
+  // example, resources. Source blocks keep their position in the middle.
+  const before = ['keypoints', 'explain', 'how'].map((id) => byId.get(id)).filter(Boolean);
+  const after = ['visualize', 'why', 'when', 'example', 'resources']
+    .map((id) => byId.get(id))
+    .filter(Boolean);
+  const head = before.map((facet) => facetBlock(facet, sourceItems));
+  const tail = after.map((facet) => facetBlock(facet, sourceItems));
+  const middle = sourceBlocks
+    .filter((block) => !/^source\(s\)/i.test(block.title.trim()))
+    .map((block) => ({ ...block, nodes: stripSourceTail(block.nodes) }))
+    .filter((block) => block.nodes.length > 0);
+  return [...head, ...middle, ...tail];
+}
+
+/** Removes a trailing "Source(s) and further reading" heading and its list from a block. */
+function stripSourceTail(nodes) {
+  const kept = [];
+  let inSourceTail = false;
+  for (const node of nodes) {
+    const isSourceHeading = node.type === 'heading' && /^source\(s\)/i.test(node.text.trim());
+    if (isSourceHeading) {
+      inSourceTail = true;
+      continue;
+    }
+    if (inSourceTail && node.type === 'list') continue;
+    inSourceTail = false;
+    kept.push(node);
+  }
+  return kept;
+}
+
 const path = {
   version: 1,
   source: PRIMER,
@@ -328,18 +452,31 @@ const path = {
       if (lesson.kind === 'question') {
         const question = questionById.get(lesson.id);
         if (!question) throw new Error(`Unknown question in path: ${lesson.id}`);
+        const facets = enrichment.get(lesson.id);
         return {
           id: lesson.id,
           title: question.title,
           kind: 'question',
           steps: question.sections.map((section) => section.id),
           href: `#/practice/${lesson.id}`,
+          blocks: facets
+            ? mergeFacets(lesson.id, []).map((block) => ({ ...block, id: block.id }))
+            : undefined,
         };
       }
       if (lesson.kind === 'ood') {
         const item = oodById.get(lesson.id);
         if (!item) throw new Error(`Unknown object design in path: ${lesson.id}`);
-        return { id: lesson.id, title: item.title, kind: 'ood', href: `#/object/${lesson.id}` };
+        const facets = enrichment.get(lesson.id);
+        return {
+          id: lesson.id,
+          title: item.title,
+          kind: 'ood',
+          href: `#/object/${lesson.id}`,
+          blocks: facets
+            ? mergeFacets(lesson.id, []).map((block) => ({ ...block, id: block.id }))
+            : undefined,
+        };
       }
       if (lesson.kind === 'reference') {
         const section = appendixById.get(lesson.id);
@@ -353,7 +490,10 @@ const path = {
       }
       const section = topicById.get(lesson.id);
       if (!section) throw new Error(`Unknown topic in path: ${lesson.id}`);
-      const blocks = blocksFor(section, BLOCK_BOUNDARIES);
+      const blocks = mergeFacets(
+        section.id,
+        blocksFor(section, BLOCK_BOUNDARIES).map((block) => ({ ...block, id: block.id })),
+      );
       return {
         id: section.id,
         title: section.title,
@@ -365,6 +505,7 @@ const path = {
   })),
 };
 path.studyGuide = studyGuide;
+path.facets = FACETS;
 path.videoNotes = Object.fromEntries(
   Object.entries(VIDEO_NOTES).map(([id, note]) => [id, { id, note }]),
 );
@@ -442,6 +583,21 @@ write('videos.json', videos);
 write('study-guide.json', studyGuide);
 
 // A coverage manifest is used by a test so a source cannot silently disappear.
+const enrichmentDir = join(project, 'scripts', 'content', 'enrichment');
+const enrichmentFiles = (() => {
+  try {
+    return readdirSync(enrichmentDir)
+      .filter((file) => file.endsWith('.md'))
+      .sort();
+  } catch {
+    return [];
+  }
+})();
+const enrichmentHash = createHash('sha256');
+for (const file of enrichmentFiles) {
+  enrichmentHash.update(file);
+  enrichmentHash.update(readFileSync(join(enrichmentDir, file)));
+}
 write('manifest.json', {
   generatedAt: 'build-content.mjs',
   topics: topicSections.map((section) => section.id),
@@ -457,6 +613,8 @@ write('manifest.json', {
     figures: [...withFigures.figures.values()].length,
     videos: Object.keys(VIDEO_NOTES).length,
     blocks: blockEntries.length,
+    facets: FACETS.length,
+    enrichment: { files: enrichmentFiles.length, hash: enrichmentHash.digest('hex') },
   },
 });
 

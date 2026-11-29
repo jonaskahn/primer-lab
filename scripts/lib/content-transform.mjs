@@ -78,14 +78,66 @@ export function rewriteAnchor(anchor) {
   return `#/topics?section=${slugify(anchor)}`;
 }
 
+/** Collapses whitespace inside one text run without trimming its edges. */
+export function cleanInner(text) {
+  return text.replace(/\s+/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+}
+
 /** Collapses source hard-wrap spaces and angled brackets kept as text. */
 export function cleanText(text) {
-  return text.replace(/\s+/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').trim();
+  return cleanInner(text).trim();
 }
 
 /** A source link or citation, kept as text instead of an outbound link. */
 export function citation(text) {
-  return { type: 'text', text: cleanText(text) };
+  return { type: 'text', text: cleanInner(text) };
+}
+
+/**
+ * Cleans one inline run sequence so adjacent text parts never lose the space between them. Each
+ * part is cleaned; only the first and last text-bearing parts are trimmed, interior whitespace is
+ * kept as a separator, and empty parts are dropped.
+ */
+export function cleanParts(parts) {
+  const cleaned = parts.map((part) => {
+    if (
+      part.type === 'text' ||
+      part.type === 'strong' ||
+      part.type === 'emphasis' ||
+      part.type === 'code'
+    ) {
+      return { ...part, text: cleanInner(part.text) };
+    }
+    if (part.type === 'link') return { ...part, text: cleanInner(part.text) };
+    return part;
+  });
+  const textIndexes = cleaned
+    .map((part, index) => (part.type !== 'image' ? index : -1))
+    .filter((index) => index >= 0);
+  const first = textIndexes[0];
+  const last = textIndexes.at(-1);
+  const nonEmpty = cleaned
+    .map((part, index) => {
+      if (part.type === 'image') return part;
+      let text = part.text;
+      if (index === first) text = text.replace(/^\s+/, '');
+      if (index === last) text = text.replace(/\s+$/, '');
+      return { ...part, text };
+    })
+    .filter((part) => part.type === 'image' || part.text.length > 0);
+  return nonEmpty.map((part, index) => {
+    const next = nonEmpty[index + 1];
+    if (
+      part.type !== 'image' &&
+      next !== undefined &&
+      next.type !== 'image' &&
+      /[A-Za-z0-9]$/.test(part.text) &&
+      /^[A-Za-z0-9]/.test(next.text)
+    ) {
+      return { ...part, text: `${part.text} ` };
+    }
+    return part;
+  });
 }
 
 /**
@@ -117,56 +169,6 @@ export function attachCredit(nodes, credit) {
     }
   }
   return nodes;
-}
-
-/** Cleans inline parts and keeps external links as citations. */
-export function transformInline(parts, anchors) {
-  return parts
-    .map((part) => {
-      if (
-        part.type === 'text' ||
-        part.type === 'strong' ||
-        part.type === 'emphasis' ||
-        part.type === 'code'
-      ) {
-        return { ...part, text: cleanText(part.text) };
-      }
-      if (part.type === 'link') {
-        const href = rewriteAnchor(part.href.replace(/^#/, ''));
-        if (href && anchors) return { ...part, href };
-        return { type: 'text', text: cleanText(part.text) };
-      }
-      return part;
-    })
-    .filter((part) => part.type !== 'text' || part.text.length > 0);
-}
-
-/** Cleans a node tree and converts source anchors into local links. */
-export function transformNodes(nodes, anchors) {
-  const walk = (node) => {
-    if (node.type === 'heading') return { ...node, text: cleanText(node.text) };
-    if (node.type === 'paragraph' || node.type === 'quote') {
-      return { ...node, content: transformInline(node.content, anchors) };
-    }
-    if (node.type === 'list') {
-      return { ...node, items: node.items.map((item) => transformInline(item, anchors)) };
-    }
-    if (node.type === 'table') {
-      return {
-        ...node,
-        rows: node.rows.map((row) => row.map((cell) => transformInline(cell, anchors))),
-      };
-    }
-    if (node.type === 'figure') {
-      return {
-        ...node,
-        caption: cleanText(node.caption ?? ''),
-        source: cleanText(node.source ?? ''),
-      };
-    }
-    return node;
-  };
-  return nodes.map(walk);
 }
 
 /** Turns a YouTube href into an id, or null for other links. */

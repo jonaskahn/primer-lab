@@ -9,3 +9,6 @@ test-results/
 .env.*
 !.env.example
 .DS_Store
+
+# pnpm content-addressed download cache
+.pnpm-store/
