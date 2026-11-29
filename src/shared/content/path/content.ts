@@ -4,6 +4,7 @@
 import data from '$shared/content/data/path.json';
 import type { LearningPath, PathChapter, PathLesson, VideoNote } from '$shared/content/model/path';
 import type { LessonRef } from '$shared/state/progress';
+import { blockVisual } from '$shared/diagram/model/registry';
 
 export const PATH = data as unknown as LearningPath;
 
@@ -67,26 +68,12 @@ export function blockVideo(
 
 /** Topology id taught by a lesson block, if one exists. */
 export function blockTopology(lessonId: string, blockId: string): string | null {
-  const map: Record<string, string> = {
-    'availability-vs-consistency/cap-theorem': 'cap',
-    'cache/when-to-update-the-cache': 'cache-aside',
-    'database/master-slave-replication': 'replication',
-    'domain-name-system': 'dns',
-    'database/sharding': 'sharding',
-    'asynchronism/back-pressure': 'backpressure',
-  };
-  return map[`${lessonId}/${blockId}`] ?? map[lessonId] ?? null;
+  const visual = blockVisual(lessonId, blockId);
+  return visual?.kind === 'topology' ? visual.id : null;
 }
 
 /** Editorial diagram shown with a lesson block, if one exists. */
 export function blockDiagram(lessonId: string, blockId: string): string | null {
-  const map: Record<string, string> = {
-    'system-design-topics-start-here': 'request',
-    'load-balancer': 'request',
-    'availability-vs-consistency/cap-theorem': 'cap-choice',
-    'cache/when-to-update-the-cache': 'cache-flow',
-    'asynchronism/message-queues': 'queue',
-    'database/master-slave-replication': 'replication',
-  };
-  return map[`${lessonId}/${blockId}`] ?? map[lessonId] ?? null;
+  const visual = blockVisual(lessonId, blockId);
+  return visual?.kind === 'editorial' ? visual.id : null;
 }

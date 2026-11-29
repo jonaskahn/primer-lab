@@ -6,7 +6,9 @@ One lesson block at a time, with progress, a video note where relevant and Prev/
   import { onMount } from 'svelte';
   import ContentNodes from '$shared/content/components/ContentNodes.svelte';
   import EditorialDiagram from '$shared/diagram/EditorialDiagram.svelte';
-  import { findDiagram } from '$shared/diagram/diagram';
+  import { findDiagram as findNewDiagram } from '$shared/diagram/model/diagram';
+  import { DIAGRAMS as ORIGINAL } from '$shared/diagram/diagram';
+  import { blockVisuals } from '$shared/diagram/model/registry';
   import TopologyFigure from '$shared/three/TopologyFigure.svelte';
   import { findTopology } from '$shared/three/topology';
   import VideoNote from '$shared/content/components/VideoNote.svelte';
@@ -17,14 +19,7 @@ One lesson block at a time, with progress, a video note where relevant and Prev/
   import { router } from '$shared/router/router.svelte';
   import { subPath } from '$shared/router/route';
   import PathNav from './components/PathNav.svelte';
-  import {
-    blockDiagram,
-    blockTopology,
-    blockVideo,
-    chapterOf,
-    findLesson,
-    LESSONS,
-  } from '$shared/content/path/content';
+  import { blockVideo, chapterOf, findLesson, LESSONS } from '$shared/content/path/content';
   import { nextLesson, previousLesson } from '$shared/state/progress';
   import { progress } from '$shared/state/progress.svelte';
 
@@ -37,12 +32,19 @@ One lesson block at a time, with progress, a video note where relevant and Prev/
   const previous = $derived(previousLesson(LESSONS, lesson?.id ?? ''));
   const next = $derived(nextLesson(LESSONS, lesson?.id ?? ''));
   const lessonDone = $derived(Boolean(lesson && progress.state.done[lesson.id]));
-  const videoNote = $derived(block ? blockVideo(block.nodes) : undefined);
-  const diagram = $derived(
-    lesson && block ? findDiagram(blockDiagram(lesson.id, block.id) ?? '') : undefined,
+  const videoNote = $derived(block && block.kind !== 'facet' ? blockVideo(block.nodes) : undefined);
+  const visuals = $derived(lesson && block ? blockVisuals(lesson.id, block.id) : []);
+  const editorial = $derived(
+    visuals
+      .filter((item) => item.kind === 'editorial')
+      .map((item) => findNewDiagram(item.id) ?? ORIGINAL.find((spec) => spec.id === item.id))
+      .filter((spec) => spec !== undefined),
   );
-  const topology = $derived(
-    lesson && block ? findTopology(blockTopology(lesson.id, block.id) ?? '') : undefined,
+  const topologies = $derived(
+    visuals
+      .filter((item) => item.kind === 'topology')
+      .map((item) => findTopology(item.id))
+      .filter((spec) => spec !== undefined),
   );
 
   onMount(() => progress.start());
@@ -79,12 +81,12 @@ One lesson block at a time, with progress, a video note where relevant and Prev/
         <article>
           <ContentNodes nodes={block.nodes} />
         </article>
-        {#if diagram}
-          <EditorialDiagram spec={diagram} />
-        {/if}
-        {#if topology}
-          <TopologyFigure spec={topology} />
-        {/if}
+        {#each editorial as spec (spec.id)}
+          <EditorialDiagram {spec} />
+        {/each}
+        {#each topologies as spec (spec.id)}
+          <TopologyFigure {spec} />
+        {/each}
         {#if videoNote}
           <VideoNote id={videoNote.id} title={videoNote.title} note={videoNote.note} />
         {/if}
