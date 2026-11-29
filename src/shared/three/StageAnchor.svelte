@@ -26,7 +26,8 @@ Centres HTML content on a stage pixel position, scaling with the stage.
 <style>
   .anchor {
     position: absolute;
+    max-width: 46%;
+    overflow-wrap: anywhere;
     transform: translate(-50%, -50%);
-    white-space: nowrap;
   }
 </style>

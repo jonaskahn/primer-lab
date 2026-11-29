@@ -6,7 +6,7 @@ import {
   inSequence,
   yearlyDowntimeSeconds,
 } from './availability';
-import { barLength, formatHuman, formatReal, LATENCIES } from './latency';
+import { barLength, formatHuman, formatReal, LATENCIES } from '$shared/ui/model/latency';
 import { dueCards, formatWait, isSchedule, nextDueAt, rateCard } from './schedule';
 
 describe('availability', () => {

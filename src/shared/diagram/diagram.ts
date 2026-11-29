@@ -17,6 +17,8 @@ export interface DiagramEdge {
   to: string;
   label?: string;
   secondary?: boolean;
+  labelDx?: number;
+  labelDy?: number;
 }
 
 export interface DiagramSpec {
@@ -27,6 +29,8 @@ export interface DiagramSpec {
   height: number;
   nodes: DiagramNode[];
   edges: DiagramEdge[];
+  /** Routes and block ids that should show this visual. */
+  on?: string[];
 }
 
 /** The five lesson diagrams, kept inside the editorial budget. */
@@ -127,30 +131,7 @@ export const DIAGRAMS: DiagramSpec[] = [
 /** Editorial budget enforced by tests. */
 export const LIMITS = { nodes: 9, edges: 12, focal: 2 };
 
-/** Orthogonal elbow with a rounded corner, in SVG path syntax. */
-export function elbow(from: { x: number; y: number }, to: { x: number; y: number }): string {
-  const mid = Math.round((from.x + to.x) / 2);
-  const radius = 8;
-  const direction = to.y > from.y ? 1 : -1;
-  return [
-    `M ${from.x} ${from.y}`,
-    `H ${mid - radius}`,
-    `Q ${mid} ${from.y} ${mid} ${from.y + radius * direction}`,
-    `V ${to.y - radius * direction}`,
-    `Q ${mid} ${to.y} ${mid + radius} ${to.y}`,
-    `H ${to.x}`,
-  ].join(' ');
-}
-
-/** Centre of a node's right edge. */
-export function edgePoint(node: DiagramNode): { x: number; y: number } {
-  return { x: node.x + node.width, y: Math.round(node.y + node.height / 2) };
-}
-
-/** Centre of a node's left edge. */
-export function entryPoint(node: DiagramNode): { x: number; y: number } {
-  return { x: node.x, y: Math.round(node.y + node.height / 2) };
-}
+export { anchor, edgePoint, elbow, entryPoint, route, routeFor, verifySpec } from './geometry';
 
 /** Finds a diagram by id. */
 export function findDiagram(id: string): DiagramSpec | undefined {

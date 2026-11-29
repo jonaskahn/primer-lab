@@ -2,6 +2,7 @@
  * Layout of the architecture board, in a flat 880 by 440 coordinate space.
  */
 import type { Evaluation, Parts } from './capacity';
+import { routeBetween } from '$shared/diagram/geometry';
 
 export const BOARD = { width: 880, height: 440 };
 
@@ -14,6 +15,8 @@ export interface BoardNodeView {
   state: NodeState;
   x: number;
   y: number;
+  width: number;
+  height: number;
 }
 
 export interface BoardWire {
@@ -30,6 +33,8 @@ export function boardNodes(evaluation: Evaluation, parts: Parts): BoardNodeView[
     state: 'on',
     x,
     y,
+    width: 168,
+    height: 64,
   });
   const optional = (isOn: boolean, note: string) => ({
     note: isOn ? note : 'not added',
@@ -48,42 +53,75 @@ export function boardNodes(evaluation: Evaluation, parts: Parts): BoardNodeView[
       ...optional(parts.cdn, 'takes half the reads'),
       x: 280,
       y: 80,
+      width: 168,
+      height: 64,
     },
-    { id: 'lb', title: 'Load balancer', ...optional(parts.lb, 'splits traffic'), x: 280, y: 220 },
+    {
+      id: 'lb',
+      title: 'Load balancer',
+      ...optional(parts.lb, 'splits traffic'),
+      x: 280,
+      y: 220,
+      width: 168,
+      height: 64,
+    },
     {
       id: 'web',
       title: `Web servers: ${evaluation.webServers}`,
       ...loaded(evaluation.webLoad),
       x: 480,
       y: 220,
+      width: 168,
+      height: 64,
     },
     {
       id: 'cache',
       title: 'Memory cache',
       ...optional(parts.cache, 'takes 80% of reads'),
-      x: 730,
+      x: 700,
       y: 60,
+      width: 168,
+      height: 64,
     },
-    { id: 'db', title: 'SQL primary', ...loaded(evaluation.databaseLoad), x: 730, y: 170 },
+    {
+      id: 'db',
+      title: 'SQL primary',
+      ...loaded(evaluation.databaseLoad),
+      x: 700,
+      y: 170,
+      width: 168,
+      height: 64,
+    },
     {
       id: 'replicas',
       title: 'Read replicas',
       ...optional(parts.replicas, 'share the reads'),
-      x: 730,
+      x: 700,
       y: 280,
+      width: 168,
+      height: 64,
     },
-    fixed('store', 'Object store', 'paste text', 730, 390),
+    fixed('store', 'Object store', 'paste text', 700, 360),
   ];
 }
 
-/** The lines between boxes. Inactive lines belong to parts that are not added. */
-export function boardWires(parts: Parts): BoardWire[] {
+/** The lines between boxes, routed from their rectangles. Inactive lines belong to absent parts. */
+export function boardWires(parts: Parts, nodes: BoardNodeView[]): BoardWire[] {
+  const rect = (id: string) => nodes.find((node) => node.id === id);
+  const edge = (from: string, to: string, active: boolean): BoardWire => {
+    const a = rect(from);
+    const b = rect(to);
+    return {
+      path: a && b ? routeBetween(a, b).path : '',
+      active,
+    };
+  };
   return [
-    { path: 'M90 220 H480', active: true },
-    { path: 'M90 220 L280 80 V220', active: parts.cdn },
-    { path: 'M480 220 L730 60', active: parts.cache },
-    { path: 'M480 220 L730 170', active: true },
-    { path: 'M480 220 L730 280 V170', active: parts.replicas },
-    { path: 'M480 220 L730 390', active: true },
+    edge('client', 'lb', true),
+    edge('client', 'cdn', parts.cdn),
+    edge('lb', 'cache', parts.cache),
+    edge('lb', 'db', true),
+    edge('lb', 'replicas', parts.replicas),
+    edge('lb', 'store', true),
   ];
 }

@@ -72,6 +72,8 @@ be paused and stops under reduced motion.
     border-radius: var(--radius-s);
     background: var(--color-card);
     color: var(--color-ink);
+    max-width: 46%;
+    overflow-wrap: anywhere;
     font: 500 13px var(--font-sans);
   }
 </style>

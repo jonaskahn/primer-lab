@@ -3,6 +3,7 @@
  * stage pixels, converted to world units by `isometric.ts`.
  */
 import { blockPoint, type IsoBlock, type Point, type Stage, type Vec3 } from './isometric';
+import { EXTRA_TOPOLOGIES } from '$shared/diagram/model/specs/extra-topologies';
 
 export interface TopologyNode {
   id: string;
@@ -21,6 +22,8 @@ export interface TopologySpec {
   edges: [string, string][];
   /** Ordered path for the travelling packet. */
   route: string[];
+  /** Routes and block ids that should show this visual. */
+  on?: string[];
 }
 
 const WIDTH = 96;
@@ -157,6 +160,7 @@ export const TOPOLOGIES: TopologySpec[] = [
     ],
     route: ['client', 'queue', 'worker'],
   },
+  ...EXTRA_TOPOLOGIES,
 ];
 
 /** Finds a topology by id. */
@@ -187,11 +191,14 @@ export function packetPosition(spec: TopologySpec, elapsed: number): Vec3 {
   return [fx + (tx - fx) * fraction, fy + (ty - fy) * fraction, fz + (tz - fz) * fraction];
 }
 
-/** HTML label anchors for a topology, in stage pixels. */
+/** HTML label anchors for a topology, in stage pixels, clamped so the chip stays on stage. */
 export function labelPoints(spec: TopologySpec): { id: string; label: string; point: Point }[] {
-  return spec.nodes.map((node) => ({
-    id: node.id,
-    label: node.label,
-    point: { x: node.at.x, y: node.at.y - (node.height ?? 48) - 24 },
-  }));
+  return spec.nodes.map((node) => {
+    const chipWidth = Math.min(node.label.length * 7 + 24, spec.stage.width * 0.46);
+    const point = {
+      x: Math.max(chipWidth / 2, Math.min(node.at.x, spec.stage.width - chipWidth / 2)),
+      y: Math.max(24, Math.min(node.at.y - (node.height ?? 48) - 24, spec.stage.height - 24)),
+    };
+    return { id: node.id, label: node.label, point };
+  });
 }

@@ -20,10 +20,13 @@ export interface DiagramNode {
 export interface DiagramEdge {
   from: string;
   to: string;
+  label?: string;
   /** Dashed lines describe reads, analytics and other secondary paths. */
   secondary?: boolean;
   /** The autoplay token follows highlighted edges only. */
   flow?: boolean;
+  labelDx?: number;
+  labelDy?: number;
 }
 
 export interface DiagramSpec {
@@ -34,6 +37,7 @@ export interface DiagramSpec {
   height: number;
   nodes: DiagramNode[];
   edges: DiagramEdge[];
+  on?: string[];
 }
 
 const box = (
@@ -442,12 +446,42 @@ export const DIAGRAMS: DiagramSpec[] = [
   },
 ];
 
-/** Look up a diagram by its solution image name. */
+const scalingAwsBasic: DiagramSpec = {
+  id: 'scaling_aws_basic',
+  title: 'Scaling to millions of users: the basic path',
+  summary: 'A client reaches the web server, which stores content in SQL and the object store.',
+  width: 900,
+  height: 420,
+  nodes: [
+    { id: 'client', label: 'Client', kind: 'client', ...box(40, 30) },
+    { id: 'web', label: 'Web server', ...box(360, 30) },
+    { id: 'sql', label: 'SQL', kind: 'store', ...box(220, 170) },
+    { id: 'object', label: 'Object store', kind: 'store', focal: true, ...box(560, 170) },
+    { id: 'worker', label: 'Worker', ...box(360, 310) },
+  ],
+  edges: [
+    { from: 'client', to: 'web', flow: true },
+    { from: 'web', to: 'sql', flow: true },
+    { from: 'web', to: 'object', flow: true },
+    { from: 'sql', to: 'worker', secondary: true },
+  ],
+};
+
+const scalingAliases: Record<string, string> = {
+  scaling_aws_1: 'scaling_aws_basic',
+  scaling_aws_6: 'scaling_aws',
+};
+
+/** Every solution diagram, including the basic AWS diagram resolved through image aliases. */
+export const SOLUTION_DIAGRAMS = [...DIAGRAMS, scalingAwsBasic];
+
+/** Look up a diagram by its solution image name, including the primer's image aliases. */
 export function findDiagram(image: string): DiagramSpec | undefined {
   const base =
     image
       .split('/')
       .pop()
       ?.replace(/\.(png|jpg|svg)$/, '') ?? '';
-  return DIAGRAMS.find((diagram) => diagram.id === base);
+  const id = scalingAliases[base] ?? base;
+  return SOLUTION_DIAGRAMS.find((diagram) => diagram.id === id);
 }

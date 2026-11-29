@@ -1,15 +1,13 @@
-<!--
-@component
-Nine latency numbers on a logarithmic scale, in real time or stretched to human time.
--->
 <script lang="ts">
   import Button from '$shared/ui/Button.svelte';
   import Meter from '$shared/ui/Meter.svelte';
-  import { barLength, formatHuman, formatReal, LATENCIES } from '../model/latency';
+  import { barLength, formatHuman, formatReal, LATENCIES } from './model/latency';
 
   let human = $state(false);
   const format = $derived(human ? formatHuman : formatReal);
 </script>
+
+/** * Nine latency numbers on a logarithmic scale, in real time or stretched to human time. */
 
 <section aria-labelledby="latency-title">
   <div class="heading">

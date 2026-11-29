@@ -5,6 +5,9 @@ static labels and connectors; motion only shows the order of a request.
 -->
 <script lang="ts">
   import type { DiagramSpec } from '../model/diagrams';
+  import { centerScroll } from '$shared/diagram/centerScroll';
+  import { routeBetween } from '$shared/diagram/geometry';
+  import { prefersReducedMotion } from '$shared/motion/motion';
 
   interface Props {
     spec: DiagramSpec;
@@ -16,38 +19,27 @@ static labels and connectors; motion only shows the order of a request.
   const TOKEN_DURATION = 2400;
 
   interface Edge {
-    from: { x: number; y: number };
-    to: { x: number; y: number };
+    from?: { x: number; y: number };
+    to?: { x: number; y: number };
     path: string;
     token?: { x: number; y: number };
   }
 
-  const centres = $derived(
-    new Map(
-      spec.nodes.map((node) => [
-        node.id,
-        { x: node.x + (node.width ?? 180) / 2, y: node.y + (node.height ?? NODE_HEIGHT) / 2 },
-      ]),
-    ),
-  );
-
-  /** The drawing uses a single orthogonal elbow so connectors never cut through a node. */
-  function edgePath(from: { x: number; y: number }, to: { x: number; y: number }): string {
-    const midX = Math.round((from.x + to.x) / 2);
-    return `M ${from.x} ${from.y} H ${midX} V ${to.y} H ${to.x}`;
-  }
-
   const edges: Edge[] = $derived(
     spec.edges.map((edge) => {
-      const from = centres.get(edge.from);
-      const to = centres.get(edge.to);
-      if (!from || !to) return { from, to, path: '' } as Edge;
-      return { from, to, path: edgePath(from, to) };
+      const from = spec.nodes.find((node) => node.id === edge.from);
+      const to = spec.nodes.find((node) => node.id === edge.to);
+      if (!from || !to) return { from: undefined, to: undefined, path: '' };
+      const routed = routeBetween(
+        { x: from.x, y: from.y, width: from.width ?? 180, height: from.height ?? NODE_HEIGHT },
+        { x: to.x, y: to.y, width: to.width ?? 180, height: to.height ?? NODE_HEIGHT },
+      );
+      return { from: routed.from, to: routed.to, path: routed.path };
     }),
   );
 
   const tokenEdges = $derived(edges.filter((_, index) => spec.edges[index]?.flow));
-  let moving = $state(true);
+  let moving = $state(!prefersReducedMotion());
 </script>
 
 <figure class="diagram">
@@ -58,7 +50,9 @@ static labels and connectors; motion only shows the order of a request.
 
   <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
   <div
-    class="scroller"
+    class="scroller diagram-scroller"
+    style:--diagram-width={`${spec.width}px`}
+    use:centerScroll
     tabindex="0"
     role="region"
     aria-label={`${spec.title}, scroll sideways if needed`}
@@ -193,8 +187,9 @@ static labels and connectors; motion only shows the order of a request.
   svg {
     display: block;
     width: 100%;
-    min-width: 720px;
+    min-width: var(--diagram-width);
     height: auto;
+    margin-inline: auto;
   }
 
   .wires path {

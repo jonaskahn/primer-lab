@@ -5,7 +5,8 @@ most two focal elements. All colour comes from design tokens.
 -->
 <script lang="ts">
   import type { DiagramSpec } from './diagram';
-  import { edgePoint, elbow, entryPoint } from './diagram';
+  import { centerScroll } from './centerScroll';
+  import { labelBox, labelPoint, routeBetween } from './geometry';
 
   interface Props {
     spec: DiagramSpec;
@@ -19,18 +20,19 @@ most two focal elements. All colour comes from design tokens.
       const from = nodeById.get(edge.from);
       const to = nodeById.get(edge.to);
       if (!from || !to) return [];
-      const a = edgePoint(from);
-      const b = entryPoint(to);
-      const mid = Math.round((a.x + b.x) / 2);
+      const routed = routeBetween(from, to);
+      const point = labelPoint(routed.points);
+      const x = point.x + (edge.labelDx ?? 0);
+      const y = point.y + (edge.labelDy ?? 0);
       return [
         {
           key: `${edge.from}-${edge.to}`,
-          path: elbow(a, b),
+          path: routed.path,
           label: edge.label,
           secondary: edge.secondary,
-          labelX: mid,
-          labelY: Math.round((a.y + b.y) / 2) - 12,
-          labelWidth: (edge.label?.length ?? 0) * 8 + 12,
+          labelX: x,
+          labelY: y,
+          labelWidth: labelBox({ x, y }, edge.label ?? '').width,
         },
       ];
     }),
@@ -40,7 +42,9 @@ most two focal elements. All colour comes from design tokens.
 <figure class="diagram">
   <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
   <div
-    class="scroller"
+    class="scroller diagram-scroller"
+    style:--diagram-width={`${spec.width}px`}
+    use:centerScroll
     tabindex="0"
     role="region"
     aria-label={`${spec.title}, scroll sideways if needed`}
@@ -117,8 +121,9 @@ most two focal elements. All colour comes from design tokens.
   svg {
     display: block;
     width: 100%;
-    min-width: 720px;
+    min-width: var(--diagram-width);
     height: auto;
+    margin-inline: auto;
   }
 
   .wires path {

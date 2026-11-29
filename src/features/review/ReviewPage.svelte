@@ -7,7 +7,7 @@ Revision tools: flashcards with a saved schedule, an uptime calculator and laten
   import PageIntro from '$shared/layout/PageIntro.svelte';
   import Split from '$shared/layout/Split.svelte';
   import Flashcard from './components/Flashcard.svelte';
-  import LatencyLadder from './components/LatencyLadder.svelte';
+  import LatencyLadder from '$shared/ui/LatencyLadder.svelte';
   import UptimeCalculator from './components/UptimeCalculator.svelte';
   import { Deck } from './state/deck.svelte';
 

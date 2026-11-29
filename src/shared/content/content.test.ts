@@ -16,6 +16,16 @@ describe('InlineText', () => {
     expect(screen.getByRole('link', { name: 'Local' })).not.toHaveAttribute('target');
     expect(screen.getByRole('img', { name: 'Diagram' })).toBeInTheDocument();
   });
+
+  it('keeps the space at a seam between a plain and a bold run', () => {
+    const parts: Inline[] = [
+      { type: 'text', text: 'Keep in mind that ' },
+      { type: 'strong', text: 'everything' },
+      { type: 'text', text: ' is a trade-off.' },
+    ];
+    const { container } = render(InlineText, { parts });
+    expect(container.textContent).toBe('Keep in mind that everything is a trade-off.');
+  });
 });
 
 describe('ContentNodes', () => {

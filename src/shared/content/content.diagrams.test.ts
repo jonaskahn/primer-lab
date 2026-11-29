@@ -1,11 +1,11 @@
 import { render, screen } from '@testing-library/svelte';
 import { describe, expect, it } from 'vitest';
 import FlowDiagram from './components/FlowDiagram.svelte';
-import { DIAGRAMS, findDiagram } from './model/diagrams';
+import { SOLUTION_DIAGRAMS, findDiagram } from './model/diagrams';
 
 describe('solution diagrams', () => {
   it('covers the basic and scaled images of all eight solutions', () => {
-    expect(DIAGRAMS).toHaveLength(15);
+    expect(SOLUTION_DIAGRAMS).toHaveLength(16);
     for (const item of [
       'pastebin_basic',
       'pastebin',
@@ -21,14 +21,20 @@ describe('solution diagrams', () => {
       'query_cache',
       'sales_rank_basic',
       'sales_rank',
+      'scaling_aws_basic',
       'scaling_aws',
     ]) {
       expect(findDiagram(`primer/${item}.png`), item).toBeDefined();
     }
   });
 
+  it('resolves the scaling AWS image aliases to authored diagrams', () => {
+    expect(findDiagram('primer/scaling_aws_1.png')?.id).toBe('scaling_aws_basic');
+    expect(findDiagram('primer/scaling_aws_6.png')?.id).toBe('scaling_aws');
+  });
+
   it('has valid edges and exactly one focal node per diagram', () => {
-    for (const spec of DIAGRAMS) {
+    for (const spec of SOLUTION_DIAGRAMS) {
       const ids = new Set(spec.nodes.map((node) => node.id));
       expect(
         spec.nodes.filter((node) => node.focal),
@@ -44,7 +50,7 @@ describe('solution diagrams', () => {
 
 describe('FlowDiagram', () => {
   it('names the diagram and lets a learner pause motion', () => {
-    const spec = DIAGRAMS.find((item) => item.id === 'pastebin_basic');
+    const spec = SOLUTION_DIAGRAMS.find((item) => item.id === 'pastebin_basic');
     expect(spec).toBeDefined();
     if (!spec) return;
     render(FlowDiagram, { spec });

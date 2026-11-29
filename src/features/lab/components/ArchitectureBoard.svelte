@@ -6,6 +6,7 @@ The diagram of the design under test, with the traffic control and the verdict.
   import Panel from '$shared/layout/Panel.svelte';
   import SegmentedControl from '$shared/ui/SegmentedControl.svelte';
   import { BOARD, boardNodes, boardWires } from '../model/board';
+  import { centerScroll } from '$shared/diagram/centerScroll';
   import { verdict, type Evaluation, type Parts } from '../model/capacity';
   import { TRAFFIC_LEVELS } from '../model/content';
   import BoardNode from './BoardNode.svelte';
@@ -18,6 +19,8 @@ The diagram of the design under test, with the traffic control and the verdict.
   }
 
   let { multiplier, parts, evaluation, onmultiplier }: Props = $props();
+  const nodes = $derived(boardNodes(evaluation, parts));
+  const wires = $derived(boardWires(parts, nodes));
 </script>
 
 <Panel label="Architecture board">
@@ -35,18 +38,20 @@ The diagram of the design under test, with the traffic control and the verdict.
 
   <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
   <div
-    class="scroller"
+    class="scroller diagram-scroller"
+    style:--diagram-width={`${BOARD.width}px`}
+    use:centerScroll
     tabindex="0"
     role="region"
     aria-label="Architecture board, scroll sideways if needed"
   >
     <div class="board" style:aspect-ratio="{BOARD.width} / {BOARD.height}">
       <svg viewBox="0 0 {BOARD.width} {BOARD.height}" aria-hidden="true">
-        {#each boardWires(parts) as wire (wire.path)}
+        {#each wires as wire (wire.path)}
           <path class:off={!wire.active} d={wire.path} />
         {/each}
       </svg>
-      {#each boardNodes(evaluation, parts) as node (node.id)}
+      {#each nodes as node (node.id)}
         <BoardNode {node} />
       {/each}
     </div>
@@ -72,8 +77,10 @@ The diagram of the design under test, with the traffic control and the verdict.
 
   .board {
     position: relative;
+    flex-shrink: 0;
     width: 100%;
-    min-width: 760px;
+    min-width: var(--diagram-width);
+    margin-inline: auto;
   }
 
   svg {

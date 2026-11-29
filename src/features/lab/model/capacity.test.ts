@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { boardNodes, boardWires } from './board';
+import { BOARD, boardNodes, boardWires } from './board';
 import { evaluate, START_PARTS, suggestPart, verdict, type Parts } from './capacity';
 
 const ALL: Parts = { cdn: true, lb: true, cache: true, replicas: true };
@@ -59,7 +59,31 @@ describe('board', () => {
   });
 
   it('only activates wires for added parts', () => {
-    expect(boardWires({ ...START_PARTS }).filter((wire) => wire.active)).toHaveLength(3);
-    expect(boardWires(ALL).every((wire) => wire.active)).toBe(true);
+    const start = evaluate(100, { ...START_PARTS });
+    expect(
+      boardWires({ ...START_PARTS }, boardNodes(start, { ...START_PARTS })).filter(
+        (wire) => wire.active,
+      ),
+    ).toHaveLength(3);
+    expect(boardWires(ALL, boardNodes(start, ALL)).every((wire) => wire.active)).toBe(true);
+  });
+
+  it('keeps every node inside the board and pairwise disjoint', () => {
+    const nodes = boardNodes(evaluate(100, { ...START_PARTS }), { ...START_PARTS });
+    for (const node of nodes) {
+      expect(node.x).toBeGreaterThanOrEqual(0);
+      expect(node.y).toBeGreaterThanOrEqual(0);
+      expect(node.x + node.width).toBeLessThanOrEqual(BOARD.width);
+      expect(node.y + node.height).toBeLessThanOrEqual(BOARD.height);
+      for (const other of nodes) {
+        if (node.id >= other.id) continue;
+        const overlaps =
+          node.x < other.x + other.width &&
+          node.x + node.width > other.x &&
+          node.y < other.y + other.height &&
+          node.y + node.height > other.y;
+        expect(overlaps, `${node.id} and ${other.id}`).toBe(false);
+      }
+    }
   });
 });
