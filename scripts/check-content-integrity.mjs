@@ -65,6 +65,11 @@ const groups = [
     question.sections.map((section) => [`questions/${question.name}/${section.id}`, section.nodes]),
   ),
   ...appendix.map((section) => [`appendix/${section.id}`, section.nodes]),
+  ...path.chapters.flatMap((chapter) =>
+    chapter.lessons.flatMap((lesson) =>
+      (lesson.blocks ?? []).map((block) => [`path/${lesson.id}/${block.id}`, block.nodes]),
+    ),
+  ),
 ];
 
 const problems = [];

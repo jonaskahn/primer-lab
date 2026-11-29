@@ -5,10 +5,22 @@ import type { Node } from './nodes';
 
 export type LessonKind = 'topic' | 'question' | 'ood' | 'reference' | 'lesson' | 'map';
 
+export type FacetId =
+  'keypoints' | 'explain' | 'how' | 'visualize' | 'why' | 'when' | 'example' | 'resources';
+
+export interface FacetDefinition {
+  id: FacetId;
+  heading: string;
+  title: string;
+  required: boolean;
+  budget: number;
+}
+
 export interface PathBlock {
   id: string;
   title: string;
   kind: string;
+  facet?: FacetId;
   words: number;
   nodes: Node[];
 }
@@ -41,4 +53,5 @@ export interface LearningPath {
   chapters: PathChapter[];
   studyGuide: { id: string; title: string; nodes: Node[] } | null;
   videoNotes: Record<string, VideoNote>;
+  facets: FacetDefinition[];
 }

@@ -79,6 +79,11 @@
   "integrity": {
     "figures": 29,
     "videos": 11,
-    "blocks": 77
+    "blocks": 317,
+    "facets": 8,
+    "enrichment": {
+      "files": 31,
+      "hash": "c3a454a5f1dc9263de01698f3da7f887d9032b24fa897ae11f327742757f9e41"
+    }
   }
 }

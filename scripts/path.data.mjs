@@ -24,6 +24,7 @@ export const CHAPTERS = [
       { id: 'latency-vs-throughput' },
       { id: 'availability-vs-consistency' },
       { id: 'consistency-patterns' },
+      { id: 'availability-patterns' },
     ],
   },
   {
@@ -162,3 +163,31 @@ export const VIDEO_NOTES = {
   w5WVu624fY8:
     'YouTube separates serving from storage and relies on CDNs for the bulk of video traffic.',
 };
+
+/**
+ * The authored facet schema. Each lesson's enrichment markdown file carries these sections in
+ * order; the builder turns each into a real path block with a stable reserved id. `budget` is the
+ * word ceiling enforced at build time. `required` facets must be present in every enrichment file.
+ */
+export const FACETS = [
+  { id: 'keypoints', heading: 'Key points', title: 'Key points', required: true, budget: 90 },
+  { id: 'explain', heading: 'What it is', title: 'What it is', required: true, budget: 120 },
+  { id: 'how', heading: 'How it works', title: 'How it works', required: true, budget: 160 },
+  {
+    id: 'visualize',
+    heading: 'The picture',
+    title: 'The picture',
+    required: false,
+    budget: 40,
+  },
+  { id: 'why', heading: 'Why it exists', title: 'Why it exists', required: true, budget: 160 },
+  { id: 'when', heading: 'When to use it', title: 'When to use it', required: true, budget: 120 },
+  {
+    id: 'example',
+    heading: 'A real example',
+    title: 'A real example',
+    required: true,
+    budget: 160,
+  },
+  { id: 'resources', heading: 'Read more', title: 'Read more', required: false, budget: 80 },
+];
