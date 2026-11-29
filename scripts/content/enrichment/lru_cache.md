@@ -7,11 +7,15 @@
 
 ## What it is
 
-An LRU cache is a bounded store for the results of web queries. Each key maps to a cached result, and the entry order tracks how recently it was used. The primer assumes valid inputs and a working set that fits in memory.
+An LRU cache is a bounded store for the results of web queries. Each key maps to a cached result, and the entry order tracks how recently it was used. The primer assumes valid inputs and memory large enough for the cache.
 
 ## How it works
 
-A hash table maps a query to its node. A doubly linked list puts the newest or most recently accessed entry at the head and the oldest at the tail. `get` moves a hit to the front and returns its results. `set` updates an existing result and its position. For a new key at capacity, it removes the tail from both structures, then adds the new node at the front.
+A hash table maps a query to its node. A doubly linked list puts the newest or most recently accessed entry at the head and the oldest at the tail. `get` moves a hit to the front and returns its results. `set` updates an existing result and its position. For a new key at capacity, it removes the tail from both structures, then adds the new node at the front. A miss returns `None`.
+
+## The picture
+
+The class diagram shows the LRU cache linking its hash map and doubly linked list to track recency.
 
 ## Why it exists
 

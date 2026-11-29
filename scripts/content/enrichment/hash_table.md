@@ -1,6 +1,6 @@
 ## Key points
 
-- A hash map stores integer keys and values in a fixed array of buckets.
+- A hash map stores integer keys and values in a fixed set of buckets.
 - A hash function maps each key to one bucket.
 - Each bucket is a list, so colliding keys can share it.
 - Lookup compares keys inside that bucket instead of searching every bucket.
@@ -12,6 +12,10 @@ A hash map stores key-value pairs and retrieves a value by its key. The primer's
 ## How it works
 
 `set` computes `key % size`, scans that bucket and updates a matching key or appends a new item. `get` returns the matching value; `remove` deletes the matching item. Both raise `KeyError` when the key is absent. Keys 7 and 12 collide in a five-bucket table, so the list keeps both and key comparison finds the right one.
+
+## The picture
+
+The class diagram shows a hash table holding buckets, with each bucket chaining colliding items.
 
 ## Why it exists
 

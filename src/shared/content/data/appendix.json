@@ -8,7 +8,7 @@
         "content": [
           {
             "type": "text",
-            "text": "You'll sometimes be asked to do 'back-of-the-envelope' estimates. For example, you might need to determine how long it will take to generate 100 image thumbnails from disk or how much memory a data structure will take. The"
+            "text": "You'll sometimes be asked to do 'back-of-the-envelope' estimates. For example, you might need to determine how long it will take to generate 100 image thumbnails from disk or how much memory a data structure will take. The "
           },
           {
             "type": "strong",
@@ -16,7 +16,7 @@
           },
           {
             "type": "text",
-            "text": "and"
+            "text": " and "
           },
           {
             "type": "strong",
@@ -24,7 +24,7 @@
           },
           {
             "type": "text",
-            "text": "are handy references."
+            "text": " are handy references."
           }
         ]
       }
@@ -217,15 +217,15 @@
             [
               {
                 "type": "text",
-                "text": "queue.acm.org"
+                "text": "queue.acm.org "
               },
               {
                 "type": "text",
-                "text": "stackexchange.com"
+                "text": "stackexchange.com "
               },
               {
                 "type": "text",
-                "text": "ardendertat.com"
+                "text": "ardendertat.com "
               },
               {
                 "type": "text",
@@ -257,7 +257,7 @@
             [
               {
                 "type": "text",
-                "text": "code.google.com"
+                "text": "code.google.com "
               },
               {
                 "type": "text",
@@ -275,7 +275,7 @@
             [
               {
                 "type": "text",
-                "text": "codecapsule.com"
+                "text": "codecapsule.com "
               },
               {
                 "type": "text",
@@ -307,7 +307,7 @@
             [
               {
                 "type": "text",
-                "text": "hulu.com"
+                "text": "hulu.com "
               },
               {
                 "type": "text",
@@ -353,7 +353,7 @@
             [
               {
                 "type": "text",
-                "text": "highscalability.com"
+                "text": "highscalability.com "
               },
               {
                 "type": "text",
@@ -371,11 +371,11 @@
             [
               {
                 "type": "text",
-                "text": "quora.com"
+                "text": "quora.com "
               },
               {
                 "type": "text",
-                "text": "quora.com"
+                "text": "quora.com "
               },
               {
                 "type": "text",
@@ -393,7 +393,7 @@
             [
               {
                 "type": "text",
-                "text": "facebook.com"
+                "text": "facebook.com "
               },
               {
                 "type": "text",
@@ -411,7 +411,7 @@
             [
               {
                 "type": "text",
-                "text": "erlang-factory.com"
+                "text": "erlang-factory.com "
               },
               {
                 "type": "text",
@@ -429,11 +429,11 @@
             [
               {
                 "type": "text",
-                "text": "facebook.com"
+                "text": "facebook.com "
               },
               {
                 "type": "text",
-                "text": "facebook.com"
+                "text": "facebook.com "
               },
               {
                 "type": "text",
@@ -465,7 +465,7 @@
             [
               {
                 "type": "text",
-                "text": "michael-noll.com"
+                "text": "michael-noll.com "
               },
               {
                 "type": "text",
@@ -483,7 +483,7 @@
             [
               {
                 "type": "text",
-                "text": "blog.twitter.com"
+                "text": "blog.twitter.com "
               },
               {
                 "type": "text",
@@ -501,7 +501,7 @@
             [
               {
                 "type": "text",
-                "text": "cs.ucsb.edu"
+                "text": "cs.ucsb.edu "
               },
               {
                 "type": "text",
@@ -533,7 +533,7 @@
             [
               {
                 "type": "text",
-                "text": "indieflashblog.com"
+                "text": "indieflashblog.com "
               },
               {
                 "type": "text",
@@ -551,7 +551,7 @@
             [
               {
                 "type": "text",
-                "text": "stuffwithstuff.com"
+                "text": "stuffwithstuff.com "
               },
               {
                 "type": "text",
@@ -583,11 +583,11 @@
             [
               {
                 "type": "text",
-                "text": "Jane Street"
+                "text": "Jane Street "
               },
               {
                 "type": "text",
-                "text": "Golang Implementation"
+                "text": "Golang Implementation "
               },
               {
                 "type": "text",
@@ -705,7 +705,7 @@
               },
               {
                 "type": "text",
-                "text": "- Distributed data processing from Google"
+                "text": " - Distributed data processing from Google"
               }
             ],
             [
@@ -729,7 +729,7 @@
               },
               {
                 "type": "text",
-                "text": "- Distributed data processing from Databricks"
+                "text": " - Distributed data processing from Databricks"
               }
             ],
             [
@@ -753,7 +753,7 @@
               },
               {
                 "type": "text",
-                "text": "- Distributed data processing from Twitter"
+                "text": " - Distributed data processing from Twitter"
               }
             ],
             [
@@ -778,7 +778,7 @@
               },
               {
                 "type": "text",
-                "text": "- Distributed column-oriented database from Google"
+                "text": " - Distributed column-oriented database from Google"
               }
             ],
             [
@@ -802,7 +802,7 @@
               },
               {
                 "type": "text",
-                "text": "- Open source implementation of Bigtable"
+                "text": " - Open source implementation of Bigtable"
               }
             ],
             [
@@ -826,7 +826,7 @@
               },
               {
                 "type": "text",
-                "text": "- Distributed column-oriented database from Facebook"
+                "text": " - Distributed column-oriented database from Facebook"
               }
             ],
             [
@@ -850,7 +850,7 @@
               },
               {
                 "type": "text",
-                "text": "- Document-oriented database from Amazon"
+                "text": " - Document-oriented database from Amazon"
               }
             ],
             [
@@ -874,7 +874,7 @@
               },
               {
                 "type": "text",
-                "text": "- Document-oriented database"
+                "text": " - Document-oriented database"
               }
             ],
             [
@@ -898,7 +898,7 @@
               },
               {
                 "type": "text",
-                "text": "- Globally-distributed database from Google"
+                "text": " - Globally-distributed database from Google"
               }
             ],
             [
@@ -922,7 +922,7 @@
               },
               {
                 "type": "text",
-                "text": "- Distributed memory caching system"
+                "text": " - Distributed memory caching system"
               }
             ],
             [
@@ -946,7 +946,7 @@
               },
               {
                 "type": "text",
-                "text": "- Distributed memory caching system with persistence and value types"
+                "text": " - Distributed memory caching system with persistence and value types"
               }
             ],
             [
@@ -971,7 +971,7 @@
               },
               {
                 "type": "text",
-                "text": "- Distributed file system"
+                "text": " - Distributed file system"
               }
             ],
             [
@@ -995,7 +995,7 @@
               },
               {
                 "type": "text",
-                "text": "- Open source implementation of GFS"
+                "text": " - Open source implementation of GFS"
               }
             ],
             [
@@ -1020,7 +1020,7 @@
               },
               {
                 "type": "text",
-                "text": "- Lock service for loosely-coupled distributed systems from Google"
+                "text": " - Lock service for loosely-coupled distributed systems from Google"
               }
             ],
             [
@@ -1044,7 +1044,7 @@
               },
               {
                 "type": "text",
-                "text": "- Distributed systems tracing infrastructure"
+                "text": " - Distributed systems tracing infrastructure"
               }
             ],
             [
@@ -1068,7 +1068,7 @@
               },
               {
                 "type": "text",
-                "text": "- Pub/sub message queue from LinkedIn"
+                "text": " - Pub/sub message queue from LinkedIn"
               }
             ],
             [
@@ -1092,7 +1092,7 @@
               },
               {
                 "type": "text",
-                "text": "- Centralized infrastructure and services enabling synchronization"
+                "text": " - Centralized infrastructure and services enabling synchronization"
               }
             ],
             [
@@ -1236,7 +1236,7 @@
             [
               {
                 "type": "text",
-                "text": "14 million users, terabytes of photos"
+                "text": "14 million users, terabytes of photos "
               },
               {
                 "type": "text",
@@ -1268,15 +1268,15 @@
             [
               {
                 "type": "text",
-                "text": "Scaling memcached at Facebook"
+                "text": "Scaling memcached at Facebook "
               },
               {
                 "type": "text",
-                "text": "TAO: Facebook’s distributed data store for the social graph"
+                "text": "TAO: Facebook’s distributed data store for the social graph "
               },
               {
                 "type": "text",
-                "text": "Facebook’s photo storage"
+                "text": "Facebook’s photo storage "
               },
               {
                 "type": "text",
@@ -1322,7 +1322,7 @@
             [
               {
                 "type": "text",
-                "text": "A 360 Degree View Of The Entire Netflix Stack"
+                "text": "A 360 Degree View Of The Entire Netflix Stack "
               },
               {
                 "type": "text",
@@ -1340,7 +1340,7 @@
             [
               {
                 "type": "text",
-                "text": "From 0 To 10s of billions of page views a month"
+                "text": "From 0 To 10s of billions of page views a month "
               },
               {
                 "type": "text",
@@ -1442,27 +1442,27 @@
             [
               {
                 "type": "text",
-                "text": "Making Twitter 10000 percent faster"
+                "text": "Making Twitter 10000 percent faster "
               },
               {
                 "type": "text",
-                "text": "Storing 250 million tweets a day using MySQL"
+                "text": "Storing 250 million tweets a day using MySQL "
               },
               {
                 "type": "text",
-                "text": "150M active users, 300K QPS, a 22 MB/S firehose"
+                "text": "150M active users, 300K QPS, a 22 MB/S firehose "
               },
               {
                 "type": "text",
-                "text": "Timelines at scale"
+                "text": "Timelines at scale "
               },
               {
                 "type": "text",
-                "text": "Big and small data at Twitter"
+                "text": "Big and small data at Twitter "
               },
               {
                 "type": "text",
-                "text": "Operations at Twitter: scaling beyond 100 million users"
+                "text": "Operations at Twitter: scaling beyond 100 million users "
               },
               {
                 "type": "text",
@@ -1480,7 +1480,7 @@
             [
               {
                 "type": "text",
-                "text": "How Uber scales their real-time market platform"
+                "text": "How Uber scales their real-time market platform "
               },
               {
                 "type": "text",
@@ -1512,7 +1512,7 @@
             [
               {
                 "type": "text",
-                "text": "YouTube scalability"
+                "text": "YouTube scalability "
               },
               {
                 "type": "text",

@@ -11,7 +11,11 @@ This is an object model for online chat, not a scaled messaging service. It cove
 
 ## How it works
 
-`UserService` finds users in `users_by_id`. Each user keeps friends, private chats, group chats, and sent and received requests in separate maps. `PrivateChat` starts with two users; `GroupChat` supports adding and removing users. Both inherit `Chat`, which holds the user list and messages. A `Message` has an id, text and timestamp. An `AddRequest` records its sender, receiver, status and timestamp.
+`UserService` keeps users in `users_by_id`. Each user keeps friends, private chats, group chats, and sent and received requests in separate maps. `PrivateChat` starts with two users; `GroupChat` supports adding and removing users. Both inherit `Chat`, which holds a chat id, user list and messages. A `Message` has an id, text and timestamp. An `AddRequest` records two user ids, its status and timestamp.
+
+## The picture
+
+The class diagram shows a user sending a message to a chat room that stores it for the room's members.
 
 ## Why it exists
 
@@ -23,7 +27,7 @@ Use this shape to model text conversations, friendships and chat membership in o
 
 ## A real example
 
-A friend request links two user ids and has a status: unread, read, accepted or rejected. Once users are friends, `message_user` can use the private-chat map keyed by friend id. For a group, `message_group` uses the group-chat map, and membership changes go through `GroupChat`.
+The proposed `message_user` method takes a friend id and looks up that friend's private chat. The proposed `message_group` method takes a group id and uses the group-chat map. `GroupChat` exposes methods to add and remove users. These operations are placeholders in the source, not a working implementation.
 
 ## Read more
 

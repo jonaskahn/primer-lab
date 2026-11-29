@@ -1,5 +1,23 @@
 [
   {
+    "title": "System design topics: start here: Key points",
+    "kind": "Lesson",
+    "href": "#/learn/system-design-topics-start-here/keypoints",
+    "text": "Learn common principles, what they do, and their pros and cons. Start broad: review scaling before exploring detailed components. Compare performance with scalability, latency with throughput, and availability with consistency. Then study DNS, CDNs, load balancers, and other building blocks. Treat every design choice as a trade-off."
+  },
+  {
+    "title": "System design topics: start here: What it is",
+    "kind": "Lesson",
+    "href": "#/learn/system-design-topics-start-here/explain",
+    "text": "This is the primer's starting path for learning system design. It begins with common scaling principles rather than one large architecture. The goal is to understand what each technique does, where it helps, and what it costs."
+  },
+  {
+    "title": "System design topics: start here: How it works",
+    "kind": "Lesson",
+    "href": "#/learn/system-design-topics-start-here/how",
+    "text": "The path starts with a scalability lecture and article. The lecture covers vertical and horizontal scaling, caching, load balancing, database replication, and database partitioning. The article groups its examples around clones, databases, caches, and asynchronism. Next come the high-level trade-offs: performance versus scalability, latency versus throughput, and availability versus consistency. After that, the path moves into specific components such as DNS, CDNs, and load balancers. This order builds vocabulary before asking you to combine parts into a design."
+  },
+  {
     "title": "System design topics: start here: System design topics: start here",
     "kind": "Lesson",
     "href": "#/learn/system-design-topics-start-here/system-design-topics-start-here",
@@ -22,6 +40,48 @@
     "kind": "Lesson",
     "href": "#/learn/system-design-topics-start-here/next-steps",
     "text": "Next, we'll look at high-level trade-offs: Performance vs scalability Latency vs throughput Availability vs consistency Keep in mind that everything is a trade-off . Then we'll dive into more specific topics such as DNS, CDNs, and load balancers."
+  },
+  {
+    "title": "System design topics: start here: Why it exists",
+    "kind": "Lesson",
+    "href": "#/learn/system-design-topics-start-here/why",
+    "text": "System design spans many resources and techniques. A guided entry point gives you a shared vocabulary without presenting every detail at once. Learning the trade-offs early also helps you see why there is no single best component or architecture for every workload."
+  },
+  {
+    "title": "System design topics: start here: When to use it",
+    "kind": "Lesson",
+    "href": "#/learn/system-design-topics-start-here/when",
+    "text": "Use this path when you are new to system design or need a broad foundation before interview practice. Start broad and go deeper in a few areas rather than trying to master every topic at once. The primer's study guide adjusts the balance of breadth and depth to your timeline and experience."
+  },
+  {
+    "title": "System design topics: start here: A real example",
+    "kind": "Lesson",
+    "href": "#/learn/system-design-topics-start-here/example",
+    "text": "The primer's scalability resources use concrete building blocks. Clones and horizontal scaling add servers; caches store repeated results; replication copies data; partitioning splits it. The lecture and article introduce these ideas before the later chapters explain their individual trade-offs."
+  },
+  {
+    "title": "System design topics: start here: Read more",
+    "kind": "Lesson",
+    "href": "#/learn/system-design-topics-start-here/resources",
+    "text": "The System Design Primer, System design topics: start here Scalability lecture, Harvard Scalability for dummies, Lecloud"
+  },
+  {
+    "title": "How to approach a system design interview question: Key points",
+    "kind": "Lesson",
+    "href": "#/learn/approach/keypoints",
+    "text": "Lead an open-ended conversation, using four steps as a guide. Scope use cases, constraints, and assumptions before drawing components. Sketch the important components and connections, and justify the design. Explore core components in detail, then address bottlenecks when scaling. Discuss trade-offs and use hand estimates to test capacity assumptions."
+  },
+  {
+    "title": "How to approach a system design interview question: What it is",
+    "kind": "Lesson",
+    "href": "#/learn/approach/explain",
+    "text": "A system design interview is an open-ended conversation that you are expected to lead. The primer gives four steps as a guide, not a rigid script: outline requirements, create a high-level design, design core components, and scale the design."
+  },
+  {
+    "title": "How to approach a system design interview question: How it works",
+    "kind": "Lesson",
+    "href": "#/learn/approach/how",
+    "text": "First, ask who will use the system and how. Clarify its inputs and outputs, expected users, data volume, requests per second, and read-to-write ratio. State assumptions and narrow the scope. Second, sketch the main components and connections. Include all important parts and explain why you chose them. Third, dive into the core components. For a URL shortener, the primer suggests discussing hash generation and storage, MD5 or Base62, collisions, SQL or NoSQL, schema, database lookup, and API and object-oriented design. Finally, identify bottlenecks under the stated constraints. Consider load balancing, horizontal scaling, caching, and sharding where needed. Discuss each option's trade-offs. Back-of-the-envelope calculations, powers of two, and latency figures can support your estimates."
   },
   {
     "title": "How to approach a system design interview question: How to approach a system design interview question",
@@ -60,10 +120,52 @@
     "text": "You might be asked to do some estimates by hand. Refer to the Appendix for the following resources: Use back of the envelope calculations Powers of two table Latency numbers every programmer should know"
   },
   {
-    "title": "How to approach a system design interview question: Source(s) and further reading",
+    "title": "How to approach a system design interview question: The picture",
     "kind": "Lesson",
-    "href": "#/learn/approach/sources-and-further-reading",
-    "text": "Check out the following links to get a better idea of what to expect: How to ace a systems design interview The system design interview Intro to Architecture and Systems Design Interviews System design template"
+    "href": "#/learn/approach/visualize",
+    "text": "The interview map moves from the question through use cases, constraints and a high-level design to bottlenecks and estimates."
+  },
+  {
+    "title": "How to approach a system design interview question: Why it exists",
+    "kind": "Lesson",
+    "href": "#/learn/approach/why",
+    "text": "The steps turn a broad prompt into a sequence of decisions. Requirements set the scale and scope, the high-level sketch exposes the main components, detailed design tests their fit, and scaling addresses limits. Keeping the discussion grounded in assumptions makes each choice easier to justify."
+  },
+  {
+    "title": "How to approach a system design interview question: When to use it",
+    "kind": "Lesson",
+    "href": "#/learn/approach/when",
+    "text": "Use this sequence when answering an open-ended system design question, especially in an interview. It also helps when working through the primer's sample solutions. Let the conversation guide the depth rather than trying to cover every possible component."
+  },
+  {
+    "title": "How to approach a system design interview question: A real example",
+    "kind": "Lesson",
+    "href": "#/learn/approach/example",
+    "text": "For a URL shortener, begin with expected traffic and the read-to-write ratio. Sketch key generation, storage, and lookup. Then discuss collisions and database choice before deciding whether caching, load balancing, horizontal scaling, or sharding is justified. Each step follows from the requirements instead of adding components by default."
+  },
+  {
+    "title": "How to approach a system design interview question: Read more",
+    "kind": "Lesson",
+    "href": "#/learn/approach/resources",
+    "text": "The System Design Primer, How to approach a system design interview question Pastebin or Bit.ly solution Google Pro Tip: Use Back of the Envelope Calculations"
+  },
+  {
+    "title": "Performance vs scalability: Key points",
+    "kind": "Lesson",
+    "href": "#/learn/performance-vs-scalability/keypoints",
+    "text": "Performance describes how well a service handles work. Scalability means added resources improve performance in proportion. Slow for one user is a performance problem. Fast for one user but slow under load is a scalability problem."
+  },
+  {
+    "title": "Performance vs scalability: What it is",
+    "kind": "Lesson",
+    "href": "#/learn/performance-vs-scalability/explain",
+    "text": "Performance describes how well a service handles work, such as serving more requests or handling larger datasets. Scalability describes whether adding resources improves performance in proportion to what was added. The distinction is between making the service faster and making it stay fast as demand grows."
+  },
+  {
+    "title": "Performance vs scalability: How it works",
+    "kind": "Lesson",
+    "href": "#/learn/performance-vs-scalability/how",
+    "text": "Start with the service at its current size. If one user's work is slow, investigate that performance problem first. If it is fast alone but slow under heavy load, compare performance before and after adding resources. Also test larger datasets. Scalability requires a proportional gain, not merely more hardware."
   },
   {
     "title": "Performance vs scalability: Performance vs scalability",
@@ -72,10 +174,52 @@
     "text": "A service is scalable if it results in increased performance in a manner proportional to resources added. Generally, increasing performance means serving more units of work, but it can also be to handle larger units of work, such as when datasets grow. 1 Another way to look at performance vs scalability: If you have a performance problem, your system is slow for a single user. If you have a scalability problem, your system is fast for a single user but slow under heavy load."
   },
   {
-    "title": "Performance vs scalability: Source(s) and further reading",
+    "title": "Performance vs scalability: The picture",
     "kind": "Lesson",
-    "href": "#/learn/performance-vs-scalability/sources-and-further-reading",
-    "text": "A word on scalability Scalability, availability, stability, patterns"
+    "href": "#/learn/performance-vs-scalability/visualize",
+    "text": "The comparison shows one bigger server improving performance while adding servers increases service capacity."
+  },
+  {
+    "title": "Performance vs scalability: Why it exists",
+    "kind": "Lesson",
+    "href": "#/learn/performance-vs-scalability/why",
+    "text": "The two labels point to different problems. A single-user delay is a performance issue; a system that only slows under load has a scaling issue. Keeping them separate avoids confusing a faster machine with a design that can handle growth. The useful question is whether performance keeps pace with added resources and work."
+  },
+  {
+    "title": "Performance vs scalability: When to use it",
+    "kind": "Lesson",
+    "href": "#/learn/performance-vs-scalability/when",
+    "text": "Use performance when judging one user's result or a workload at current capacity. Use scalability when planning growth in traffic or dataset size. Name the resources you plan to add and the performance gain you expect."
+  },
+  {
+    "title": "Performance vs scalability: A real example",
+    "kind": "Lesson",
+    "href": "#/learn/performance-vs-scalability/example",
+    "text": "The primer's database section splits forums, users, and products into separate databases through federation. Each database handles less traffic, and writes no longer pass through one central master, so they can run in parallel and increase throughput. This is a scaling technique; its value still depends on a proportional performance gain."
+  },
+  {
+    "title": "Performance vs scalability: Read more",
+    "kind": "Lesson",
+    "href": "#/learn/performance-vs-scalability/resources",
+    "text": "A word on scalability Scalability, availability, stability, patterns The System Design Primer, Federation"
+  },
+  {
+    "title": "Latency vs throughput: Key points",
+    "kind": "Lesson",
+    "href": "#/learn/latency-vs-throughput/keypoints",
+    "text": "Latency is the time for one action or result. Throughput is the number completed per unit of time. Aim for maximal throughput with acceptable latency. Fast for one user does not prove the service handles heavy load."
+  },
+  {
+    "title": "Latency vs throughput: What it is",
+    "kind": "Lesson",
+    "href": "#/learn/latency-vs-throughput/explain",
+    "text": "Latency is the time to perform an action or produce a result. Throughput is the number of those actions or results per unit of time. They measure different things: the wait for one result and the rate of completed work. The primer's goal is maximal throughput with acceptable latency."
+  },
+  {
+    "title": "Latency vs throughput: How it works",
+    "kind": "Lesson",
+    "href": "#/learn/latency-vs-throughput/how",
+    "text": "For one action, measure the time from its start to its result. For a set of actions, count how many finish in a chosen interval. Keep the work and interval clear when comparing throughput. Judge the result alongside latency, because the primer's goal is maximal throughput with acceptable latency, not throughput alone."
   },
   {
     "title": "Latency vs throughput: Latency vs throughput",
@@ -84,16 +228,100 @@
     "text": "Latency is the time to perform some action or to produce some result. Throughput is the number of such actions or results per unit of time. Generally, you should aim for maximal throughput with acceptable latency ."
   },
   {
-    "title": "Latency vs throughput: Source(s) and further reading",
+    "title": "Latency vs throughput: Why it exists",
     "kind": "Lesson",
-    "href": "#/learn/latency-vs-throughput/sources-and-further-reading",
-    "text": "Understanding latency vs throughput"
+    "href": "#/learn/latency-vs-throughput/why",
+    "text": "Latency answers, \"How long does one action take?\" Throughput answers, \"How many actions finish?\" Optimizing capacity alone can leave users waiting; making one request fast does not prove the service handles a crowd. The primer therefore treats acceptable latency as a constraint on throughput."
+  },
+  {
+    "title": "Latency vs throughput: When to use it",
+    "kind": "Lesson",
+    "href": "#/learn/latency-vs-throughput/when",
+    "text": "Use latency when a user waits for an action or result. Use throughput when planning how much work must finish per unit of time. State both when discussing performance, especially when a single request is fast but heavy load slows the system."
+  },
+  {
+    "title": "Latency vs throughput: A real example",
+    "kind": "Lesson",
+    "href": "#/learn/latency-vs-throughput/example",
+    "text": "The primer's message queue example makes the trade-off concrete. If an operation is too slow to run inline, the queue holds work for later. But a queue that grows too large can cause cache misses and disk reads, slowing performance. Back pressure limits the queue to preserve throughput and good response times."
+  },
+  {
+    "title": "Latency vs throughput: Read more",
+    "kind": "Lesson",
+    "href": "#/learn/latency-vs-throughput/resources",
+    "text": "Understanding latency vs throughput, Cadence The System Design Primer, Message queues"
+  },
+  {
+    "title": "Availability vs consistency: Key points",
+    "kind": "Lesson",
+    "href": "#/learn/availability-vs-consistency/keypoints",
+    "text": "CAP covers consistency, availability, and partition tolerance. Consistency means each read receives the latest write or an error. Availability means every request gets a response, possibly stale. A network partition forces a choice between consistency and availability."
+  },
+  {
+    "title": "Availability vs consistency: What it is",
+    "kind": "Lesson",
+    "href": "#/learn/availability-vs-consistency/explain",
+    "text": "In a distributed system, data has copies and networks can fail. CAP says that during a partition, a system cannot guarantee both latest-value-or-error reads and a response to every request. Partition tolerance is required because networks are unreliable, so the practical choice is CP or AP."
+  },
+  {
+    "title": "Availability vs consistency: How it works",
+    "kind": "Lesson",
+    "href": "#/learn/availability-vs-consistency/how",
+    "text": "When nodes cannot communicate, a CP system may wait for the partitioned node and time out rather than return stale data. An AP system responds from the most readily available node, which may hold an older version. Once the partition heals, writes can take time to propagate. CP suits atomic reads and writes; AP suits continued service."
   },
   {
     "title": "Availability vs consistency: CAP theorem",
     "kind": "Lesson",
     "href": "#/learn/availability-vs-consistency/cap-theorem",
-    "text": "CAP theorem revisited In a distributed computer system, you can only support two of the following guarantees: Consistency - Every read receives the most recent write or an error Availability - Every request receives a response, without guarantee that it contains the most recent version of the information Partition Tolerance - The system continues to operate despite arbitrary partitioning due to network failures Networks aren't reliable, so you'll need to support partition tolerance. You'll need to make a software tradeoff between consistency and availability. CP - consistency and partition tolerance Waiting for a response from the partitioned node might result in a timeout error. CP is a good choice if your business needs require atomic reads and writes. AP - availability and partition tolerance Responses return the most readily available version of the data available on any node, which might not be the latest. Writes might take some time to propagate when the partition is resolved. AP is a good choice if the business needs to allow for eventual consistency or when the system needs to continue working despite external errors. Source(s) and further reading CAP theorem revisited A plain english introduction to CAP theorem CAP FAQ The CAP theorem"
+    "text": "CAP theorem revisited In a distributed computer system, you can only support two of the following guarantees: Consistency - Every read receives the most recent write or an error Availability - Every request receives a response, without guarantee that it contains the most recent version of the information Partition Tolerance - The system continues to operate despite arbitrary partitioning due to network failures Networks aren't reliable, so you'll need to support partition tolerance. You'll need to make a software tradeoff between consistency and availability. CP - consistency and partition tolerance Waiting for a response from the partitioned node might result in a timeout error. CP is a good choice if your business needs require atomic reads and writes. AP - availability and partition tolerance Responses return the most readily available version of the data available on any node, which might not be the latest. Writes might take some time to propagate when the partition is resolved. AP is a good choice if the business needs to allow for eventual consistency or when the system needs to continue working despite external errors."
+  },
+  {
+    "title": "Availability vs consistency: The picture",
+    "kind": "Lesson",
+    "href": "#/learn/availability-vs-consistency/visualize",
+    "text": "The CAP diagram shows a network partition forcing a choice between consistent and available reads."
+  },
+  {
+    "title": "Availability vs consistency: Why it exists",
+    "kind": "Lesson",
+    "href": "#/learn/availability-vs-consistency/why",
+    "text": "A partition prevents nodes from exchanging updates. Returning the newest value may require waiting for unreachable data, while answering every request may require serving an older copy. CAP makes that conflict explicit. CP can turn a partition into errors; AP can keep the service running with temporary stale reads."
+  },
+  {
+    "title": "Availability vs consistency: When to use it",
+    "kind": "Lesson",
+    "href": "#/learn/availability-vs-consistency/when",
+    "text": "Choose CP when business rules require atomic reads and writes. Choose AP when the system must keep working despite external errors or can accept eventual consistency. Choose based on the guarantee the operation needs during a partition."
+  },
+  {
+    "title": "Availability vs consistency: A real example",
+    "kind": "Lesson",
+    "href": "#/learn/availability-vs-consistency/example",
+    "text": "DNS is the primer's example of eventual consistency. Cached mappings can be stale, and updates propagate over time. This fits AP's willingness to answer from available data rather than wait for the latest version everywhere. CP instead protects atomic reads and writes at the cost of possible timeouts."
+  },
+  {
+    "title": "Availability vs consistency: Read more",
+    "kind": "Lesson",
+    "href": "#/learn/availability-vs-consistency/resources",
+    "text": "CAP theorem revisited A plain English introduction to CAP theorem CAP FAQ The CAP theorem"
+  },
+  {
+    "title": "Consistency patterns: Key points",
+    "kind": "Lesson",
+    "href": "#/learn/consistency-patterns/keypoints",
+    "text": "Consistency patterns define when writes become visible across copies. Weak consistency gives no guarantee that a read sees a write. Eventual consistency promises later visibility through asynchronous replication. Strong consistency promises visibility through synchronous replication."
+  },
+  {
+    "title": "Consistency patterns: What it is",
+    "kind": "Lesson",
+    "href": "#/learn/consistency-patterns/explain",
+    "text": "Consistency patterns describe how copies of the same data stay in sync and what a client can expect after a write. They range from best effort to a guarantee that later reads see the write. The eventual and strong patterns use asynchronous and synchronous replication respectively."
+  },
+  {
+    "title": "Consistency patterns: How it works",
+    "kind": "Lesson",
+    "href": "#/learn/consistency-patterns/how",
+    "text": "With weak consistency, a read may or may not return the new value. With eventual consistency, replicas update asynchronously and a later read will see the write. With strong consistency, replicas update synchronously and reads after the write see it. Each pattern makes a different freshness promise."
   },
   {
     "title": "Consistency patterns: Consistency patterns",
@@ -120,10 +348,124 @@
     "text": "After a write, reads will see it. Data is replicated synchronously. This approach is seen in file systems and RDBMSes. Strong consistency works well in systems that need transactions."
   },
   {
-    "title": "Consistency patterns: Source(s) and further reading",
+    "title": "Consistency patterns: The picture",
     "kind": "Lesson",
-    "href": "#/learn/consistency-patterns/sources-and-further-reading",
+    "href": "#/learn/consistency-patterns/visualize",
+    "text": "The replica diagram shows the primary holding a new value while one replica can still return the old value."
+  },
+  {
+    "title": "Consistency patterns: Why it exists",
+    "kind": "Lesson",
+    "href": "#/learn/consistency-patterns/why",
+    "text": "Copies create a chance that one holds older data. These patterns tell clients whether a read may be stale, will catch up later, or must see the write. A weaker promise avoids waiting for every copy; a stronger promise requires synchronous replication and suits transactions."
+  },
+  {
+    "title": "Consistency patterns: When to use it",
+    "kind": "Lesson",
+    "href": "#/learn/consistency-patterns/when",
+    "text": "Use weak consistency for real-time workloads such as VoIP, video chat, or multiplayer games. Use eventual consistency when high availability matters and temporary staleness is acceptable, as with DNS or email. Use strong consistency for file systems, relational databases, and transactions."
+  },
+  {
+    "title": "Consistency patterns: A real example",
+    "kind": "Lesson",
+    "href": "#/learn/consistency-patterns/example",
+    "text": "The primer's phone-call example shows weak consistency. After a few seconds without reception, reconnecting does not replay what was said during the loss. DNS and email show eventual consistency: updates arrive later. File systems and relational databases show strong consistency, where a completed write is visible to later reads."
+  },
+  {
+    "title": "Consistency patterns: Read more",
+    "kind": "Lesson",
+    "href": "#/learn/consistency-patterns/resources",
     "text": "Transactions across data centers"
+  },
+  {
+    "title": "Availability patterns: Key points",
+    "kind": "Lesson",
+    "href": "#/learn/availability-patterns/keypoints",
+    "text": "Failover and replication work together to support high availability. Active-passive keeps one server on standby to take over. Active-active shares traffic between working servers. Failover adds hardware and complexity and can lose unreplicated writes."
+  },
+  {
+    "title": "Availability patterns: What it is",
+    "kind": "Lesson",
+    "href": "#/learn/availability-patterns/explain",
+    "text": "Availability patterns reduce downtime when a server or component fails. Failover moves service to another server; replication keeps data copies on other nodes. They work together: a standby can take traffic, while replicated data gives it something to serve."
+  },
+  {
+    "title": "Availability patterns: How it works",
+    "kind": "Lesson",
+    "href": "#/learn/availability-patterns/how",
+    "text": "In active-passive failover, active and passive servers exchange heartbeats. If heartbeats stop, the passive node takes the active IP address and resumes service. Hot standby is already running; cold standby must start. In active-active, both nodes handle traffic, and DNS or application logic must know their addresses. Replication uses master-slave or master-master copies."
+  },
+  {
+    "title": "Availability patterns: Availability patterns",
+    "kind": "Lesson",
+    "href": "#/learn/availability-patterns/availability-patterns",
+    "text": "There are two complementary patterns to support high availability: fail-over and replication ."
+  },
+  {
+    "title": "Availability patterns: Fail-over",
+    "kind": "Lesson",
+    "href": "#/learn/availability-patterns/fail-over",
+    "text": "Active-passive With active-passive fail-over, heartbeats are sent between the active and the passive server on standby. If the heartbeat is interrupted, the passive server takes over the active's IP address and resumes service. The length of downtime is determined by whether the passive server is already running in 'hot' standby or whether it needs to start up from 'cold' standby. Only the active server handles traffic. Active-passive failover can also be referred to as master-slave failover. Active-active In active-active, both servers are managing traffic, spreading the load between them. If the servers are public-facing, the DNS would need to know about the public IPs of both servers. If the servers are internal-facing, application logic would need to know about both servers. Active-active failover can also be referred to as master-master failover. Disadvantage(s): failover Fail-over adds more hardware and additional complexity. There is a potential for loss of data if the active system fails before any newly written data can be replicated to the passive."
+  },
+  {
+    "title": "Availability patterns: Replication",
+    "kind": "Lesson",
+    "href": "#/learn/availability-patterns/replication",
+    "text": "Master-slave and master-master This topic is further discussed in the Database section: Master-slave replication Master-master replication"
+  },
+  {
+    "title": "Availability patterns: Availability in numbers",
+    "kind": "Lesson",
+    "href": "#/learn/availability-patterns/availability-in-numbers",
+    "text": "Availability is often quantified by uptime (or downtime) as a percentage of time the service is available. Availability is generally measured in number of 9s--a service with 99.99% availability is described as having four 9s. 99.9% availability - three 9s Duration Acceptable downtime Downtime per year 8h 45min 57s Downtime per month 43m 49.7s Downtime per week 10m 4.8s Downtime per day 1m 26.4s 99.99% availability - four 9s Duration Acceptable downtime Downtime per year 52min 35.7s Downtime per month 4m 23s Downtime per week 1m 5s Downtime per day 8.6s Availability in parallel vs in sequence If a service consists of multiple components prone to failure, the service's overall availability depends on whether the components are in sequence or in parallel. In sequence Overall availability decreases when two components with availability < 100% are in sequence: Availability (Total) = Availability (Foo) * Availability (Bar) If both Foo and Bar each had 99.9% availability, their total availability in sequence would be 99.8%. In parallel Overall availability increases when two components with availability < 100% are in parallel: Availability (Total) = 1 - (1 - Availability (Foo)) * (1 - Availability (Bar)) If both Foo and Bar each had 99.9% availability, their total availability in parallel would be 99.9999%."
+  },
+  {
+    "title": "Availability patterns: The picture",
+    "kind": "Lesson",
+    "href": "#/learn/availability-patterns/visualize",
+    "text": "The replication diagram shows writes reaching the master and copies reaching read replicas; the failover scene shows a replica taking over."
+  },
+  {
+    "title": "Availability patterns: Why it exists",
+    "kind": "Lesson",
+    "href": "#/learn/availability-patterns/why",
+    "text": "A single server is a single point of failure. Standby servers provide somewhere to move traffic, and replication provides copies of the data. The primer measures availability as uptime: components in sequence multiply availability, while components in parallel reduce the chance that both fail. More redundancy adds hardware and complexity."
+  },
+  {
+    "title": "Availability patterns: When to use it",
+    "kind": "Lesson",
+    "href": "#/learn/availability-patterns/when",
+    "text": "Use active-passive when only one server should handle traffic and takeover downtime is acceptable. Use active-active when both servers should share load. Add replication when data must survive a node failure. Choose hot or cold standby according to how much downtime the service can accept."
+  },
+  {
+    "title": "Availability patterns: A real example",
+    "kind": "Lesson",
+    "href": "#/learn/availability-patterns/example",
+    "text": "The Pastebin solution includes SQL write master-slave failover and replication. This gives writes a primary node and copies data to other nodes; if the primary fails, another can take over. Writes not replicated before failure can still be lost. For two 99.9% components, the primer calculates 99.8% availability in sequence and 99.9999% in parallel."
+  },
+  {
+    "title": "Availability patterns: Read more",
+    "kind": "Lesson",
+    "href": "#/learn/availability-patterns/resources",
+    "text": "Scalability, availability, stability, patterns Multi-master replication The System Design Primer, Pastebin solution"
+  },
+  {
+    "title": "Domain name system: Key points",
+    "kind": "Lesson",
+    "href": "#/learn/domain-name-system/keypoints",
+    "text": "DNS translates a domain name into an IP address. Authoritative servers are arranged in a hierarchy. DNS servers, browsers and operating systems cache answers. Caching speeds lookups but can return stale answers."
+  },
+  {
+    "title": "Domain name system: What it is",
+    "kind": "Lesson",
+    "href": "#/learn/domain-name-system/explain",
+    "text": "DNS is the naming system that lets people use names such as www.example.com instead of IP addresses. A resolver starts a lookup, and the answer tells the client which address to contact. Records can also identify mail servers or point one name to another."
+  },
+  {
+    "title": "Domain name system: How it works",
+    "kind": "Lesson",
+    "href": "#/learn/domain-name-system/how",
+    "text": "Your router or ISP tells your device which DNS server to contact. The resolver follows the hierarchy until it gets an answer. DNS servers cache mappings, and the browser or operating system may also cache them. The record's time to live, or TTL, limits how long an answer can be reused. Common records include A for an address, MX for mail and CNAME for an alias."
   },
   {
     "title": "Domain name system: Domain name system",
@@ -138,10 +480,52 @@
     "text": "Accessing a DNS server introduces a slight delay, although mitigated by caching described above. DNS server management could be complex and is generally managed by governments, ISPs, and large companies . DNS services have recently come under DDoS attack , preventing users from accessing websites such as Twitter without knowing Twitter's IP address(es)."
   },
   {
-    "title": "Domain name system: Source(s) and further reading",
+    "title": "Domain name system: The picture",
     "kind": "Lesson",
-    "href": "#/learn/domain-name-system/sources-and-further-reading",
-    "text": "DNS architecture .aspx) Wikipedia DNS articles"
+    "href": "#/learn/domain-name-system/visualize",
+    "text": "The DNS scene follows a name from the browser through resolvers to the authoritative server."
+  },
+  {
+    "title": "Domain name system: Why it exists",
+    "kind": "Lesson",
+    "href": "#/learn/domain-name-system/why",
+    "text": "DNS separates a service's public name from the IP addresses behind it. That makes names easier to remember and allows managed services to route users by weight, latency or location. Caching avoids a full lookup every time. The cost is lookup delay, operational complexity and exposure to attacks; an unavailable DNS service can make a site unreachable even when its servers are healthy."
+  },
+  {
+    "title": "Domain name system: When to use it",
+    "kind": "Lesson",
+    "href": "#/learn/domain-name-system/when",
+    "text": "Use DNS for public names and for routing users among endpoints. Choose routing rules that match your needs, such as taking a server out of rotation during maintenance. Remember that cached answers may delay a change until their TTL expires."
+  },
+  {
+    "title": "Domain name system: A real example",
+    "kind": "Lesson",
+    "href": "#/learn/domain-name-system/example",
+    "text": "Cloudflare and Amazon Route 53 are managed DNS services named in the primer. Weighted round robin can send some users to one cluster and others to another. It can support A/B testing, balance clusters of different sizes or keep traffic away from servers under maintenance."
+  },
+  {
+    "title": "Domain name system: Read more",
+    "kind": "Lesson",
+    "href": "#/learn/domain-name-system/resources",
+    "text": "The System Design Primer, Domain name system"
+  },
+  {
+    "title": "Content delivery network: Key points",
+    "kind": "Lesson",
+    "href": "#/learn/content-delivery-network/keypoints",
+    "text": "A CDN serves content from proxy servers near users. It reduces user latency and origin server load. Push CDNs receive content when it changes. Pull CDNs fetch content on the first request. TTL limits caching time, but content can still be stale."
+  },
+  {
+    "title": "Content delivery network: What it is",
+    "kind": "Lesson",
+    "href": "#/learn/content-delivery-network/explain",
+    "text": "A content delivery network is a distributed set of proxy servers that cache and serve web content. Static HTML, CSS, JavaScript, photos and videos are common uses. DNS resolution directs the client to a CDN server, and some CDNs can also handle dynamic content."
+  },
+  {
+    "title": "Content delivery network: How it works",
+    "kind": "Lesson",
+    "href": "#/learn/content-delivery-network/how",
+    "text": "In a push CDN, you upload new or changed content and rewrite URLs to point at the CDN. You control when content expires. In a pull CDN, content stays on your origin server until the first user requests it through the CDN. That first request is slower while the edge server fetches and caches the content. A TTL controls how long it stays cached."
   },
   {
     "title": "Content delivery network: Content delivery network",
@@ -168,10 +552,52 @@
     "text": "CDN costs could be significant depending on traffic, although this should be weighed with additional costs you would incur not using a CDN. Content might be stale if it is updated before the TTL expires it. CDNs require changing URLs for static content to point to the CDN."
   },
   {
-    "title": "Content delivery network: Source(s) and further reading",
+    "title": "Content delivery network: The picture",
     "kind": "Lesson",
-    "href": "#/learn/content-delivery-network/sources-and-further-reading",
-    "text": "Globally distributed content delivery The differences between push and pull CDNs Wikipedia"
+    "href": "#/learn/content-delivery-network/visualize",
+    "text": "The CDN diagram shows an edge cache hit returning nearby and a miss fetching from the origin; the scene makes the distance visible."
+  },
+  {
+    "title": "Content delivery network: Why it exists",
+    "kind": "Lesson",
+    "href": "#/learn/content-delivery-network/why",
+    "text": "Nearby servers shorten the path between the user and the content. Requests answered by the CDN no longer consume origin server capacity. Push CDNs avoid repeated origin fetches but require more CDN storage. Pull CDNs keep less content at the edge, but expired files can be fetched again even when they have not changed."
+  },
+  {
+    "title": "Content delivery network: When to use it",
+    "kind": "Lesson",
+    "href": "#/learn/content-delivery-network/when",
+    "text": "Use a push CDN for a small set of files or content that changes rarely. Use a pull CDN for heavy traffic, where only recently requested files need to stay cached. Weigh CDN cost against the origin capacity you would otherwise need."
+  },
+  {
+    "title": "Content delivery network: A real example",
+    "kind": "Lesson",
+    "href": "#/learn/content-delivery-network/example",
+    "text": "The primer uses static site files, photos and videos as typical CDN content. Amazon CloudFront is its example of a CDN that also supports dynamic content. Serving those files from nearby edge servers lets the origin focus on requests the CDN cannot answer."
+  },
+  {
+    "title": "Content delivery network: Read more",
+    "kind": "Lesson",
+    "href": "#/learn/content-delivery-network/resources",
+    "text": "The System Design Primer, Content delivery network The System Design Primer, Push and pull CDNs"
+  },
+  {
+    "title": "Load balancer: Key points",
+    "kind": "Lesson",
+    "href": "#/learn/load-balancer/keypoints",
+    "text": "Load balancers spread requests across application servers or databases. Health checks keep traffic away from unhealthy servers. Routing can use load, sessions, network details or request content. Layer 7 routing is flexible; layer 4 uses fewer resources. Active-passive or active-active balancers avoid relying on one."
+  },
+  {
+    "title": "Load balancer: What it is",
+    "kind": "Lesson",
+    "href": "#/learn/load-balancer/explain",
+    "text": "A load balancer sits between clients and computing resources. It selects a server for each incoming request, waits for the response and returns that response to the right client. Software balancers such as HAProxy and hardware appliances are both options."
+  },
+  {
+    "title": "Load balancer: How it works",
+    "kind": "Lesson",
+    "href": "#/learn/load-balancer/how",
+    "text": "The balancer applies a routing rule such as round robin, least loaded or session persistence. Round robin spreads requests in order, while weighted round robin gives some servers more requests. Health checks stop traffic going to unhealthy servers. Layer 4 routing uses source and destination IP addresses and ports, not packet contents. Layer 7 can inspect headers, messages and cookies, terminate traffic and open a new connection to the chosen server."
   },
   {
     "title": "Load balancer: Load balancer",
@@ -195,7 +621,55 @@
     "title": "Load balancer: Horizontal scaling",
     "kind": "Lesson",
     "href": "#/learn/load-balancer/horizontal-scaling",
-    "text": "Load balancers can also help with horizontal scaling, improving performance and availability. Scaling out using commodity machines is more cost efficient and results in higher availability than scaling up a single server on more expensive hardware, called Vertical Scaling . It is also easier to hire for talent working on commodity hardware than it is for specialized enterprise systems. Disadvantage(s): horizontal scaling Scaling horizontally introduces complexity and involves cloning servers Servers should be stateless: they should not contain any user-related data like sessions or profile pictures Sessions can be stored in a centralized data store such as a database (SQL, NoSQL) or a persistent cache (Redis, Memcached) Downstream servers such as caches and databases need to handle more simultaneous connections as upstream servers scale out Disadvantage(s): load balancer The load balancer can become a performance bottleneck if it does not have enough resources or if it is not configured properly. Introducing a load balancer to help eliminate a single point of failure results in increased complexity. A single load balancer is a single point of failure, configuring multiple load balancers further increases complexity. Source(s) and further reading NGINX architecture HAProxy architecture guide Scalability Wikipedia ) Layer 4 load balancing Layer 7 load balancing ELB listener config"
+    "text": "Load balancers can also help with horizontal scaling, improving performance and availability. Scaling out using commodity machines is more cost efficient and results in higher availability than scaling up a single server on more expensive hardware, called Vertical Scaling . It is also easier to hire for talent working on commodity hardware than it is for specialized enterprise systems. Disadvantage(s): horizontal scaling Scaling horizontally introduces complexity and involves cloning servers Servers should be stateless: they should not contain any user-related data like sessions or profile pictures Sessions can be stored in a centralized data store such as a database (SQL, NoSQL) or a persistent cache (Redis, Memcached) Downstream servers such as caches and databases need to handle more simultaneous connections as upstream servers scale out Disadvantage(s): load balancer The load balancer can become a performance bottleneck if it does not have enough resources or if it is not configured properly. Introducing a load balancer to help eliminate a single point of failure results in increased complexity. A single load balancer is a single point of failure, configuring multiple load balancers further increases complexity."
+  },
+  {
+    "title": "Load balancer: The picture",
+    "kind": "Lesson",
+    "href": "#/learn/load-balancer/visualize",
+    "text": "Three clients send requests through one load balancer to servers A, B and C. Server C is slower, and a server can be taken out of service."
+  },
+  {
+    "title": "Load balancer: Why it exists",
+    "kind": "Lesson",
+    "href": "#/learn/load-balancer/why",
+    "text": "Spreading requests prevents one resource from being overloaded and supports horizontal scaling with more servers. Removing unhealthy servers helps availability. SSL termination moves encryption work away from backends, and session persistence can keep a client on the same instance. The trade-offs are extra complexity and a possible bottleneck if the balancer itself is undersized or misconfigured."
+  },
+  {
+    "title": "Load balancer: When to use it",
+    "kind": "Lesson",
+    "href": "#/learn/load-balancer/when",
+    "text": "Use a load balancer when several servers perform the same job, and size it for the traffic it will handle. Choose layer 4 when simple transport-level routing and lower resource use matter. Choose layer 7 when routing by request details matters. Keep backends stateless or store sessions in a shared database or persistent cache."
+  },
+  {
+    "title": "Load balancer: A real example",
+    "kind": "Lesson",
+    "href": "#/learn/load-balancer/example",
+    "text": "The primer's layer 7 example sends video requests to servers that host videos and billing requests to security-hardened servers. Those servers perform different work, so inspecting the request lets the balancer route traffic that simple packet-level forwarding cannot distinguish."
+  },
+  {
+    "title": "Load balancer: Read more",
+    "kind": "Lesson",
+    "href": "#/learn/load-balancer/resources",
+    "text": "The System Design Primer, Load balancer The System Design Primer, Horizontal scaling NGINX architecture HAProxy architecture guide Scalability Wikipedia ) Layer 4 load balancing Layer 7 load balancing ELB listener config"
+  },
+  {
+    "title": "Reverse proxy (web server): Key points",
+    "kind": "Lesson",
+    "href": "#/learn/reverse-proxy-web-server/keypoints",
+    "text": "A reverse proxy gives public clients one entry point to internal services. It forwards requests and returns the backend's response. It can terminate SSL, compress, cache and serve static content. It hides backend servers and can block IPs or limit connections. It is useful with one server; load balancing fits multiple servers."
+  },
+  {
+    "title": "Reverse proxy (web server): What it is",
+    "kind": "Lesson",
+    "href": "#/learn/reverse-proxy-web-server/explain",
+    "text": "A reverse proxy is a web server that presents a unified interface for internal services. A client sends a request to the proxy, which forwards it to a server that can fulfill it. The proxy then returns that server's response to the client."
+  },
+  {
+    "title": "Reverse proxy (web server): How it works",
+    "kind": "Lesson",
+    "href": "#/learn/reverse-proxy-web-server/how",
+    "text": "The proxy can apply controls such as IP blocklists and per-client connection limits. It can terminate SSL, compress responses or return cached content. It can also serve static HTML, CSS, JavaScript, photos and videos directly. For other requests, it forwards the request to a backend server and relays the response."
   },
   {
     "title": "Reverse proxy (web server): Reverse proxy (web server)",
@@ -216,10 +690,52 @@
     "text": "Introducing a reverse proxy results in increased complexity. A single reverse proxy is a single point of failure, configuring multiple reverse proxies (ie a failover ) further increases complexity."
   },
   {
-    "title": "Reverse proxy (web server): Source(s) and further reading",
+    "title": "Reverse proxy (web server): The picture",
     "kind": "Lesson",
-    "href": "#/learn/reverse-proxy-web-server/sources-and-further-reading",
-    "text": "Reverse proxy vs load balancer NGINX architecture HAProxy architecture guide Wikipedia"
+    "href": "#/learn/reverse-proxy-web-server/visualize",
+    "text": "The internet client sends requests and responses through a public reverse proxy. It hides the backend servers that handle those requests."
+  },
+  {
+    "title": "Reverse proxy (web server): Why it exists",
+    "kind": "Lesson",
+    "href": "#/learn/reverse-proxy-web-server/why",
+    "text": "The proxy centralizes public-facing work and hides backend details. Clients see only its IP address, so servers can be scaled or reconfigured without changing what clients contact. SSL termination, compression, caching and static serving can reduce work for application servers. The costs are added complexity and a single point of failure unless failover is configured."
+  },
+  {
+    "title": "Reverse proxy (web server): When to use it",
+    "kind": "Lesson",
+    "href": "#/learn/reverse-proxy-web-server/when",
+    "text": "Use a reverse proxy even with one web or application server when you want these controls in one place. With multiple servers serving the same function, it can also load balance between them. Choose a redundant setup when the proxy must not become a single point of failure."
+  },
+  {
+    "title": "Reverse proxy (web server): A real example",
+    "kind": "Lesson",
+    "href": "#/learn/reverse-proxy-web-server/example",
+    "text": "In the primer's Pastebin design, the web server runs as a reverse proxy. It forwards paste creation requests to the Write API and paste reads to the Read API. This provides one public entry point while clients avoid contacting either internal API directly."
+  },
+  {
+    "title": "Reverse proxy (web server): Read more",
+    "kind": "Lesson",
+    "href": "#/learn/reverse-proxy-web-server/resources",
+    "text": "The System Design Primer, Reverse proxy (web server) The System Design Primer, Load balancer vs reverse proxy The System Design Primer, Pastebin solution"
+  },
+  {
+    "title": "Application layer: Key points",
+    "kind": "Lesson",
+    "href": "#/learn/application-layer/keypoints",
+    "text": "Separate web request handling from application business logic. Scale and configure the two layers independently. Small services can own one business capability and deploy independently. Service discovery tracks names, addresses, ports and health. Independent services add deployment and operational complexity."
+  },
+  {
+    "title": "Application layer: What it is",
+    "kind": "Lesson",
+    "href": "#/learn/application-layer/explain",
+    "text": "The application layer, also called the platform layer, runs business logic behind the web layer. The web layer receives and routes requests; application services perform the work. Separating them lets each layer scale for its own workload."
+  },
+  {
+    "title": "Application layer: How it works",
+    "kind": "Lesson",
+    "href": "#/learn/application-layer/how",
+    "text": "A web server forwards a request to an application server. Adding an API can mean adding application servers without adding web servers. Application workers can also run expensive work asynchronously. Microservices take the separation further: each service runs its own process and communicates through a lightweight interface. Service discovery keeps a registry of names, addresses and ports, while health checks help detect failed services."
   },
   {
     "title": "Application layer: Application layer",
@@ -246,10 +762,52 @@
     "text": "Adding an application layer with loosely coupled services requires a different approach from an architectural, operations, and process viewpoint (vs a monolithic system). Microservices can add complexity in terms of deployments and operations."
   },
   {
-    "title": "Application layer: Source(s) and further reading",
+    "title": "Application layer: The picture",
     "kind": "Lesson",
-    "href": "#/learn/application-layer/sources-and-further-reading",
-    "text": "Intro to architecting systems for scale Crack the system design interview Service oriented architecture Introduction to Zookeeper Here's what you need to know about building microservices"
+    "href": "#/learn/application-layer/visualize",
+    "text": "The services diagram shows a gateway routing a call to a service and service discovery choosing an instance."
+  },
+  {
+    "title": "Application layer: Why it exists",
+    "kind": "Lesson",
+    "href": "#/learn/application-layer/why",
+    "text": "Separating responsibilities lets teams change and scale business logic without changing the web tier. Small services with clear ownership support faster planning and independent releases. A discovery registry avoids hard-coding the address of every service. The cost is a different architecture and operations model, with more deployments to manage."
+  },
+  {
+    "title": "Application layer: When to use it",
+    "kind": "Lesson",
+    "href": "#/learn/application-layer/when",
+    "text": "Use a separate application layer when web traffic and business work need different capacity or configuration. Consider microservices when independent deployment and clear service ownership matter enough to justify the overhead. A monolith may be simpler when the system is small and the split adds little value."
+  },
+  {
+    "title": "Application layer: A real example",
+    "kind": "Lesson",
+    "href": "#/learn/application-layer/example",
+    "text": "The primer suggests Pinterest services for user profiles, followers, feeds, search and photo uploads. In the Twitter solution, the web server sends requests to write, read, search and timeline services. This separates public request handling from each service's business work."
+  },
+  {
+    "title": "Application layer: Read more",
+    "kind": "Lesson",
+    "href": "#/learn/application-layer/resources",
+    "text": "The System Design Primer, Application layer The System Design Primer, Twitter timeline and search"
+  },
+  {
+    "title": "Database: Key points",
+    "kind": "Lesson",
+    "href": "#/learn/database/keypoints",
+    "text": "SQL stores structured, relational data in tables. ACID transactions make related changes atomic, consistent, isolated and durable. Replication scales reads but adds lag and failover work. Federation splits by function; sharding splits data within a function. NoSQL covers non-relational models, with application-managed joins and often no true ACID transactions."
+  },
+  {
+    "title": "Database: What it is",
+    "kind": "Lesson",
+    "href": "#/learn/database/explain",
+    "text": "A database is the durable store for application data. Relational databases organize records in tables and use transactions. NoSQL covers key-value, document, wide-column and graph stores, often with flexible schemas, application-managed joins and eventual consistency."
+  },
+  {
+    "title": "Database: How it works",
+    "kind": "Lesson",
+    "href": "#/learn/database/how",
+    "text": "SQL tuning starts with benchmarks and profiles, then improves schema, indexes and queries. Master-slave replication sends writes to one primary and copies them to read replicas. Federation separates functions such as users, forums and products into different databases. Sharding distributes one dataset, such as users, across databases. Denormalization keeps redundant copies to avoid expensive joins. Choose SQL for structured data, relationships and transactions; choose NoSQL for flexible or non-relational data and very data-intensive workloads."
   },
   {
     "title": "Database: Database",
@@ -267,31 +825,31 @@
     "title": "Database: Master-master replication",
     "kind": "Lesson",
     "href": "#/learn/database/master-master-replication",
-    "text": "Both masters serve reads and writes and coordinate with each other on writes. If either master goes down, the system can continue to operate with both reads and writes. Scalability, availability, stability, patterns Disadvantage(s): master-master replication You'll need a load balancer or you'll need to make changes to your application logic to determine where to write. Most master-master systems are either loosely consistent (violating ACID) or have increased write latency due to synchronization. Conflict resolution comes more into play as more write nodes are added and as latency increases. See Disadvantage(s): replication for points related to both master-slave and master-master. Disadvantage(s): replication There is a potential for loss of data if the master fails before any newly written data can be replicated to other nodes. Writes are replayed to the read replicas. If there are a lot of writes, the read replicas can get bogged down with replaying writes and can't do as many reads. The more read slaves, the more you have to replicate, which leads to greater replication lag. On some systems, writing to the master can spawn multiple threads to write in parallel, whereas read replicas only support writing sequentially with a single thread. Replication adds more hardware and additional complexity. Source(s) and further reading: replication Scalability, availability, stability, patterns Multi-master replication"
+    "text": "Both masters serve reads and writes and coordinate with each other on writes. If either master goes down, the system can continue to operate with both reads and writes. Scalability, availability, stability, patterns Disadvantage(s): master-master replication You'll need a load balancer or you'll need to make changes to your application logic to determine where to write. Most master-master systems are either loosely consistent (violating ACID) or have increased write latency due to synchronization. Conflict resolution comes more into play as more write nodes are added and as latency increases. See Disadvantage(s): replication for points related to both master-slave and master-master. Disadvantage(s): replication There is a potential for loss of data if the master fails before any newly written data can be replicated to other nodes. Writes are replayed to the read replicas. If there are a lot of writes, the read replicas can get bogged down with replaying writes and can't do as many reads. The more read slaves, the more you have to replicate, which leads to greater replication lag. On some systems, writing to the master can spawn multiple threads to write in parallel, whereas read replicas only support writing sequentially with a single thread. Replication adds more hardware and additional complexity."
   },
   {
     "title": "Database: Federation",
     "kind": "Lesson",
     "href": "#/learn/database/federation",
-    "text": "Scaling up to your first 10 million users Federation (or functional partitioning) splits up databases by function. For example, instead of a single, monolithic database, you could have three databases: forums , users , and products , resulting in less read and write traffic to each database and therefore less replication lag. Smaller databases result in more data that can fit in memory, which in turn results in more cache hits due to improved cache locality. With no single central master serializing writes you can write in parallel, increasing throughput. Disadvantage(s): federation Federation is not effective if your schema requires huge functions or tables. You'll need to update your application logic to determine which database to read and write. Joining data from two databases is more complex with a server link . Federation adds more hardware and additional complexity. Source(s) and further reading: federation Scaling up to your first 10 million users"
+    "text": "Scaling up to your first 10 million users Federation (or functional partitioning) splits up databases by function. For example, instead of a single, monolithic database, you could have three databases: forums , users , and products , resulting in less read and write traffic to each database and therefore less replication lag. Smaller databases result in more data that can fit in memory, which in turn results in more cache hits due to improved cache locality. With no single central master serializing writes you can write in parallel, increasing throughput. Disadvantage(s): federation Federation is not effective if your schema requires huge functions or tables. You'll need to update your application logic to determine which database to read and write. Joining data from two databases is more complex with a server link . Federation adds more hardware and additional complexity."
   },
   {
     "title": "Database: Sharding",
     "kind": "Lesson",
     "href": "#/learn/database/sharding",
-    "text": "Scalability, availability, stability, patterns Sharding distributes data across different databases such that each database can only manage a subset of the data. Taking a users database as an example, as the number of users increases, more shards are added to the cluster. Similar to the advantages of federation , sharding results in less read and write traffic, less replication, and more cache hits. Index size is also reduced, which generally improves performance with faster queries. If one shard goes down, the other shards are still operational, although you'll want to add some form of replication to avoid data loss. Like federation, there is no single central master serializing writes, allowing you to write in parallel with increased throughput. Common ways to shard a table of users is either through the user's last name initial or the user's geographic location. Disadvantage(s): sharding You'll need to update your application logic to work with shards, which could result in complex SQL queries. Data distribution can become lopsided in a shard. For example, a set of power users on a shard could result in increased load to that shard compared to others. Rebalancing adds additional complexity. A sharding function based on consistent hashing can reduce the amount of transferred data. Joining data from multiple shards is more complex. Sharding adds more hardware and additional complexity. Source(s) and further reading: sharding The coming of the shard Shard database architecture ) Consistent hashing"
+    "text": "Scalability, availability, stability, patterns Sharding distributes data across different databases such that each database can only manage a subset of the data. Taking a users database as an example, as the number of users increases, more shards are added to the cluster. Similar to the advantages of federation , sharding results in less read and write traffic, less replication, and more cache hits. Index size is also reduced, which generally improves performance with faster queries. If one shard goes down, the other shards are still operational, although you'll want to add some form of replication to avoid data loss. Like federation, there is no single central master serializing writes, allowing you to write in parallel with increased throughput. Common ways to shard a table of users is either through the user's last name initial or the user's geographic location. Disadvantage(s): sharding You'll need to update your application logic to work with shards, which could result in complex SQL queries. Data distribution can become lopsided in a shard. For example, a set of power users on a shard could result in increased load to that shard compared to others. Rebalancing adds additional complexity. A sharding function based on consistent hashing can reduce the amount of transferred data. Joining data from multiple shards is more complex. Sharding adds more hardware and additional complexity."
   },
   {
     "title": "Database: Denormalization",
     "kind": "Lesson",
     "href": "#/learn/database/denormalization",
-    "text": "Denormalization attempts to improve read performance at the expense of some write performance. Redundant copies of the data are written in multiple tables to avoid expensive joins. Some RDBMS such as PostgreSQL and Oracle support materialized views which handle the work of storing redundant information and keeping redundant copies consistent. Once data becomes distributed with techniques such as federation and sharding , managing joins across data centers further increases complexity. Denormalization might circumvent the need for such complex joins. In most systems, reads can heavily outnumber writes 100:1 or even 1000:1. A read resulting in a complex database join can be very expensive, spending a significant amount of time on disk operations. Disadvantage(s): denormalization Data is duplicated. Constraints can help redundant copies of information stay in sync, which increases complexity of the database design. A denormalized database under heavy write load might perform worse than its normalized counterpart. Source(s) and further reading: denormalization Denormalization"
+    "text": "Denormalization attempts to improve read performance at the expense of some write performance. Redundant copies of the data are written in multiple tables to avoid expensive joins. Some RDBMS such as PostgreSQL and Oracle support materialized views which handle the work of storing redundant information and keeping redundant copies consistent. Once data becomes distributed with techniques such as federation and sharding , managing joins across data centers further increases complexity. Denormalization might circumvent the need for such complex joins. In most systems, reads can heavily outnumber writes 100:1 or even 1000:1. A read resulting in a complex database join can be very expensive, spending a significant amount of time on disk operations. Disadvantage(s): denormalization Data is duplicated. Constraints can help redundant copies of information stay in sync, which increases complexity of the database design. A denormalized database under heavy write load might perform worse than its normalized counterpart."
   },
   {
     "title": "Database: SQL tuning",
     "kind": "Lesson",
     "href": "#/learn/database/sql-tuning",
-    "text": "SQL tuning is a broad topic and many books have been written as reference. It's important to benchmark and profile to simulate and uncover bottlenecks. Benchmark - Simulate high-load situations with tools such as ab . Profile - Enable tools such as the slow query log to help track performance issues. Benchmarking and profiling might point you to the following optimizations. Tighten up the schema MySQL dumps to disk in contiguous blocks for fast access. Use CHAR instead of VARCHAR for fixed-length fields. CHAR effectively allows for fast, random access, whereas with VARCHAR , you must find the end of a string before moving onto the next one. Use TEXT for large blocks of text such as blog posts. TEXT also allows for boolean searches. Using a TEXT field results in storing a pointer on disk that is used to locate the text block. Use INT for larger numbers up to 2^32 or 4 billion. Use DECIMAL for currency to avoid floating point representation errors. Avoid storing large BLOBS , store the location of where to get the object instead. VARCHAR(255) is the largest number of characters that can be counted in an 8 bit number, often maximizing the use of a byte in some RDBMS. Set the NOT NULL constraint where applicable to improve search performance . Use good indices Columns that you are querying ( SELECT , GROUP BY , ORDER BY , JOIN ) could be faster with indices. Indices are usually represented as self-balancing B-tree that keeps data sorted and allows searches, sequential access, insertions, and deletions in logarithmic time. Placing an index can keep the data in memory, requiring more space. Writes could also be slower since the index also needs to be updated. When loading large amounts of data, it might be faster to disable indices, load the data, then rebuild the indices. Avoid expensive joins Denormalize where performance demands it. Partition tables Break up a table by putting hot spots in a separate table to help keep it in memory. Tune the query cache In some cases, the query cache could lead to performance issues . Source(s) and further reading: SQL tuning Tips for optimizing MySQL queries Is there a good reason i see VARCHAR(255) used so often? How do null values affect performance? Slow query log"
+    "text": "SQL tuning is a broad topic and many books have been written as reference. It's important to benchmark and profile to simulate and uncover bottlenecks. Benchmark - Simulate high-load situations with tools such as ab . Profile - Enable tools such as the slow query log to help track performance issues. Benchmarking and profiling might point you to the following optimizations. Tighten up the schema MySQL dumps to disk in contiguous blocks for fast access. Use CHAR instead of VARCHAR for fixed-length fields. CHAR effectively allows for fast, random access, whereas with VARCHAR , you must find the end of a string before moving onto the next one. Use TEXT for large blocks of text such as blog posts. TEXT also allows for boolean searches. Using a TEXT field results in storing a pointer on disk that is used to locate the text block. Use INT for larger numbers up to 2^32 or 4 billion. Use DECIMAL for currency to avoid floating point representation errors. Avoid storing large BLOBS , store the location of where to get the object instead. VARCHAR(255) is the largest number of characters that can be counted in an 8 bit number, often maximizing the use of a byte in some RDBMS. Set the NOT NULL constraint where applicable to improve search performance . Use good indices Columns that you are querying ( SELECT , GROUP BY , ORDER BY , JOIN ) could be faster with indices. Indices are usually represented as self-balancing B-tree that keeps data sorted and allows searches, sequential access, insertions, and deletions in logarithmic time. Placing an index can keep the data in memory, requiring more space. Writes could also be slower since the index also needs to be updated. When loading large amounts of data, it might be faster to disable indices, load the data, then rebuild the indices. Avoid expensive joins Denormalize where performance demands it. Partition tables Break up a table by putting hot spots in a separate table to help keep it in memory. Tune the query cache In some cases, the query cache could lead to performance issues ."
   },
   {
     "title": "Database: NoSQL",
@@ -303,31 +861,79 @@
     "title": "Database: Key-value store",
     "kind": "Lesson",
     "href": "#/learn/database/key-value-store",
-    "text": "Abstraction: hash table A key-value store generally allows for O(1) reads and writes and is often backed by memory or SSD. Data stores can maintain keys in lexicographic order , allowing efficient retrieval of key ranges. Key-value stores can allow for storing of metadata with a value. Key-value stores provide high performance and are often used for simple data models or for rapidly-changing data, such as an in-memory cache layer. Since they offer only a limited set of operations, complexity is shifted to the application layer if additional operations are needed. A key-value store is the basis for more complex systems such as a document store, and in some cases, a graph database. Source(s) and further reading: key-value store Key-value database Disadvantages of key-value stores Redis architecture Memcached architecture"
+    "text": "Abstraction: hash table A key-value store generally allows for O(1) reads and writes and is often backed by memory or SSD. Data stores can maintain keys in lexicographic order , allowing efficient retrieval of key ranges. Key-value stores can allow for storing of metadata with a value. Key-value stores provide high performance and are often used for simple data models or for rapidly-changing data, such as an in-memory cache layer. Since they offer only a limited set of operations, complexity is shifted to the application layer if additional operations are needed. A key-value store is the basis for more complex systems such as a document store, and in some cases, a graph database."
   },
   {
     "title": "Database: Document store",
     "kind": "Lesson",
     "href": "#/learn/database/document-store",
-    "text": "Abstraction: key-value store with documents stored as values A document store is centered around documents (XML, JSON, binary, etc), where a document stores all information for a given object. Document stores provide APIs or a query language to query based on the internal structure of the document itself. Note, many key-value stores include features for working with a value's metadata, blurring the lines between these two storage types. Based on the underlying implementation, documents are organized by collections, tags, metadata, or directories. Although documents can be organized or grouped together, documents may have fields that are completely different from each other. Some document stores like MongoDB and CouchDB also provide a SQL-like language to perform complex queries. DynamoDB supports both key-values and documents. Document stores provide high flexibility and are often used for working with occasionally changing data. Source(s) and further reading: document store Document-oriented database MongoDB architecture CouchDB architecture Elasticsearch architecture"
+    "text": "Abstraction: key-value store with documents stored as values A document store is centered around documents (XML, JSON, binary, etc), where a document stores all information for a given object. Document stores provide APIs or a query language to query based on the internal structure of the document itself. Note, many key-value stores include features for working with a value's metadata, blurring the lines between these two storage types. Based on the underlying implementation, documents are organized by collections, tags, metadata, or directories. Although documents can be organized or grouped together, documents may have fields that are completely different from each other. Some document stores like MongoDB and CouchDB also provide a SQL-like language to perform complex queries. DynamoDB supports both key-values and documents. Document stores provide high flexibility and are often used for working with occasionally changing data."
   },
   {
     "title": "Database: Wide column store",
     "kind": "Lesson",
     "href": "#/learn/database/wide-column-store",
-    "text": "SQL & NoSQL, a brief history Abstraction: nested map ColumnFamily> A wide column store's basic unit of data is a column (name/value pair). A column can be grouped in column families (analogous to a SQL table). Super column families further group column families. You can access each column independently with a row key, and columns with the same row key form a row. Each value contains a timestamp for versioning and for conflict resolution. Google introduced Bigtable as the first wide column store, which influenced the open-source HBase often-used in the Hadoop ecosystem, and Cassandra from Facebook. Stores such as BigTable, HBase, and Cassandra maintain keys in lexicographic order, allowing efficient retrieval of selective key ranges. Wide column stores offer high availability and high scalability. They are often used for very large data sets. Source(s) and further reading: wide column store SQL & NoSQL, a brief history Bigtable architecture HBase architecture Cassandra architecture"
+    "text": "SQL & NoSQL, a brief history Abstraction: nested map ColumnFamily> A wide column store's basic unit of data is a column (name/value pair). A column can be grouped in column families (analogous to a SQL table). Super column families further group column families. You can access each column independently with a row key, and columns with the same row key form a row. Each value contains a timestamp for versioning and for conflict resolution. Google introduced Bigtable as the first wide column store, which influenced the open-source HBase often-used in the Hadoop ecosystem, and Cassandra from Facebook. Stores such as BigTable, HBase, and Cassandra maintain keys in lexicographic order, allowing efficient retrieval of selective key ranges. Wide column stores offer high availability and high scalability. They are often used for very large data sets."
   },
   {
     "title": "Database: Graph database",
     "kind": "Lesson",
     "href": "#/learn/database/graph-database",
-    "text": "Graph database Abstraction: graph In a graph database, each node is a record and each arc is a relationship between two nodes. Graph databases are optimized to represent complex relationships with many foreign keys or many-to-many relationships. Graphs databases offer high performance for data models with complex relationships, such as a social network. They are relatively new and are not yet widely-used; it might be more difficult to find development tools and resources. Many graphs can only be accessed with REST APIs . Source(s) and further reading: graph Graph database Neo4j FlockDB Source(s) and further reading: NoSQL Explanation of base terminology NoSQL databases a survey and decision guidance Scalability Introduction to NoSQL NoSQL patterns"
+    "text": "Graph database Abstraction: graph In a graph database, each node is a record and each arc is a relationship between two nodes. Graph databases are optimized to represent complex relationships with many foreign keys or many-to-many relationships. Graphs databases offer high performance for data models with complex relationships, such as a social network. They are relatively new and are not yet widely-used; it might be more difficult to find development tools and resources. Many graphs can only be accessed with REST APIs ."
   },
   {
     "title": "Database: SQL or NoSQL",
     "kind": "Lesson",
     "href": "#/learn/database/sql-or-nosql",
-    "text": "Transitioning from RDBMS to NoSQL Reasons for SQL : Structured data Strict schema Relational data Need for complex joins Transactions Clear patterns for scaling More established: developers, community, code, tools, etc Lookups by index are very fast Reasons for NoSQL : Semi-structured data Dynamic or flexible schema Non-relational data No need for complex joins Store many TB (or PB) of data Very data intensive workload Very high throughput for IOPS Sample data well-suited for NoSQL: Rapid ingest of clickstream and log data Leaderboard or scoring data Temporary data, such as a shopping cart Frequently accessed ('hot') tables Metadata/lookup tables Source(s) and further reading: SQL or NoSQL Scaling up to your first 10 million users SQL vs NoSQL differences"
+    "text": "Transitioning from RDBMS to NoSQL Reasons for SQL : Structured data Strict schema Relational data Need for complex joins Transactions Clear patterns for scaling More established: developers, community, code, tools, etc Lookups by index are very fast Reasons for NoSQL : Semi-structured data Dynamic or flexible schema Non-relational data No need for complex joins Store many TB (or PB) of data Very data intensive workload Very high throughput for IOPS Sample data well-suited for NoSQL: Rapid ingest of clickstream and log data Leaderboard or scoring data Temporary data, such as a shopping cart Frequently accessed ('hot') tables Metadata/lookup tables"
+  },
+  {
+    "title": "Database: The picture",
+    "kind": "Lesson",
+    "href": "#/learn/database/visualize",
+    "text": "The database diagrams show master-slave replication, active-active masters, federation and sharding as different ways to distribute data."
+  },
+  {
+    "title": "Database: Why it exists",
+    "kind": "Lesson",
+    "href": "#/learn/database/why",
+    "text": "A database protects durable state and gives applications a consistent way to read and update it. SQL transactions keep related changes correct. Replication, federation and sharding spread load as one database becomes a bottleneck. NoSQL offers data models suited to simpler access patterns and large volumes. Each scaling step adds hardware, complexity or consistency trade-offs."
+  },
+  {
+    "title": "Database: When to use it",
+    "kind": "Lesson",
+    "href": "#/learn/database/when",
+    "text": "Use SQL for structured records, strict schemas, complex joins and transactions. Consider NoSQL for semi-structured data, flexible schemas, non-relational records, large datasets or high input/output throughput. Add replicas when reads dominate; federation when functions can separate; sharding when one dataset outgrows a single database. Denormalize only when measured read costs justify slower, duplicated writes."
+  },
+  {
+    "title": "Database: A real example",
+    "kind": "Lesson",
+    "href": "#/learn/database/example",
+    "text": "Pastebin stores paste metadata in SQL and the text in an object store. Twitter keeps user tweets in SQL but uses a memory cache for follower timelines. Its separate user and tweet stores show why one product may need more than one data model."
+  },
+  {
+    "title": "Database: Read more",
+    "kind": "Lesson",
+    "href": "#/learn/database/resources",
+    "text": "The System Design Primer, Database The System Design Primer, Pastebin solution The System Design Primer, Twitter timeline and search Scalability, availability, stability, patterns Multi-master replication Scaling up to your first 10 million users The coming of the shard Shard database architecture ) Consistent hashing Denormalization Tips for optimizing MySQL queries Is there a good reason i see VARCHAR(255) used so often? How do null values affect performance? Slow query log Key-value database Disadvantages of key-value stores Redis architecture Memcached architecture Document-oriented database MongoDB architecture CouchDB architecture Elasticsearch architecture SQL & NoSQL, a brief history Bigtable architecture HBase architecture Cassandra architecture Graph database Neo4j FlockDB Explanation of base terminology NoSQL databases a survey and decision guidance Scalability Introduction to NoSQL NoSQL patterns Scaling up to your first 10 million users SQL vs NoSQL differences"
+  },
+  {
+    "title": "Cache: Key points",
+    "kind": "Lesson",
+    "href": "#/learn/cache/keypoints",
+    "text": "A cache keeps recent results close to avoid repeated work. RAM is fast but limited, so eviction and freshness matter. Cache-aside loads data only after a miss. Write-through keeps cache data fresh but slows writes. Write-behind speeds up writes but risks losing unwritten data."
+  },
+  {
+    "title": "Cache: What it is",
+    "kind": "Lesson",
+    "href": "#/learn/cache/explain",
+    "text": "A cache stores copies of data or results that are expensive to fetch or compute again. It may live on the client, in a reverse proxy, at the database or in an application memory store. Its goal is faster reads and less load on servers and databases."
+  },
+  {
+    "title": "Cache: How it works",
+    "kind": "Lesson",
+    "href": "#/learn/cache/how",
+    "text": "With cache-aside, the application checks the cache, loads a miss from the database, fills the cache and returns the value. Write-through sends updates to the cache, which synchronously writes to the database. Write-behind updates the cache and writes to the database asynchronously. Refresh-ahead updates recently used entries before they expire. Eviction policies such as least recently used remove cold entries; a time-to-live limits staleness."
   },
   {
     "title": "Cache: Cache",
@@ -369,7 +975,55 @@
     "title": "Cache: Refresh-ahead",
     "kind": "Lesson",
     "href": "#/learn/cache/refresh-ahead",
-    "text": "From cache to in-memory data grid You can configure the cache to automatically refresh any recently accessed cache entry prior to its expiration. Refresh-ahead can result in reduced latency vs read-through if the cache can accurately predict which items are likely to be needed in the future. Disadvantage(s): refresh-ahead Not accurately predicting which items are likely to be needed in the future can result in reduced performance than without refresh-ahead. Disadvantage(s): cache Need to maintain consistency between caches and the source of truth such as the database through cache invalidation . Cache invalidation is a difficult problem, there is additional complexity associated with when to update the cache. Need to make application changes such as adding Redis or memcached. Source(s) and further reading From cache to in-memory data grid Scalable system design patterns Introduction to architecting systems for scale Scalability, availability, stability, patterns Scalability AWS ElastiCache strategies Wikipedia )"
+    "text": "From cache to in-memory data grid You can configure the cache to automatically refresh any recently accessed cache entry prior to its expiration. Refresh-ahead can result in reduced latency vs read-through if the cache can accurately predict which items are likely to be needed in the future. Disadvantage(s): refresh-ahead Not accurately predicting which items are likely to be needed in the future can result in reduced performance than without refresh-ahead. Disadvantage(s): cache Need to maintain consistency between caches and the source of truth such as the database through cache invalidation . Cache invalidation is a difficult problem, there is additional complexity associated with when to update the cache. Need to make application changes such as adding Redis or memcached."
+  },
+  {
+    "title": "Cache: The picture",
+    "kind": "Lesson",
+    "href": "#/learn/cache/visualize",
+    "text": "The cache-aside diagram shows the app checking the cache, reading the database on a miss, then filling the cache."
+  },
+  {
+    "title": "Cache: Why it exists",
+    "kind": "Lesson",
+    "href": "#/learn/cache/why",
+    "text": "Caching shortens page loads and absorbs hot items and traffic spikes that would otherwise skew database partitions. Object caching can invalidate an object when its underlying data changes. Query-result caching is simple but harder to invalidate when many queries include changed data. Every strategy balances latency, memory and consistency."
+  },
+  {
+    "title": "Cache: When to use it",
+    "kind": "Lesson",
+    "href": "#/learn/cache/when",
+    "text": "Use caching for repeated reads, expensive computations and uneven traffic. Prefer cache-aside when only requested data should occupy memory. Use write-through when fresh reads justify slower writes and possible wasted cache space. Use write-behind only when write speed matters more than possible data loss and extra complexity. Use refresh-ahead only when future access is predictable."
+  },
+  {
+    "title": "Cache: A real example",
+    "kind": "Lesson",
+    "href": "#/learn/cache/example",
+    "text": "The query cache solution parses a search, checks Redis or Memcached, and computes the result on a miss. An LRU list keeps recent queries and evicts the oldest. Twitter uses a memory cache for home timelines and rebuilds inactive users' timelines from SQL."
+  },
+  {
+    "title": "Cache: Read more",
+    "kind": "Lesson",
+    "href": "#/learn/cache/resources",
+    "text": "The System Design Primer, Cache The System Design Primer, Query cache solution The System Design Primer, Twitter timeline and search From cache to in-memory data grid Scalable system design patterns Introduction to architecting systems for scale Scalability, availability, stability, patterns Scalability AWS ElastiCache strategies Wikipedia )"
+  },
+  {
+    "title": "Asynchronism: Key points",
+    "kind": "Lesson",
+    "href": "#/learn/asynchronism/keypoints",
+    "text": "Move slow work out of the user's request path. Message queues hold jobs for background workers. Task queues can schedule tasks, run them and return results. Workers can signal completion directly or through notification jobs. Bound queues with back pressure when producers outpace workers."
+  },
+  {
+    "title": "Asynchronism: What it is",
+    "kind": "Lesson",
+    "href": "#/learn/asynchronism/explain",
+    "text": "Asynchronism lets work continue without keeping the user's request open. A message queue receives, holds and delivers jobs; a task queue runs tasks with their data and can schedule them. Background workers do the expensive work while the application reports status."
+  },
+  {
+    "title": "Asynchronism: How it works",
+    "kind": "Lesson",
+    "href": "#/learn/asynchronism/how",
+    "text": "The application publishes a job and tells the user it is pending or accepted. A worker takes the job, processes it and signals completion. If the queue grows, back pressure limits its size. Once full, the service can reject new work with a busy response, letting clients retry later. Message and task queues decouple the request path from work whose duration varies."
   },
   {
     "title": "Asynchronism: Asynchronism",
@@ -402,10 +1056,52 @@
     "text": "Use cases such as inexpensive calculations and realtime workflows might be better suited for synchronous operations, as introducing queues can add delays and complexity."
   },
   {
-    "title": "Asynchronism: Source(s) and further reading",
+    "title": "Asynchronism: The picture",
     "kind": "Lesson",
-    "href": "#/learn/asynchronism/sources-and-further-reading",
-    "text": "It's all a numbers game Applying back pressure when overloaded Little's law What is the difference between a message queue and a task queue?"
+    "href": "#/learn/asynchronism/visualize",
+    "text": "The queue diagram shows a queue accepting work immediately while workers process it later; the backpressure scene shows retries when the queue is full."
+  },
+  {
+    "title": "Asynchronism: Why it exists",
+    "kind": "Lesson",
+    "href": "#/learn/asynchronism/why",
+    "text": "Queues shorten request times for expensive operations and let work run at a different rate or time. Periodic aggregation and fan-out are natural background jobs. They also absorb bursts, but only within limits: an unbounded queue can exceed memory and make existing jobs slower. Cheap calculations and real-time interactions may be better served synchronously."
+  },
+  {
+    "title": "Asynchronism: When to use it",
+    "kind": "Lesson",
+    "href": "#/learn/asynchronism/when",
+    "text": "Use a queue for slow, scheduled, bursty or independently scalable work. Use a task queue when jobs need scheduling or computational resources. Keep inexpensive work inline when queue delay and operational complexity outweigh the benefit. Add bounded queues, retry policy and worker capacity when overload is possible."
+  },
+  {
+    "title": "Asynchronism: A real example",
+    "kind": "Lesson",
+    "href": "#/learn/asynchronism/example",
+    "text": "The Mint solution queues transaction extraction, then workers categorize transactions, update monthly spending and notify the user. Pastebin defers non-real-time analytics to MapReduce. Twitter queues follower notifications and separately fans out home timelines."
+  },
+  {
+    "title": "Asynchronism: Read more",
+    "kind": "Lesson",
+    "href": "#/learn/asynchronism/resources",
+    "text": "The System Design Primer, Asynchronism The System Design Primer, Mint.com solution The System Design Primer, Twitter timeline and search"
+  },
+  {
+    "title": "Communication: Key points",
+    "kind": "Lesson",
+    "href": "#/learn/communication/keypoints",
+    "text": "HTTP carries requests and responses between clients and servers. TCP delivers ordered, intact data with retries and flow control. UDP sends datagrams without those reliability guarantees. RPC exposes remote operations that look like local calls. REST exposes resources and commonly serves public APIs."
+  },
+  {
+    "title": "Communication: What it is",
+    "kind": "Lesson",
+    "href": "#/learn/communication/explain",
+    "text": "Communication protocols define how systems exchange data. HTTP is a request-response application protocol that can run over TCP or UDP. TCP is connection-oriented and reliable. UDP is connectionless and more efficient but may lose or reorder datagrams. RPC and REST are two ways to shape service interfaces."
+  },
+  {
+    "title": "Communication: How it works",
+    "kind": "Lesson",
+    "href": "#/learn/communication/how",
+    "text": "An HTTP request names a method and resource; the server returns content and status. TCP establishes a connection, tracks sequence numbers, acknowledges data and retransmits missing packets. UDP sends datagrams without that coordination. RPC stubs marshal arguments for a remote procedure and unmarshal its response. REST uses resource URIs, representations, HTTP verbs and status codes, with stateless and cacheable communication."
   },
   {
     "title": "Communication: Communication",
@@ -417,7 +1113,7 @@
     "title": "Communication: Hypertext transfer protocol (HTTP)",
     "kind": "Lesson",
     "href": "#/learn/communication/hypertext-transfer-protocol-http",
-    "text": "HTTP is a method for encoding and transporting data between a client and a server. It is a request/response protocol: clients issue requests and servers issue responses with relevant content and completion status info about the request. HTTP is self-contained, allowing requests and responses to flow through many intermediate routers and servers that perform load balancing, caching, encryption, and compression. A basic HTTP request consists of a verb (method) and a resource (endpoint). Below are common HTTP verbs: Verb Description Idempotent* Safe Cacheable GET Reads a resource Yes Yes Yes POST Creates a resource or trigger a process that handles data No No Yes if response contains freshness info PUT Creates or replace a resource Yes No No PATCH Partially updates a resource No No Yes if response contains freshness info DELETE Deletes a resource Yes No No *Can be called many times without different outcomes. HTTP is an application layer protocol relying on lower-level protocols such as TCP and UDP . Source(s) and further reading: HTTP What is HTTP? Difference between HTTP and TCP Difference between PUT and PATCH"
+    "text": "HTTP is a method for encoding and transporting data between a client and a server. It is a request/response protocol: clients issue requests and servers issue responses with relevant content and completion status info about the request. HTTP is self-contained, allowing requests and responses to flow through many intermediate routers and servers that perform load balancing, caching, encryption, and compression. A basic HTTP request consists of a verb (method) and a resource (endpoint). Below are common HTTP verbs: Verb Description Idempotent* Safe Cacheable GET Reads a resource Yes Yes Yes POST Creates a resource or trigger a process that handles data No No Yes if response contains freshness info PUT Creates or replace a resource Yes No No PATCH Partially updates a resource No No Yes if response contains freshness info DELETE Deletes a resource Yes No No *Can be called many times without different outcomes. HTTP is an application layer protocol relying on lower-level protocols such as TCP and UDP ."
   },
   {
     "title": "Communication: Transmission control protocol (TCP)",
@@ -429,7 +1125,7 @@
     "title": "Communication: User datagram protocol (UDP)",
     "kind": "Lesson",
     "href": "#/learn/communication/user-datagram-protocol-udp",
-    "text": "How to make a multiplayer game UDP is connectionless. Datagrams (analogous to packets) are guaranteed only at the datagram level. Datagrams might reach their destination out of order or not at all. UDP does not support congestion control. Without the guarantees that TCP support, UDP is generally more efficient. UDP can broadcast, sending datagrams to all devices on the subnet. This is useful with DHCP because the client has not yet received an IP address, thus preventing a way for TCP to stream without the IP address. UDP is less reliable but works well in real time use cases such as VoIP, video chat, streaming, and realtime multiplayer games. Use UDP over TCP when: You need the lowest latency Late data is worse than loss of data You want to implement your own error correction Source(s) and further reading: TCP and UDP Networking for game programming Key differences between TCP and UDP protocols Difference between TCP and UDP Transmission control protocol User datagram protocol Scaling memcache at Facebook"
+    "text": "How to make a multiplayer game UDP is connectionless. Datagrams (analogous to packets) are guaranteed only at the datagram level. Datagrams might reach their destination out of order or not at all. UDP does not support congestion control. Without the guarantees that TCP support, UDP is generally more efficient. UDP can broadcast, sending datagrams to all devices on the subnet. This is useful with DHCP because the client has not yet received an IP address, thus preventing a way for TCP to stream without the IP address. UDP is less reliable but works well in real time use cases such as VoIP, video chat, streaming, and realtime multiplayer games. Use UDP over TCP when: You need the lowest latency Late data is worse than loss of data You want to implement your own error correction"
   },
   {
     "title": "Communication: Remote procedure call (RPC)",
@@ -447,7 +1143,55 @@
     "title": "Communication: RPC and REST calls comparison",
     "kind": "Lesson",
     "href": "#/learn/communication/rpc-and-rest-calls-comparison",
-    "text": "Operation RPC REST Signup POST /signup POST /persons Resign POST /resign{\"personid\": \"1234\"} DELETE /persons/1234 Read a person GET /readPerson?personid=1234 GET /persons/1234 Read a person’s items list GET /readUsersItemsList?personid=1234 GET /persons/1234/items Add an item to a person’s items POST /addItemToUsersItemsList{\"personid\": \"1234\";\"itemid\": \"456\"} POST /persons/1234/items{\"itemid\": \"456\"} Update an item POST /modifyItem{\"itemid\": \"456\";\"key\": \"value\"} PUT /items/456{\"key\": \"value\"} Delete an item POST /removeItem{\"itemid\": \"456\"} DELETE /items/456 Source(s) and further reading: REST and RPC Do you really know why you prefer REST over RPC When are RPC-ish approaches more appropriate than REST? REST vs JSON-RPC Debunking the myths of RPC and REST What are the drawbacks of using REST Crack the system design interview Thrift Why REST for internal use and not RPC"
+    "text": "Operation RPC REST Signup POST /signup POST /persons Resign POST /resign{\"personid\": \"1234\"} DELETE /persons/1234 Read a person GET /readPerson?personid=1234 GET /persons/1234 Read a person’s items list GET /readUsersItemsList?personid=1234 GET /persons/1234/items Add an item to a person’s items POST /addItemToUsersItemsList{\"personid\": \"1234\";\"itemid\": \"456\"} POST /persons/1234/items{\"itemid\": \"456\"} Update an item POST /modifyItem{\"itemid\": \"456\";\"key\": \"value\"} PUT /items/456{\"key\": \"value\"} Delete an item POST /removeItem{\"itemid\": \"456\"} DELETE /items/456"
+  },
+  {
+    "title": "Communication: The picture",
+    "kind": "Lesson",
+    "href": "#/learn/communication/visualize",
+    "text": "The protocol diagram shows HTTP describing the message while TCP or UDP carries its bytes between client and server."
+  },
+  {
+    "title": "Communication: Why it exists",
+    "kind": "Lesson",
+    "href": "#/learn/communication/why",
+    "text": "A shared protocol lets independently built clients and services communicate. TCP protects data when loss or corruption is unacceptable. UDP avoids TCP's delay when stale data is less useful than lost data. RPC fits internal operations; REST gives public clients a uniform resource model. RPC couples clients to operations, while REST can require multiple requests for nested resources."
+  },
+  {
+    "title": "Communication: When to use it",
+    "kind": "Lesson",
+    "href": "#/learn/communication/when",
+    "text": "Use TCP when every byte must arrive intact and in order. Use UDP for low-latency real-time work when loss is preferable to delay. Choose REST for public HTTP APIs organized around resources. Choose RPC for internal operations when a known platform and tighter control justify stronger coupling."
+  },
+  {
+    "title": "Communication: A real example",
+    "kind": "Lesson",
+    "href": "#/learn/communication/example",
+    "text": "The primer's Pastebin and Twitter designs use REST for public APIs and suggest RPC internally. HTTP methods map to resource actions. DNS and real-time media illustrate where connectionless UDP can fit better than TCP's handshakes and retries."
+  },
+  {
+    "title": "Communication: Read more",
+    "kind": "Lesson",
+    "href": "#/learn/communication/resources",
+    "text": "The System Design Primer, Communication protocols The System Design Primer, Pastebin solution The System Design Primer, Twitter timeline and search What is HTTP? Difference between HTTP and TCP Difference between PUT and PATCH Networking for game programming Key differences between TCP and UDP protocols Difference between TCP and UDP Transmission control protocol User datagram protocol Scaling memcache at Facebook Do you really know why you prefer REST over RPC When are RPC-ish approaches more appropriate than REST? REST vs JSON-RPC Debunking the myths of RPC and REST What are the drawbacks of using REST Crack the system design interview Thrift Why REST for internal use and not RPC"
+  },
+  {
+    "title": "Security: Key points",
+    "kind": "Lesson",
+    "href": "#/learn/security/keypoints",
+    "text": "Encrypt data in transit and at rest. Sanitize input to help prevent cross-site scripting. Use parameterized queries to prevent SQL injection. Give each component only the privileges it needs. Expose only required ports and trusted administrative access."
+  },
+  {
+    "title": "Security: What it is",
+    "kind": "Lesson",
+    "href": "#/learn/security/explain",
+    "text": "Security protects data and operations from unauthorized access and hostile input. The primer's baseline covers encryption, safe handling of user input, parameterized database queries and least privilege."
+  },
+  {
+    "title": "Security: How it works",
+    "kind": "Lesson",
+    "href": "#/learn/security/how",
+    "text": "Encryption in transit protects data as it crosses a network; encryption at rest protects stored data. Input sanitization prevents user content from becoming executable markup. Parameterized queries keep data separate from SQL commands. Least privilege limits what each user, service and component can do. Network rules restrict exposed ports and administrative sources."
   },
   {
     "title": "Security: Security",
@@ -456,10 +1200,706 @@
     "text": "This section could use some updates. Consider contributing ! Security is a broad topic. Unless you have considerable experience, a security background, or are applying for a position that requires knowledge of security, you probably won't need to know more than the basics: Encrypt in transit and at rest. Sanitize all user inputs or any input parameters exposed to user to prevent XSS and SQL injection . Use parameterized queries to prevent SQL injection. Use the principle of least privilege ."
   },
   {
-    "title": "Security: Source(s) and further reading",
+    "title": "Security: The picture",
     "kind": "Lesson",
-    "href": "#/learn/security/sources-and-further-reading",
-    "text": "API security checklist Security guide for developers OWASP top ten"
+    "href": "#/learn/security/visualize",
+    "text": "The TLS diagram shows where encrypted traffic ends and which trust boundary protects the internal service."
+  },
+  {
+    "title": "Security: Why it exists",
+    "kind": "Lesson",
+    "href": "#/learn/security/why",
+    "text": "These controls reduce common ways systems lose confidentiality, integrity or availability. Sanitization and parameterized queries address different injection paths, so both matter. Limited privileges contain mistakes or compromise. Opening fewer ports reduces the attack surface. Security is part of each component's design, not only a final review."
+  },
+  {
+    "title": "Security: When to use it",
+    "kind": "Lesson",
+    "href": "#/learn/security/when",
+    "text": "Apply these controls whenever a system accepts user input, stores private data or communicates across a trust boundary. Give services only the data and permissions their task requires. Keep administrative access narrow and review exposed ports as components are added. Start with these basics even when deeper specialist controls are needed."
+  },
+  {
+    "title": "Security: A real example",
+    "kind": "Lesson",
+    "href": "#/learn/security/example",
+    "text": "The primer's AWS scaling design allows HTTP and HTTPS, limits SSH to trusted addresses and prevents unnecessary outbound connections. The Mint example stores a password hash rather than a plain password. Together they show network restriction, safe credential storage and limited access as basic design choices."
+  },
+  {
+    "title": "Security: Read more",
+    "kind": "Lesson",
+    "href": "#/learn/security/resources",
+    "text": "The System Design Primer, Security The System Design Primer, Scaling to millions of users on AWS The System Design Primer, Mint.com solution"
+  },
+  {
+    "title": "Design Pastebin.com (or Bit.ly): Key points",
+    "kind": "Lesson",
+    "href": "#/practice/pastebin/keypoints",
+    "text": "Anonymous users submit text and get a random short link. SQL maps the short link to the paste path; object storage holds the text. The primer assumes ten reads per write, so caching matters. SQL read replicas handle misses, with sharding reserved for heavier write loads."
+  },
+  {
+    "title": "Design Pastebin.com (or Bit.ly): What it is",
+    "kind": "Lesson",
+    "href": "#/practice/pastebin/explain",
+    "text": "Pastebin is a text-sharing service. It gives anonymous users a random link to saved text, supports optional expiration, tracks page views and deletes expired pastes. Accounts, editing, visibility controls and custom links are outside this design."
+  },
+  {
+    "title": "Design Pastebin.com (or Bit.ly): How it works",
+    "kind": "Lesson",
+    "href": "#/practice/pastebin/how",
+    "text": "The write API checks SQL for a duplicate short link, then saves the short link, expiration and paste path in the pastes table. It stores the text in an object store before returning the link. The read API looks up the path, fetches the text and returns an error if the link is missing. Popular reads use a memory cache; misses use SQL replicas. A scheduled scan finds expired rows."
+  },
+  {
+    "title": "Design Pastebin.com (or Bit.ly): The picture",
+    "kind": "Lesson",
+    "href": "#/practice/pastebin/visualize",
+    "text": "The scaled diagram shows client traffic through DNS, CDN and a load balancer to the web tier. Write and read APIs split toward the SQL master and memory cache, with replicas serving database misses."
+  },
+  {
+    "title": "Design Pastebin.com (or Bit.ly): Why it exists",
+    "kind": "Lesson",
+    "href": "#/practice/pastebin/why",
+    "text": "The primer assumes 100 million reads and 10 million writes per month. A cache absorbs popular pastes and uneven traffic, while replicas keep cache misses off the write master. SQL offers indexed lookups and enforced uniqueness. Separating metadata from text avoids putting large text blocks in the relational table. The price is more components and cache invalidation work."
+  },
+  {
+    "title": "Design Pastebin.com (or Bit.ly): When to use it",
+    "kind": "Lesson",
+    "href": "#/practice/pastebin/when",
+    "text": "Use this split when text is written once, read often and reached through an opaque key. Prefer it when reads may spike around a few links. A simple SQL-only design may suffice at low load; add caches, replicas and shards only after benchmarking shows the need."
+  },
+  {
+    "title": "Design Pastebin.com (or Bit.ly): A real example",
+    "kind": "Lesson",
+    "href": "#/practice/pastebin/example",
+    "text": "The primer treats Bit.ly as a similar problem, except Pastebin stores paste contents instead of the original URL. Monthly hit counts can be computed later with MapReduce over web logs. An index on created_at supports expiry cleanup. One proposed generator hashes the IP address and timestamp with MD5, encodes it in base 62 and takes the first seven characters."
+  },
+  {
+    "title": "Design Pastebin.com (or Bit.ly): Read more",
+    "kind": "Lesson",
+    "href": "#/practice/pastebin/resources",
+    "text": "The System Design Primer, Pastebin solution The System Design Primer, Cache The System Design Primer, Relational database management system"
+  },
+  {
+    "title": "Design the Twitter timeline and search: Key points",
+    "kind": "Lesson",
+    "href": "#/practice/twitter/keypoints",
+    "text": "Twitter serves user timelines, home timelines and keyword search. The write path stores a tweet, fans it out and adds it to search. Home timelines keep tweet and user IDs in a memory cache. Fast posting does not mean every follower receives the tweet immediately. Very large followings need a different fan-out strategy."
+  },
+  {
+    "title": "Design the Twitter timeline and search: What it is",
+    "kind": "Lesson",
+    "href": "#/practice/twitter/explain",
+    "text": "This design supports posting, reading personal activity, reading a combined home timeline and searching tweet text. It assumes uneven traffic, fast posting and timeline reads, high availability and a read-heavy service. Firehose streams, visibility filtering and analytics are out of scope."
+  },
+  {
+    "title": "Design the Twitter timeline and search: How it works",
+    "kind": "Lesson",
+    "href": "#/practice/twitter/how",
+    "text": "The write API saves a user's tweet in SQL and calls fan-out. Fan-out finds followers through the user graph, inserts the tweet into their cached home timelines, stores media in an object store, updates search and queues notifications. The read API gets cached IDs, then fetches tweet and user details in batches. Search parses the query and asks the search cluster to rank matching tweets."
+  },
+  {
+    "title": "Design the Twitter timeline and search: The picture",
+    "kind": "Lesson",
+    "href": "#/practice/twitter/visualize",
+    "text": "The scaled diagram shows read, write and search APIs above timeline, fan-out, search, user graph and notification services. Memory holds timeline IDs, SQL stores tweets and object storage holds media."
+  },
+  {
+    "title": "Design the Twitter timeline and search: Why it exists",
+    "kind": "Lesson",
+    "href": "#/practice/twitter/why",
+    "text": "Computing every home timeline at read time would multiply database work. Precomputing it trades memory and write work for fast reads: fan-out does one lookup and insert per follower. Keeping only a few hundred recent tweets and only active users' timelines limits memory. Notifications run through a queue so slow delivery does not block posting. The costs are duplicated timeline data, delayed delivery and extra services to operate."
+  },
+  {
+    "title": "Design the Twitter timeline and search: When to use it",
+    "kind": "Lesson",
+    "href": "#/practice/twitter/when",
+    "text": "Use fan-out for social feeds where many users read content from accounts they follow and timeline reads must be fast. User timelines can stay in SQL because they contain only one user's tweets. Avoid eager fan-out for accounts with millions of followers. Fetch their tweets at read time and merge them with the cached timeline. Reorder results if delayed fan-out changes chronology."
+  },
+  {
+    "title": "Design the Twitter timeline and search: A real example",
+    "kind": "Lesson",
+    "href": "#/practice/twitter/example",
+    "text": "The primer assumes ten follower deliveries per tweet and estimates five billion fan-out deliveries per day. A Redis list can hold each home timeline's tweet_id and user_id pairs. Inactive users' timelines can be rebuilt from SQL when they return. The search cluster may need tweets in memory to keep search latency low."
+  },
+  {
+    "title": "Design the Twitter timeline and search: Read more",
+    "kind": "Lesson",
+    "href": "#/practice/twitter/resources",
+    "text": "The System Design Primer, Twitter timeline and search solution The System Design Primer, Asynchronism The System Design Primer, Cache"
+  },
+  {
+    "title": "Design a web crawler: Key points",
+    "kind": "Lesson",
+    "href": "#/practice/web_crawler/keypoints",
+    "text": "A crawler follows links from seed URLs to discover pages. A priority frontier decides which URL to fetch next. Duplicate URLs and similar page signatures prevent repeated work and cycles. Queues separate crawling from reverse-index and title/snippet generation. Popular searches can be cached instead of repeating the full search."
+  },
+  {
+    "title": "Design a web crawler: What it is",
+    "kind": "Lesson",
+    "href": "#/practice/web_crawler/explain",
+    "text": "A web crawler visits pages, stores their content and extracts links to more pages. This design builds a reverse index from words to pages, plus a static title and snippet for each page. Users then search those results. Anonymous users, fast search and high availability are assumed; personalisation, page rank and search analytics are out of scope."
+  },
+  {
+    "title": "Design a web crawler: How it works",
+    "kind": "Lesson",
+    "href": "#/practice/web_crawler/how",
+    "text": "The crawler takes the highest-priority URL from links_to_crawl , checks its signature against crawled_links and either lowers its priority or fetches it. A new page is queued for reverse indexing and document generation, then recorded with its signature. Discovered links return to the frontier. Duplicate URLs are removed; similar content signatures catch pages at different addresses. Last-crawl timestamps drive regular refresh, with popular sites refreshed more often."
+  },
+  {
+    "title": "Design a web crawler: The picture",
+    "kind": "Lesson",
+    "href": "#/practice/web_crawler/visualize",
+    "text": "The scaled diagram shows crawlers feeding two queues into reverse index and document services. Queries pass through web and query APIs to those services. A memory cache sits above a NoSQL link store."
+  },
+  {
+    "title": "Design a web crawler: Why it exists",
+    "kind": "Lesson",
+    "href": "#/practice/web_crawler/why",
+    "text": "A crawler must cover a large, cyclic web without fetching the same content forever or falling behind. Ranking lets valuable pages run first. Signatures stop near-duplicates from consuming repeated storage and indexing work. Queues let fetching continue while slower index work runs separately. DNS caching and pooled connections reduce repeated network overhead. Freshness, bandwidth, storage growth and duplicate detection are the costs to manage."
+  },
+  {
+    "title": "Design a web crawler: When to use it",
+    "kind": "Lesson",
+    "href": "#/practice/web_crawler/when",
+    "text": "Use scheduled crawling when search needs a maintained snapshot of public pages and the crawl has a defined scope. Popular pages may need shorter refresh intervals; a default weekly refresh is only a starting point. Respecting robots.txt gives site owners control over crawl frequency. Smaller URL lists can use simple duplicate removal; larger crawls need signature checks and distributed fetching."
+  },
+  {
+    "title": "Design a web crawler: A real example",
+    "kind": "Lesson",
+    "href": "#/practice/web_crawler/example",
+    "text": "The primer estimates one billion links, refreshed about weekly, producing roughly four billion crawls each month. Redis sorted sets can rank frontier URLs while a key-value store holds pending and crawled links. At search time, the query service parses the term, asks the reverse index for matching pages and gets titles and snippets from the document service. Repeated popular queries can come from a memory cache."
+  },
+  {
+    "title": "Design a web crawler: Read more",
+    "kind": "Lesson",
+    "href": "#/practice/web_crawler/resources",
+    "text": "The System Design Primer, Web crawler solution The System Design Primer, NoSQL The System Design Primer, Cache"
+  },
+  {
+    "title": "Design Mint.com: Key points",
+    "kind": "Lesson",
+    "href": "#/practice/mint/keypoints",
+    "text": "Mint links financial accounts and imports their transactions. Transaction extraction runs in background workers, not inside the request. Seller-based rules assign categories, which users can override. Monthly spending totals support budget recommendations and notifications. The assumed workload is write-heavy and uneven."
+  },
+  {
+    "title": "Design Mint.com: What it is",
+    "kind": "Lesson",
+    "href": "#/practice/mint/explain",
+    "text": "Mint combines linked financial accounts in one view. It extracts and categorises transactions, totals monthly spending by category and recommends a budget. Users can override a transaction category or budget amount, but category overrides do not automatically reclassify other transactions. Additional logging and analytics are outside this design."
+  },
+  {
+    "title": "Design Mint.com: How it works",
+    "kind": "Lesson",
+    "href": "#/practice/mint/how",
+    "text": "The accounts API stores linked-account details in SQL and puts extraction jobs on a queue. A worker pulls transactions from the bank, saves raw logs in object storage and asks the category service to label them. The budget service updates monthly totals and budget notifications. Categorised transactions go to transactions ; monthly totals go to monthly_spending . Budgets start from an income-based template; only user overrides need separate storage."
+  },
+  {
+    "title": "Design Mint.com: The picture",
+    "kind": "Lesson",
+    "href": "#/practice/mint/visualize",
+    "text": "The scaled diagram shows web servers reaching accounts and read APIs. A queue feeds transaction extraction, category, budget and notification services. SQL, replicas, an object store and a memory cache sit below."
+  },
+  {
+    "title": "Design Mint.com: Why it exists",
+    "kind": "Lesson",
+    "href": "#/practice/mint/why",
+    "text": "Bank extraction can take too long for an interactive request. A queue lets the user continue while workers handle slow bank calls and a growing backlog. Aggregating monthly totals avoids recalculating the full transaction history for each visit. Caching handles bursts around popular content. SQL supplies indexed lookups and relational structure. The trade-offs are queue delay, backlog pressure, cache invalidation and more services to operate."
+  },
+  {
+    "title": "Design Mint.com: When to use it",
+    "kind": "Lesson",
+    "href": "#/practice/mint/when",
+    "text": "Use asynchronous extraction when a request depends on a slow external system or performs substantial processing. Extract on linking, on manual refresh and daily for users active in the past 30 days. Add a memory cache for summaries and recent transactions when reads spike. Consider a warehouse or object store for older transactions if one database cannot handle the write load and retention needs."
+  },
+  {
+    "title": "Design Mint.com: A real example",
+    "kind": "Lesson",
+    "href": "#/practice/mint/example",
+    "text": "The primer assumes 30 million financial accounts, five billion transactions per month and ten writes for each read. Its category service maps Exxon to gas and Target to shopping. For unknown sellers, users' manual overrides supply a likely category. Monthly totals can come from SQL aggregation or MapReduce over raw transaction logs."
+  },
+  {
+    "title": "Design Mint.com: Read more",
+    "kind": "Lesson",
+    "href": "#/practice/mint/resources",
+    "text": "The System Design Primer, Mint solution The System Design Primer, Asynchronism The System Design Primer, Cache"
+  },
+  {
+    "title": "Design the data structures for a social network: Key points",
+    "kind": "Lesson",
+    "href": "#/practice/social_graph/keypoints",
+    "text": "Model people as vertices and friendships as unweighted edges. Breadth-first search finds the shortest path by number of friendships. Shard people across servers and use a lookup service to find them. Cache person data and past traversals to reduce repeated work."
+  },
+  {
+    "title": "Design the data structures for a social network: What it is",
+    "kind": "Lesson",
+    "href": "#/practice/social_graph/explain",
+    "text": "A social graph stores people and their friendships so a service can answer relationship questions. This exercise finds the shortest path between two people: the chain with the fewest friendships. Edges have no weights, so every step counts the same."
+  },
+  {
+    "title": "Design the data structures for a social network: How it works",
+    "kind": "Lesson",
+    "href": "#/practice/social_graph/how",
+    "text": "Each person record holds an id, a name and a list of friend ids. The graph service uses a lookup service to find the person server that stores each person. It starts a queue with the source person, marks that person visited and checks each person as it leaves the queue. It adds unvisited friends and records the previous person for each one. When it reaches the destination, it follows those previous-person links backwards to rebuild the path."
+  },
+  {
+    "title": "Design the data structures for a social network: The picture",
+    "kind": "Lesson",
+    "href": "#/practice/social_graph/visualize",
+    "text": "The core services diagram shows the graph API reaching a graph builder, friend service, ranking service and graph store."
+  },
+  {
+    "title": "Design the data structures for a social network: Why it exists",
+    "kind": "Lesson",
+    "href": "#/practice/social_graph/why",
+    "text": "The graph cannot fit on one machine, but a shortest-path search still needs to cross shards. Separating lookup from person storage keeps each server responsible for a subset of users. Caching helps because traffic is uneven: well-connected people and repeated searches cause the same person records to be fetched again."
+  },
+  {
+    "title": "Design the data structures for a social network: When to use it",
+    "kind": "Lesson",
+    "href": "#/practice/social_graph/when",
+    "text": "Use breadth-first search when every friendship has equal cost and the user needs the shortest chain, not a ranked list of possible chains. Shard when the graph outgrows one machine. Add time or hop limits when an exhaustive search could take too long."
+  },
+  {
+    "title": "Design the data structures for a social network: A real example",
+    "kind": "Lesson",
+    "href": "#/practice/social_graph/example",
+    "text": "The primer assumes 100 million users with an average of 50 friends each, about 5 billion relationships, and 1 billion searches per month. Its sample friend search returns foo, bar and baz in order. Starting at foo, the service can reach baz through bar and reconstruct that order from the recorded previous-person links."
+  },
+  {
+    "title": "Design the data structures for a social network: Read more",
+    "kind": "Lesson",
+    "href": "#/practice/social_graph/resources",
+    "text": "The System Design Primer, Social network solution The System Design Primer, Graph database The System Design Primer, Sharding The System Design Primer, Cache"
+  },
+  {
+    "title": "Design a key-value store for a search engine: Key points",
+    "kind": "Lesson",
+    "href": "#/practice/query_cache/keypoints",
+    "text": "Cache search results under the parsed query. A hit returns saved results; a miss searches and then fills the cache. A hash table finds entries while a linked list tracks recency. Refresh entries when pages or result rankings change."
+  },
+  {
+    "title": "Design a key-value store for a search engine: What it is",
+    "kind": "Lesson",
+    "href": "#/practice/query_cache/explain",
+    "text": "A query cache saves the results of earlier search requests in memory. The next request with the same parsed query can reuse those results instead of calling the reverse index and document services again. The cache is bounded, so it cannot keep every query forever."
+  },
+  {
+    "title": "Design a key-value store for a search engine: How it works",
+    "kind": "Lesson",
+    "href": "#/practice/query_cache/how",
+    "text": "The query API removes markup, splits text into terms, handles typos, normalizes capitalization and converts the query to boolean operations. A hash table then finds entries in the bounded cache. On a hit, the cache moves the entry to the front of its recency list and returns the results. On a miss, the reverse index service finds and ranks documents, and the document service returns titles and snippets for caching. New entries go at the front; a full cache removes the tail. A time to live limits how long results stay stale."
+  },
+  {
+    "title": "Design a key-value store for a search engine: The picture",
+    "kind": "Lesson",
+    "href": "#/practice/query_cache/visualize",
+    "text": "The core read-path diagram shows the query API checking the query cache before a miss reaches the database."
+  },
+  {
+    "title": "Design a key-value store for a search engine: Why it exists",
+    "kind": "Lesson",
+    "href": "#/practice/query_cache/why",
+    "text": "Search traffic is uneven and the cache has limited memory. Serving popular queries from RAM lowers read latency and avoids overloading the search services. Least recently used eviction keeps recently used results while dropping older ones. This trades some stale-result risk and update complexity for faster repeated searches."
+  },
+  {
+    "title": "Design a key-value store for a search engine: When to use it",
+    "kind": "Lesson",
+    "href": "#/practice/query_cache/when",
+    "text": "Use this pattern when many searches repeat and recomputing results is expensive. It fits a read-heavy search service with more queries than the cache can hold. Set an expiry policy when documents are added, removed or reranked, because those changes can make saved results stale."
+  },
+  {
+    "title": "Design a key-value store for a search engine: A real example",
+    "kind": "Lesson",
+    "href": "#/practice/query_cache/example",
+    "text": "The primer assumes 10 billion searches per month and sizes each query at 50 bytes, each title at 20 bytes and each snippet at 200 bytes. If every search were unique and stored, the 270 bytes per entry would total 2.7 TB. A bounded LRU cache keeps only a subset, making room by evicting the least recently used entry."
+  },
+  {
+    "title": "Design a key-value store for a search engine: Read more",
+    "kind": "Lesson",
+    "href": "#/practice/query_cache/resources",
+    "text": "The System Design Primer, Query cache solution The System Design Primer, Application caching The System Design Primer, Cache-aside The System Design Primer, Object-oriented design: least recently used cache"
+  },
+  {
+    "title": "Design Amazon's sales ranking by category feature: Key points",
+    "kind": "Lesson",
+    "href": "#/practice/sales_rank/keypoints",
+    "text": "Calculate the past week's best sellers separately for each category. Treat a product in two categories as two category-product totals. MapReduce sums quantities, then sorts products within each category, but the sample code orders totals from lowest to highest. Serve precomputed ranks from SQL and cache popular results."
+  },
+  {
+    "title": "Design Amazon's sales ranking by category feature: What it is",
+    "kind": "Lesson",
+    "href": "#/practice/sales_rank/explain",
+    "text": "Sales ranking turns raw transactions into an ordered list of popular products for each category. \"Popular\" here means the quantity sold during the past week. The read path returns a finished list rather than calculating it for every visitor."
+  },
+  {
+    "title": "Design Amazon's sales ranking by category feature: How it works",
+    "kind": "Lesson",
+    "href": "#/practice/sales_rank/how",
+    "text": "Store sales logs in an object store. A MapReduce job keeps transactions from the past week and emits each category-product pair with its quantity. The reducer sums each pair. A second step sorts by category and quantity, from lowest to highest, grouping products into per-category rankings. The job writes those rankings to a sales_rank SQL table. The read API serves the table, and a memory cache handles popular results and traffic spikes."
+  },
+  {
+    "title": "Design Amazon's sales ranking by category feature: The picture",
+    "kind": "Lesson",
+    "href": "#/practice/sales_rank/visualize",
+    "text": "The core pipeline diagram shows sale events reaching a counter and product database; a ranking job then updates the cache for users."
+  },
+  {
+    "title": "Design Amazon's sales ranking by category feature: Why it exists",
+    "kind": "Lesson",
+    "href": "#/practice/sales_rank/why",
+    "text": "Calculating ranks over billions of transactions on every read would be wasteful, especially with far more reads than writes. Batch processing separates the expensive calculation from the interactive request. Precomputed tables and caches trade some freshness for fast, repeatable answers; the exercise accepts hourly updates."
+  },
+  {
+    "title": "Design Amazon's sales ranking by category feature: When to use it",
+    "kind": "Lesson",
+    "href": "#/practice/sales_rank/when",
+    "text": "Use this design when popularity can be computed from event data on a schedule and users mostly read the result. It suits categories with uneven demand and products that belong to more than one category. Choose a shorter update interval for products that need fresher ranks."
+  },
+  {
+    "title": "Design Amazon's sales ranking by category feature: A real example",
+    "kind": "Lesson",
+    "href": "#/practice/sales_rank/example",
+    "text": "In the primer's sample logs, product1 sells two units in category1 and three in category2 after summing two entries; product3 sells seven in category2. The job sums each category-product pair separately, then sorts category2 with product1 before product3 in the exercise's ascending output. That output is not a best-seller-first ranking."
+  },
+  {
+    "title": "Design Amazon's sales ranking by category feature: Read more",
+    "kind": "Lesson",
+    "href": "#/practice/sales_rank/resources",
+    "text": "The System Design Primer, Sales rank solution The System Design Primer, Cache The System Design Primer, SQL tuning The System Design Primer, Asynchronism"
+  },
+  {
+    "title": "Design a system that scales to millions of users on AWS: Key points",
+    "kind": "Lesson",
+    "href": "#/practice/scaling_aws/keypoints",
+    "text": "Start with one box and scale only after measurements show a bottleneck. Move static content and the database onto separate services. Add load balancing and independent web and application tiers. Use caches, read replicas and autoscaling for read-heavy growth."
+  },
+  {
+    "title": "Design a system that scales to millions of users on AWS: What it is",
+    "kind": "Lesson",
+    "href": "#/practice/scaling_aws/explain",
+    "text": "Scaling a service is an iterative process: measure how it behaves under load, find the slow or overloaded component, improve that component, and measure again. On AWS, the primer starts with one EC2 web server and MySQL, then introduces managed services as users grow."
+  },
+  {
+    "title": "Design a system that scales to millions of users on AWS: How it works",
+    "kind": "Lesson",
+    "href": "#/practice/scaling_aws/how",
+    "text": "Begin with a single box and vertical scaling, watching CPU, memory, IO and network metrics. When that becomes costly or couples web and database capacity, move static files to S3 and MySQL to RDS. Add a load balancer and web servers across availability zones, then separate web and application servers so each tier scales independently. Move static and some dynamic content to CloudFront. For heavy reads, try database caching first, then add ElastiCache and MySQL read replicas. Keep sessions in the shared cache so web servers stay stateless. Use autoscaling groups for predictable or metric-driven capacity changes, and queues with workers for background jobs."
+  },
+  {
+    "title": "Design a system that scales to millions of users on AWS: The picture",
+    "kind": "Lesson",
+    "href": "#/practice/scaling_aws/visualize",
+    "text": "The picture traces requests from Route 53 through CloudFront to an Elastic Load Balancer. An Auto Scaling group connects to ElastiCache, RDS with read replicas and SQS workers; S3 serves assets, and analytics reads from RDS."
+  },
+  {
+    "title": "Design a system that scales to millions of users on AWS: Why it exists",
+    "kind": "Lesson",
+    "href": "#/practice/scaling_aws/why",
+    "text": "A single server is simple but has no failover and eventually hits cost and capacity limits. Separating components lets each one scale for its own bottleneck and helps remove single points of failure. The trade-off is more moving parts, security work, operational complexity and potentially higher cloud cost."
+  },
+  {
+    "title": "Design a system that scales to millions of users on AWS: When to use it",
+    "kind": "Lesson",
+    "href": "#/practice/scaling_aws/when",
+    "text": "Use vertical scaling while the service is small and simplicity matters most. Introduce each new tier only when benchmarks and profiling justify it. Autoscaling helps when load changes over time; asynchronous workers help when slow work does not need to finish inside the user's request."
+  },
+  {
+    "title": "Design a system that scales to millions of users on AWS: A real example",
+    "kind": "Lesson",
+    "href": "#/practice/scaling_aws/example",
+    "text": "The primer scales from one user to tens of millions of users. At its 10 million-user stage, it assumes 100 billion reads and 1 billion writes per month, about 40,000 reads and 400 writes per second on average. Its design responds to measured bottlenecks: separate storage, scale the web tier, add caches and read replicas, then automate capacity and background work."
+  },
+  {
+    "title": "Design a system that scales to millions of users on AWS: Read more",
+    "kind": "Lesson",
+    "href": "#/practice/scaling_aws/resources",
+    "text": "The System Design Primer, Scaling on AWS solution The System Design Primer, Horizontal scaling The System Design Primer, Master-slave replication The System Design Primer, Asynchronism The System Design Primer, Security"
+  },
+  {
+    "title": "Design a hash map: Key points",
+    "kind": "Lesson",
+    "href": "#/object/hash_table/keypoints",
+    "text": "A hash map stores integer keys and values in a fixed set of buckets. A hash function maps each key to one bucket. Each bucket is a list, so colliding keys can share it. Lookup compares keys inside that bucket instead of searching every bucket."
+  },
+  {
+    "title": "Design a hash map: What it is",
+    "kind": "Lesson",
+    "href": "#/object/hash_table/explain",
+    "text": "A hash map stores key-value pairs and retrieves a value by its key. The primer's teaching version uses integer keys, a fixed bucket count and separate chaining. Its assumptions keep the example small: valid inputs, data that fits in memory and no load-factor handling."
+  },
+  {
+    "title": "Design a hash map: How it works",
+    "kind": "Lesson",
+    "href": "#/object/hash_table/how",
+    "text": "set computes key % size , scans that bucket and updates a matching key or appends a new item. get returns the matching value; remove deletes the matching item. Both raise KeyError when the key is absent. Keys 7 and 12 collide in a five-bucket table, so the list keeps both and key comparison finds the right one."
+  },
+  {
+    "title": "Design a hash map: The picture",
+    "kind": "Lesson",
+    "href": "#/object/hash_table/visualize",
+    "text": "The class diagram shows a hash table holding buckets, with each bucket chaining colliding items."
+  },
+  {
+    "title": "Design a hash map: Why it exists",
+    "kind": "Lesson",
+    "href": "#/object/hash_table/why",
+    "text": "Hashing narrows a search to one bucket instead of the whole table. Chaining lets collisions coexist without losing entries. The trade-off is storage for buckets, items and lists; a long bucket needs more key comparisons. The fixed teaching size avoids resizing logic but does not add capacity as entries grow."
+  },
+  {
+    "title": "Design a hash map: When to use it",
+    "kind": "Lesson",
+    "href": "#/object/hash_table/when",
+    "text": "Use this model when exact-key lookup matters and integer keys with fixed capacity are acceptable. Choose another structure when keys need ordering, range queries or automatic growth; those needs are outside this version's assumptions."
+  },
+  {
+    "title": "Design a hash map: A real example",
+    "kind": "Lesson",
+    "href": "#/object/hash_table/example",
+    "text": "The primer's query-cache design uses a dictionary to map each parsed query to a cached node. It plays the same key-to-value role: the query finds its stored results without scanning every cached query."
+  },
+  {
+    "title": "Design a hash map: Read more",
+    "kind": "Lesson",
+    "href": "#/object/hash_table/resources",
+    "text": "The System Design Primer, Object-oriented design: hash map The System Design Primer, Query cache solution"
+  },
+  {
+    "title": "Design a least recently used cache: Key points",
+    "kind": "Lesson",
+    "href": "#/object/lru_cache/keypoints",
+    "text": "An LRU cache keeps recently used query results and discards the least recently used. A hash table finds an entry; a linked list records recency. A cache hit moves its entry to the front. A new entry at capacity evicts the entry at the tail."
+  },
+  {
+    "title": "Design a least recently used cache: What it is",
+    "kind": "Lesson",
+    "href": "#/object/lru_cache/explain",
+    "text": "An LRU cache is a bounded store for the results of web queries. Each key maps to a cached result, and the entry order tracks how recently it was used. The primer assumes valid inputs and memory large enough for the cache."
+  },
+  {
+    "title": "Design a least recently used cache: How it works",
+    "kind": "Lesson",
+    "href": "#/object/lru_cache/how",
+    "text": "A hash table maps a query to its node. A doubly linked list puts the newest or most recently accessed entry at the head and the oldest at the tail. get moves a hit to the front and returns its results. set updates an existing result and its position. For a new key at capacity, it removes the tail from both structures, then adds the new node at the front. A miss returns None ."
+  },
+  {
+    "title": "Design a least recently used cache: The picture",
+    "kind": "Lesson",
+    "href": "#/object/lru_cache/visualize",
+    "text": "The class diagram shows the LRU cache linking its hash map and doubly linked list to track recency."
+  },
+  {
+    "title": "Design a least recently used cache: Why it exists",
+    "kind": "Lesson",
+    "href": "#/object/lru_cache/why",
+    "text": "Limited memory cannot hold every query result. Recency keeps hot queries and makes the next eviction direct. The trade-off is memory for nodes and links, plus consistency work: results can go stale when pages change, appear, disappear or change rank. A time-to-live limit can force refresh."
+  },
+  {
+    "title": "Design a least recently used cache: When to use it",
+    "kind": "Lesson",
+    "href": "#/object/lru_cache/when",
+    "text": "Use LRU when requests repeat, memory is limited and recent use predicts future use. The primer applies it to popular search queries. LRU decides which entries stay, not whether their content is still fresh, so it needs a separate update policy."
+  },
+  {
+    "title": "Design a least recently used cache: A real example",
+    "kind": "Lesson",
+    "href": "#/object/lru_cache/example",
+    "text": "The primer's Query API parses a search and checks its memory cache. A hit returns the cached results and refreshes their position. A miss asks the reverse index service for ranked matches, gets titles and snippets from the document service, then caches the result at the front."
+  },
+  {
+    "title": "Design a least recently used cache: Read more",
+    "kind": "Lesson",
+    "href": "#/object/lru_cache/resources",
+    "text": "The System Design Primer, Object-oriented design: LRU cache The System Design Primer, Query cache solution The System Design Primer, Cache"
+  },
+  {
+    "title": "Design a call center: Key points",
+    "kind": "Lesson",
+    "href": "#/object/call_center/keypoints",
+    "text": "Calls start with operators and can escalate to supervisors, then directors. Each employee handles at most one call at a time. A call records its rank, state and assigned employee. Calls wait in a queue when no eligible employee is free."
+  },
+  {
+    "title": "Design a call center: What it is",
+    "kind": "Lesson",
+    "href": "#/object/call_center/explain",
+    "text": "The call-center model connects incoming calls to employees with different ranks. Operators take initial calls, supervisors handle escalations and directors can handle any call. The design assumes valid inputs and does not give VIP calls priority."
+  },
+  {
+    "title": "Design a call center: How it works",
+    "kind": "Lesson",
+    "href": "#/object/call_center/how",
+    "text": "Dispatch looks for a free employee at the call's rank, then tries higher ranks if needed. An employee's call is None when free. Taking a call assigns the employee and changes its state to in progress. Escalation frees the current employee and notifies the call center. Completion marks the call complete. If nobody is available, the call joins a queue."
+  },
+  {
+    "title": "Design a call center: The picture",
+    "kind": "Lesson",
+    "href": "#/object/call_center/visualize",
+    "text": "The class diagram shows a call routing employees from incoming calls through operators and managers to a director."
+  },
+  {
+    "title": "Design a call center: Why it exists",
+    "kind": "Lesson",
+    "href": "#/object/call_center/why",
+    "text": "The hierarchy gives each call a route to someone with enough authority, while the queue keeps calls waiting for capacity instead of assigning them to busy employees. The trade-off is a rigid rank path and one-call-per-employee limit. The source leaves queued-call assignment and notifications as methods to complete."
+  },
+  {
+    "title": "Design a call center: When to use it",
+    "kind": "Lesson",
+    "href": "#/object/call_center/when",
+    "text": "Use this pattern to model support work that has skill levels, escalation and waiting callers. It is an object model for routing and state, not a telephony or distributed-system design."
+  },
+  {
+    "title": "Design a call center: A real example",
+    "kind": "Lesson",
+    "href": "#/object/call_center/example",
+    "text": "If every operator is busy, a new call tries the supervisors. If they are also busy, it tries the directors, who can handle any call. Only when all three ranks are unavailable does the call enter the queue."
+  },
+  {
+    "title": "Design a call center: Read more",
+    "kind": "Lesson",
+    "href": "#/object/call_center/resources",
+    "text": "The System Design Primer, Object-oriented design: call center"
+  },
+  {
+    "title": "Design a deck of cards: Key points",
+    "kind": "Lesson",
+    "href": "#/object/deck_of_cards/keypoints",
+    "text": "A generic deck has 52 cards: four suits and ranks from two through ace. A card tracks its suit, value and availability. A deck deals cards in order and marks each dealt card unavailable. Game-specific cards and hands add rules such as blackjack scoring."
+  },
+  {
+    "title": "Design a deck of cards: What it is",
+    "kind": "Lesson",
+    "href": "#/object/deck_of_cards/explain",
+    "text": "This is an object model for a generic deck of cards, extended to blackjack. The four suits are hearts, diamonds, clubs and spades. The source assumes a standard 52-card deck and valid inputs."
+  },
+  {
+    "title": "Design a deck of cards: How it works",
+    "kind": "Lesson",
+    "href": "#/object/deck_of_cards/how",
+    "text": "Deck holds the cards and a deal index. deal_card marks the next card unavailable and advances the index; an empty deck returns None . A Hand adds cards and scores them. BlackJackCard gives aces a value of one and face cards a value of ten. BlackJackHand considers possible ace scores, preferring the highest total at or below 21, then the lowest total above 21. Shuffling and possible-score generation are left as exercises."
+  },
+  {
+    "title": "Design a deck of cards: The picture",
+    "kind": "Lesson",
+    "href": "#/object/deck_of_cards/visualize",
+    "text": "The class diagram shows a deck holding cards, dealing a hand and asking a game rule for the score."
+  },
+  {
+    "title": "Design a deck of cards: Why it exists",
+    "kind": "Lesson",
+    "href": "#/object/deck_of_cards/why",
+    "text": "Separating cards, decks and hands keeps shared operations apart from a game's rules. A generic hand can sum card values, while a blackjack hand changes the scoring policy. Availability tracks dealt cards. The trade-off is that special rules need game-specific subclasses instead of living in the generic deck."
+  },
+  {
+    "title": "Design a deck of cards: When to use it",
+    "kind": "Lesson",
+    "href": "#/object/deck_of_cards/when",
+    "text": "Use this shape when several games share a physical deck but differ in card values or hand scoring. Keep dealing in the deck and put game rules in the relevant card and hand types."
+  },
+  {
+    "title": "Design a deck of cards: A real example",
+    "kind": "Lesson",
+    "href": "#/object/deck_of_cards/example",
+    "text": "In blackjack, an ace can count as one or eleven, so a hand may have several possible totals. Face cards count as ten. The hand chooses its best total without going over 21, or its lowest busting total when no score stays under the limit."
+  },
+  {
+    "title": "Design a deck of cards: Read more",
+    "kind": "Lesson",
+    "href": "#/object/deck_of_cards/resources",
+    "text": "The System Design Primer, Object-oriented design: deck of cards"
+  },
+  {
+    "title": "Design a parking lot: Key points",
+    "kind": "Lesson",
+    "href": "#/object/parking_lot/keypoints",
+    "text": "The lot has multiple levels with spots of different sizes. Motorcycles take one spot and can fit in any spot size. Cars take one compact or large spot. Buses need five consecutive large spots."
+  },
+  {
+    "title": "Design a parking lot: What it is",
+    "kind": "Lesson",
+    "href": "#/object/parking_lot/explain",
+    "text": "The parking-lot model assigns motorcycles, cars and buses to spaces across several levels. Each vehicle has a size and a license plate. A vehicle records every spot it occupies, which matters because a bus uses several spaces while smaller vehicles use one."
+  },
+  {
+    "title": "Design a parking lot: How it works",
+    "kind": "Lesson",
+    "href": "#/object/parking_lot/how",
+    "text": "The intended flow searches levels until one can park the vehicle. A level finds a free spot that fits and reserves the needed spaces. Each spot checks occupancy and asks the vehicle whether its size is allowed. When a vehicle leaves, it clears every spot it took. The source leaves the detailed spot search, reservation and removal methods as exercises."
+  },
+  {
+    "title": "Design a parking lot: The picture",
+    "kind": "Lesson",
+    "href": "#/object/parking_lot/visualize",
+    "text": "The class diagram shows a parking lot with floors and spots, where an attendant issues tickets for parked vehicles."
+  },
+  {
+    "title": "Design a parking lot: Why it exists",
+    "kind": "Lesson",
+    "href": "#/object/parking_lot/why",
+    "text": "Vehicles own their fit rules, spots own occupancy and levels coordinate allocation. This keeps the lot's search simple while supporting different space needs. The trade-off is that allowing smaller vehicles into larger spots can use capacity a bus needs, and a bus requires a consecutive run rather than unrelated free spaces."
+  },
+  {
+    "title": "Design a parking lot: When to use it",
+    "kind": "Lesson",
+    "href": "#/object/parking_lot/when",
+    "text": "Use this pattern when allocation depends on vehicle size, spot size, adjacency and multiple levels. It models parking operations; payment and ticketing are outside the source problem."
+  },
+  {
+    "title": "Design a parking lot: A real example",
+    "kind": "Lesson",
+    "href": "#/object/parking_lot/example",
+    "text": "A car cannot use a motorcycle spot but can use a compact or large one. A bus can use only large spots and needs five in a row. If the first level has no valid space, the lot tries the next level and reports failure only when none can fit the vehicle."
+  },
+  {
+    "title": "Design a parking lot: Read more",
+    "kind": "Lesson",
+    "href": "#/object/parking_lot/resources",
+    "text": "The System Design Primer, Object-oriented design: parking lot"
+  },
+  {
+    "title": "Design a chat server: Key points",
+    "kind": "Lesson",
+    "href": "#/object/online_chat/keypoints",
+    "text": "The model covers users, friendships and text-only private or group chats. UserService tracks users and friend-request workflows. A user keeps friends, chats and requests in maps keyed by id. A chat stores its users and timestamped messages."
+  },
+  {
+    "title": "Design a chat server: What it is",
+    "kind": "Lesson",
+    "href": "#/object/online_chat/explain",
+    "text": "This is an object model for online chat, not a scaled messaging service. It covers adding and removing users, sending and answering friend requests, inviting friends to chats, and posting text messages in private or group conversations. Scaling is explicitly outside the initial problem."
+  },
+  {
+    "title": "Design a chat server: How it works",
+    "kind": "Lesson",
+    "href": "#/object/online_chat/how",
+    "text": "UserService keeps users in users_by_id . Each user keeps friends, private chats, group chats, and sent and received requests in separate maps. PrivateChat starts with two users; GroupChat supports adding and removing users. Both inherit Chat , which holds a chat id, user list and messages. A Message has an id, text and timestamp. An AddRequest records two user ids, its status and timestamp."
+  },
+  {
+    "title": "Design a chat server: The picture",
+    "kind": "Lesson",
+    "href": "#/object/online_chat/visualize",
+    "text": "The class diagram shows a user sending a message to a chat room that stores it for the room's members."
+  },
+  {
+    "title": "Design a chat server: Why it exists",
+    "kind": "Lesson",
+    "href": "#/object/online_chat/why",
+    "text": "Separating user management, social relationships and conversations keeps each responsibility small. A shared Chat base avoids duplicating user and message storage, while subclasses express different membership rules. The trade-off is maintaining related maps and references together. Many methods are placeholders, so the source defines the structure rather than a working server."
+  },
+  {
+    "title": "Design a chat server: When to use it",
+    "kind": "Lesson",
+    "href": "#/object/online_chat/when",
+    "text": "Use this shape to model text conversations, friendships and chat membership in one application. Add delivery, persistence, networking and scaling concerns only when the problem expands beyond the source's initial scope."
+  },
+  {
+    "title": "Design a chat server: A real example",
+    "kind": "Lesson",
+    "href": "#/object/online_chat/example",
+    "text": "The proposed message_user method takes a friend id and looks up that friend's private chat. The proposed message_group method takes a group id and uses the group-chat map. GroupChat exposes methods to add and remove users. These operations are placeholders in the source, not a working implementation."
+  },
+  {
+    "title": "Design a chat server: Read more",
+    "kind": "Lesson",
+    "href": "#/object/online_chat/resources",
+    "text": "The System Design Primer, Object-oriented design: online chat"
   },
   {
     "title": "Design Pastebin.com (or Bit.ly)",

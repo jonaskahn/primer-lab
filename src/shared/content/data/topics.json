@@ -15,7 +15,7 @@
       "content": [
         {
           "type": "text",
-          "text": "The system design interview is an"
+          "text": "The system design interview is an "
         },
         {
           "type": "strong",
@@ -32,7 +32,7 @@
       "content": [
         {
           "type": "text",
-          "text": "You can use the following steps to guide the discussion. To help solidify this process, work through the"
+          "text": "You can use the following steps to guide the discussion. To help solidify this process, work through the "
         },
         {
           "type": "link",
@@ -41,7 +41,7 @@
         },
         {
           "type": "text",
-          "text": "section using the following steps."
+          "text": " section using the following steps."
         }
       ]
     },
@@ -158,7 +158,7 @@
       "content": [
         {
           "type": "text",
-          "text": "Dive into details for each core component. For example, if you were asked to"
+          "text": "Dive into details for each core component. For example, if you were asked to "
         },
         {
           "type": "link",
@@ -195,7 +195,7 @@
           },
           {
             "type": "text",
-            "text": "and"
+            "text": " and "
           },
           {
             "type": "link",
@@ -309,7 +309,7 @@
       "content": [
         {
           "type": "text",
-          "text": "Discuss potential solutions and trade-offs. Everything is a trade-off. Address bottlenecks using"
+          "text": "Discuss potential solutions and trade-offs. Everything is a trade-off. Address bottlenecks using "
         },
         {
           "type": "link",
@@ -333,7 +333,7 @@
       "content": [
         {
           "type": "text",
-          "text": "You might be asked to do some estimates by hand. Refer to the"
+          "text": "You might be asked to do some estimates by hand. Refer to the "
         },
         {
           "type": "link",
@@ -342,7 +342,7 @@
         },
         {
           "type": "text",
-          "text": "for the following resources:"
+          "text": " for the following resources:"
         }
       ]
     },
@@ -593,7 +593,7 @@
               },
               {
                 "type": "text",
-                "text": "vs"
+                "text": " vs "
               },
               {
                 "type": "strong",
@@ -607,7 +607,7 @@
               },
               {
                 "type": "text",
-                "text": "vs"
+                "text": " vs "
               },
               {
                 "type": "strong",
@@ -621,7 +621,7 @@
               },
               {
                 "type": "text",
-                "text": "vs"
+                "text": " vs "
               },
               {
                 "type": "strong",
@@ -635,7 +635,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Keep in mind that"
+              "text": "Keep in mind that "
             },
             {
               "type": "strong",
@@ -667,7 +667,7 @@
           "content": [
             {
               "type": "text",
-              "text": "A service is"
+              "text": "A service is "
             },
             {
               "type": "strong",
@@ -675,7 +675,7 @@
             },
             {
               "type": "text",
-              "text": "if it results in increased"
+              "text": " if it results in increased "
             },
             {
               "type": "strong",
@@ -683,7 +683,7 @@
             },
             {
               "type": "text",
-              "text": "in a manner proportional to resources added. Generally, increasing performance means serving more units of work, but it can also be to handle larger units of work, such as when datasets grow."
+              "text": " in a manner proportional to resources added. Generally, increasing performance means serving more units of work, but it can also be to handle larger units of work, such as when datasets grow."
             },
             {
               "type": "text",
@@ -707,7 +707,7 @@
             [
               {
                 "type": "text",
-                "text": "If you have a"
+                "text": "If you have a "
               },
               {
                 "type": "strong",
@@ -715,13 +715,13 @@
               },
               {
                 "type": "text",
-                "text": "problem, your system is slow for a single user."
+                "text": " problem, your system is slow for a single user."
               }
             ],
             [
               {
                 "type": "text",
-                "text": "If you have a"
+                "text": "If you have a "
               },
               {
                 "type": "strong",
@@ -729,7 +729,7 @@
               },
               {
                 "type": "text",
-                "text": "problem, your system is fast for a single user but slow under heavy load."
+                "text": " problem, your system is fast for a single user but slow under heavy load."
               }
             ]
           ]
@@ -773,7 +773,7 @@
             },
             {
               "type": "text",
-              "text": "is the time to perform some action or to produce some result."
+              "text": " is the time to perform some action or to produce some result."
             }
           ]
         },
@@ -786,7 +786,7 @@
             },
             {
               "type": "text",
-              "text": "is the number of such actions or results per unit of time."
+              "text": " is the number of such actions or results per unit of time."
             }
           ]
         },
@@ -795,7 +795,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Generally, you should aim for"
+              "text": "Generally, you should aim for "
             },
             {
               "type": "strong",
@@ -803,7 +803,7 @@
             },
             {
               "type": "text",
-              "text": "with"
+              "text": " with "
             },
             {
               "type": "strong",
@@ -872,7 +872,7 @@
               },
               {
                 "type": "text",
-                "text": "- Every read receives the most recent write or an error"
+                "text": " - Every read receives the most recent write or an error"
               }
             ],
             [
@@ -882,7 +882,7 @@
               },
               {
                 "type": "text",
-                "text": "- Every request receives a response, without guarantee that it contains the most recent version of the information"
+                "text": " - Every request receives a response, without guarantee that it contains the most recent version of the information"
               }
             ],
             [
@@ -892,7 +892,7 @@
               },
               {
                 "type": "text",
-                "text": "- The system continues to operate despite arbitrary partitioning due to network failures"
+                "text": " - The system continues to operate despite arbitrary partitioning due to network failures"
               }
             ]
           ]
@@ -941,7 +941,7 @@
           "content": [
             {
               "type": "text",
-              "text": "AP is a good choice if the business needs to allow for"
+              "text": "AP is a good choice if the business needs to allow for "
             },
             {
               "type": "link",
@@ -950,7 +950,7 @@
             },
             {
               "type": "text",
-              "text": "or when the system needs to continue working despite external errors."
+              "text": " or when the system needs to continue working despite external errors."
             }
           ]
         },
@@ -1001,7 +1001,7 @@
           "content": [
             {
               "type": "text",
-              "text": "With multiple copies of the same data, we are faced with options on how to synchronize them so clients have a consistent view of the data. Recall the definition of consistency from the"
+              "text": "With multiple copies of the same data, we are faced with options on how to synchronize them so clients have a consistent view of the data. Recall the definition of consistency from the "
             },
             {
               "type": "link",
@@ -1010,7 +1010,7 @@
             },
             {
               "type": "text",
-              "text": "- Every read receives the most recent write or an error."
+              "text": " - Every read receives the most recent write or an error."
             }
           ]
         },
@@ -1115,7 +1115,7 @@
           "content": [
             {
               "type": "text",
-              "text": "There are two complementary patterns to support high availability:"
+              "text": "There are two complementary patterns to support high availability: "
             },
             {
               "type": "strong",
@@ -1123,7 +1123,7 @@
             },
             {
               "type": "text",
-              "text": "and"
+              "text": " and "
             },
             {
               "type": "strong",
@@ -1248,7 +1248,7 @@
           "content": [
             {
               "type": "text",
-              "text": "This topic is further discussed in the"
+              "text": "This topic is further discussed in the "
             },
             {
               "type": "link",
@@ -1257,7 +1257,7 @@
             },
             {
               "type": "text",
-              "text": "section:"
+              "text": " section:"
             }
           ]
         },
@@ -1498,7 +1498,7 @@
           "content": [
             {
               "type": "text",
-              "text": "If both"
+              "text": "If both "
             },
             {
               "type": "code",
@@ -1506,7 +1506,7 @@
             },
             {
               "type": "text",
-              "text": "and"
+              "text": " and "
             },
             {
               "type": "code",
@@ -1514,7 +1514,7 @@
             },
             {
               "type": "text",
-              "text": "each had 99.9% availability, their total availability in sequence would be 99.8%."
+              "text": " each had 99.9% availability, their total availability in sequence would be 99.8%."
             }
           ]
         },
@@ -1543,7 +1543,7 @@
           "content": [
             {
               "type": "text",
-              "text": "If both"
+              "text": "If both "
             },
             {
               "type": "code",
@@ -1551,7 +1551,7 @@
             },
             {
               "type": "text",
-              "text": "and"
+              "text": " and "
             },
             {
               "type": "code",
@@ -1559,7 +1559,7 @@
             },
             {
               "type": "text",
-              "text": "each had 99.9% availability, their total availability in parallel would be 99.9999%."
+              "text": " each had 99.9% availability, their total availability in parallel would be 99.9999%."
             }
           ]
         }
@@ -1590,7 +1590,7 @@
           "content": [
             {
               "type": "text",
-              "text": "DNS is hierarchical, with a few authoritative servers at the top level. Your router or ISP provides information about which DNS server(s) to contact when doing a lookup. Lower level DNS servers cache mappings, which could become stale due to DNS propagation delays. DNS results can also be cached by your browser or OS for a certain period of time, determined by the"
+              "text": "DNS is hierarchical, with a few authoritative servers at the top level. Your router or ISP provides information about which DNS server(s) to contact when doing a lookup. Lower level DNS servers cache mappings, which could become stale due to DNS propagation delays. DNS results can also be cached by your browser or OS for a certain period of time, determined by the "
             },
             {
               "type": "text",
@@ -1613,7 +1613,7 @@
               },
               {
                 "type": "text",
-                "text": "- Specifies the DNS servers for your domain/subdomain."
+                "text": " - Specifies the DNS servers for your domain/subdomain."
               }
             ],
             [
@@ -1623,7 +1623,7 @@
               },
               {
                 "type": "text",
-                "text": "- Specifies the mail servers for accepting messages."
+                "text": " - Specifies the mail servers for accepting messages."
               }
             ],
             [
@@ -1633,7 +1633,7 @@
               },
               {
                 "type": "text",
-                "text": "- Points a name to an IP address."
+                "text": " - Points a name to an IP address."
               }
             ],
             [
@@ -1643,7 +1643,7 @@
               },
               {
                 "type": "text",
-                "text": "- Points a name to another name or"
+                "text": " - Points a name to another name or "
               },
               {
                 "type": "code",
@@ -1651,7 +1651,7 @@
               },
               {
                 "type": "text",
-                "text": "(example.com to www.example.com) or to an"
+                "text": " (example.com to www.example.com) or to an "
               },
               {
                 "type": "code",
@@ -1659,7 +1659,7 @@
               },
               {
                 "type": "text",
-                "text": "record."
+                "text": " record."
               }
             ]
           ]
@@ -1669,7 +1669,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Services such as"
+              "text": "Services such as "
             },
             {
               "type": "text",
@@ -1677,7 +1677,7 @@
             },
             {
               "type": "text",
-              "text": "and"
+              "text": " and "
             },
             {
               "type": "text",
@@ -1685,7 +1685,7 @@
             },
             {
               "type": "text",
-              "text": "provide managed DNS services. Some DNS services can route traffic through various methods:"
+              "text": " provide managed DNS services. Some DNS services can route traffic through various methods:"
             }
           ]
         },
@@ -1762,7 +1762,7 @@
             [
               {
                 "type": "text",
-                "text": "DNS server management could be complex and is generally managed by"
+                "text": "DNS server management could be complex and is generally managed by "
               },
               {
                 "type": "text",
@@ -1776,7 +1776,7 @@
             [
               {
                 "type": "text",
-                "text": "DNS services have recently come under"
+                "text": "DNS services have recently come under "
               },
               {
                 "type": "text",
@@ -1916,7 +1916,7 @@
           "content": [
             {
               "type": "text",
-              "text": "A"
+              "text": "A "
             },
             {
               "type": "text",
@@ -1924,7 +1924,7 @@
             },
             {
               "type": "text",
-              "text": "determines how long content is cached. Pull CDNs minimize storage space on the CDN, but can create redundant traffic if files expire and are pulled before they have actually changed."
+              "text": " determines how long content is cached. Pull CDNs minimize storage space on the CDN, but can create redundant traffic if files expire and are pulled before they have actually changed."
             }
           ]
         },
@@ -2072,7 +2072,7 @@
               },
               {
                 "type": "text",
-                "text": "- Decrypt incoming requests and encrypt server responses so backend servers do not have to perform these potentially expensive operations"
+                "text": " - Decrypt incoming requests and encrypt server responses so backend servers do not have to perform these potentially expensive operations"
               }
             ]
           ]
@@ -2084,7 +2084,7 @@
             [
               {
                 "type": "text",
-                "text": "Removes the need to install"
+                "text": "Removes the need to install "
               },
               {
                 "type": "text",
@@ -2092,7 +2092,7 @@
               },
               {
                 "type": "text",
-                "text": "on each server"
+                "text": " on each server"
               }
             ]
           ]
@@ -2108,7 +2108,7 @@
               },
               {
                 "type": "text",
-                "text": "- Issue cookies and route a specific client's requests to same instance if the web apps do not keep track of sessions"
+                "text": " - Issue cookies and route a specific client's requests to same instance if the web apps do not keep track of sessions"
               }
             ]
           ]
@@ -2118,7 +2118,7 @@
           "content": [
             {
               "type": "text",
-              "text": "To protect against failures, it's common to set up multiple load balancers, either in"
+              "text": "To protect against failures, it's common to set up multiple load balancers, either in "
             },
             {
               "type": "link",
@@ -2127,7 +2127,7 @@
             },
             {
               "type": "text",
-              "text": "or"
+              "text": " or "
             },
             {
               "type": "link",
@@ -2136,7 +2136,7 @@
             },
             {
               "type": "text",
-              "text": "mode."
+              "text": " mode."
             }
           ]
         },
@@ -2204,7 +2204,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Layer 4 load balancers look at info at the"
+              "text": "Layer 4 load balancers look at info at the "
             },
             {
               "type": "link",
@@ -2213,7 +2213,7 @@
             },
             {
               "type": "text",
-              "text": "to decide how to distribute requests. Generally, this involves the source, destination IP addresses, and ports in the header, but not the contents of the packet. Layer 4 load balancers forward network packets to and from the upstream server, performing"
+              "text": " to decide how to distribute requests. Generally, this involves the source, destination IP addresses, and ports in the header, but not the contents of the packet. Layer 4 load balancers forward network packets to and from the upstream server, performing "
             },
             {
               "type": "text",
@@ -2236,7 +2236,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Layer 7 load balancers look at the"
+              "text": "Layer 7 load balancers look at the "
             },
             {
               "type": "link",
@@ -2245,7 +2245,7 @@
             },
             {
               "type": "text",
-              "text": "to decide how to distribute requests. This can involve contents of the header, message, and cookies. Layer 7 load balancers terminate network traffic, reads the message, makes a load-balancing decision, then opens a connection to the selected server. For example, a layer 7 load balancer can direct video traffic to servers that host videos while directing more sensitive user billing traffic to security-hardened servers."
+              "text": " to decide how to distribute requests. This can involve contents of the header, message, and cookies. Layer 7 load balancers terminate network traffic, reads the message, makes a load-balancing decision, then opens a connection to the selected server. For example, a layer 7 load balancer can direct video traffic to servers that host videos while directing more sensitive user billing traffic to security-hardened servers."
             }
           ]
         },
@@ -2269,7 +2269,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Load balancers can also help with horizontal scaling, improving performance and availability. Scaling out using commodity machines is more cost efficient and results in higher availability than scaling up a single server on more expensive hardware, called"
+              "text": "Load balancers can also help with horizontal scaling, improving performance and availability. Scaling out using commodity machines is more cost efficient and results in higher availability than scaling up a single server on more expensive hardware, called "
             },
             {
               "type": "strong",
@@ -2312,7 +2312,7 @@
             [
               {
                 "type": "text",
-                "text": "Sessions can be stored in a centralized data store such as a"
+                "text": "Sessions can be stored in a centralized data store such as a "
               },
               {
                 "type": "link",
@@ -2321,7 +2321,7 @@
               },
               {
                 "type": "text",
-                "text": "(SQL, NoSQL) or a persistent"
+                "text": " (SQL, NoSQL) or a persistent "
               },
               {
                 "type": "link",
@@ -2330,7 +2330,7 @@
               },
               {
                 "type": "text",
-                "text": "(Redis, Memcached)"
+                "text": " (Redis, Memcached)"
               }
             ]
           ]
@@ -2477,7 +2477,7 @@
               },
               {
                 "type": "text",
-                "text": "- Hide information about backend servers, blacklist IPs, limit number of connections per client"
+                "text": " - Hide information about backend servers, blacklist IPs, limit number of connections per client"
               }
             ],
             [
@@ -2487,7 +2487,7 @@
               },
               {
                 "type": "text",
-                "text": "- Clients only see the reverse proxy's IP, allowing you to scale servers or change their configuration"
+                "text": " - Clients only see the reverse proxy's IP, allowing you to scale servers or change their configuration"
               }
             ],
             [
@@ -2497,7 +2497,7 @@
               },
               {
                 "type": "text",
-                "text": "- Decrypt incoming requests and encrypt server responses so backend servers do not have to perform these potentially expensive operations"
+                "text": " - Decrypt incoming requests and encrypt server responses so backend servers do not have to perform these potentially expensive operations"
               }
             ]
           ]
@@ -2509,7 +2509,7 @@
             [
               {
                 "type": "text",
-                "text": "Removes the need to install"
+                "text": "Removes the need to install "
               },
               {
                 "type": "text",
@@ -2517,7 +2517,7 @@
               },
               {
                 "type": "text",
-                "text": "on each server"
+                "text": " on each server"
               }
             ]
           ]
@@ -2533,7 +2533,7 @@
               },
               {
                 "type": "text",
-                "text": "- Compress server responses"
+                "text": " - Compress server responses"
               }
             ],
             [
@@ -2543,7 +2543,7 @@
               },
               {
                 "type": "text",
-                "text": "- Return the response for cached requests"
+                "text": " - Return the response for cached requests"
               }
             ],
             [
@@ -2553,7 +2553,7 @@
               },
               {
                 "type": "text",
-                "text": "- Serve static content directly"
+                "text": " - Serve static content directly"
               }
             ]
           ]
@@ -2637,7 +2637,7 @@
             [
               {
                 "type": "text",
-                "text": "A single reverse proxy is a single point of failure, configuring multiple reverse proxies (ie a"
+                "text": "A single reverse proxy is a single point of failure, configuring multiple reverse proxies (ie a "
               },
               {
                 "type": "text",
@@ -2704,7 +2704,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Separating out the web layer from the application layer (also known as platform layer) allows you to scale and configure both layers independently. Adding a new API results in adding application servers without necessarily adding additional web servers. The"
+              "text": "Separating out the web layer from the application layer (also known as platform layer) allows you to scale and configure both layers independently. Adding a new API results in adding application servers without necessarily adding additional web servers. The "
             },
             {
               "type": "strong",
@@ -2712,7 +2712,7 @@
             },
             {
               "type": "text",
-              "text": "advocates for small and autonomous services that work together. Small teams with small services can plan more aggressively for rapid growth."
+              "text": " advocates for small and autonomous services that work together. Small teams with small services can plan more aggressively for rapid growth."
             }
           ]
         },
@@ -2721,7 +2721,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Workers in the application layer also help enable"
+              "text": "Workers in the application layer also help enable "
             },
             {
               "type": "link",
@@ -2745,7 +2745,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Related to this discussion are"
+              "text": "Related to this discussion are "
             },
             {
               "type": "text",
@@ -2753,7 +2753,7 @@
             },
             {
               "type": "text",
-              "text": ", which can be described as a suite of independently deployable, small, modular services. Each service runs a unique process and communicates through a well-defined, lightweight mechanism to serve a business goal."
+              "text": ", which can be described as a suite of independently deployable, small, modular services. Each service runs a unique process and communicates through a well-defined, lightweight mechanism to serve a business goal. "
             },
             {
               "type": "text",
@@ -2781,7 +2781,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Systems such as"
+              "text": "Systems such as "
             },
             {
               "type": "text",
@@ -2789,7 +2789,7 @@
             },
             {
               "type": "text",
-              "text": ","
+              "text": ", "
             },
             {
               "type": "text",
@@ -2797,7 +2797,7 @@
             },
             {
               "type": "text",
-              "text": ", and"
+              "text": ", and "
             },
             {
               "type": "text",
@@ -2805,7 +2805,7 @@
             },
             {
               "type": "text",
-              "text": "can help services find each other by keeping track of registered names, addresses, and ports."
+              "text": " can help services find each other by keeping track of registered names, addresses, and ports. "
             },
             {
               "type": "text",
@@ -2813,7 +2813,7 @@
             },
             {
               "type": "text",
-              "text": "help verify service integrity and are often done using an"
+              "text": " help verify service integrity and are often done using an "
             },
             {
               "type": "link",
@@ -2822,7 +2822,7 @@
             },
             {
               "type": "text",
-              "text": "endpoint. Both Consul and Etcd have a built in"
+              "text": " endpoint. Both Consul and Etcd have a built in "
             },
             {
               "type": "link",
@@ -2831,7 +2831,7 @@
             },
             {
               "type": "text",
-              "text": "that can be useful for storing config values and other shared data."
+              "text": " that can be useful for storing config values and other shared data."
             }
           ]
         },
@@ -2938,7 +2938,7 @@
             },
             {
               "type": "text",
-              "text": "is a set of properties of relational database"
+              "text": " is a set of properties of relational database "
             },
             {
               "type": "text",
@@ -2961,7 +2961,7 @@
               },
               {
                 "type": "text",
-                "text": "- Each transaction is all or nothing"
+                "text": " - Each transaction is all or nothing"
               }
             ],
             [
@@ -2971,7 +2971,7 @@
               },
               {
                 "type": "text",
-                "text": "- Any transaction will bring the database from one valid state to another"
+                "text": " - Any transaction will bring the database from one valid state to another"
               }
             ],
             [
@@ -2981,7 +2981,7 @@
               },
               {
                 "type": "text",
-                "text": "- Executing transactions concurrently has the same results as if the transactions were executed serially"
+                "text": " - Executing transactions concurrently has the same results as if the transactions were executed serially"
               }
             ],
             [
@@ -2991,7 +2991,7 @@
               },
               {
                 "type": "text",
-                "text": "- Once a transaction has been committed, it will remain so"
+                "text": " - Once a transaction has been committed, it will remain so"
               }
             ]
           ]
@@ -3001,7 +3001,7 @@
           "content": [
             {
               "type": "text",
-              "text": "There are many techniques to scale a relational database:"
+              "text": "There are many techniques to scale a relational database: "
             },
             {
               "type": "strong",
@@ -3009,7 +3009,7 @@
             },
             {
               "type": "text",
-              "text": ","
+              "text": ", "
             },
             {
               "type": "strong",
@@ -3017,7 +3017,7 @@
             },
             {
               "type": "text",
-              "text": ","
+              "text": ", "
             },
             {
               "type": "strong",
@@ -3025,7 +3025,7 @@
             },
             {
               "type": "text",
-              "text": ","
+              "text": ", "
             },
             {
               "type": "strong",
@@ -3033,7 +3033,7 @@
             },
             {
               "type": "text",
-              "text": ","
+              "text": ", "
             },
             {
               "type": "strong",
@@ -3041,7 +3041,7 @@
             },
             {
               "type": "text",
-              "text": ", and"
+              "text": ", and "
             },
             {
               "type": "strong",
@@ -3094,7 +3094,7 @@
             [
               {
                 "type": "text",
-                "text": "See"
+                "text": "See "
               },
               {
                 "type": "link",
@@ -3103,7 +3103,7 @@
               },
               {
                 "type": "text",
-                "text": "for points related to"
+                "text": " for points related to "
               },
               {
                 "type": "strong",
@@ -3111,7 +3111,7 @@
               },
               {
                 "type": "text",
-                "text": "master-slave and master-master."
+                "text": " master-slave and master-master."
               }
             ]
           ]
@@ -3169,7 +3169,7 @@
             [
               {
                 "type": "text",
-                "text": "See"
+                "text": "See "
               },
               {
                 "type": "link",
@@ -3178,7 +3178,7 @@
               },
               {
                 "type": "text",
-                "text": "for points related to"
+                "text": " for points related to "
               },
               {
                 "type": "strong",
@@ -3186,7 +3186,7 @@
               },
               {
                 "type": "text",
-                "text": "master-slave and master-master."
+                "text": " master-slave and master-master."
               }
             ]
           ]
@@ -3275,7 +3275,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Federation (or functional partitioning) splits up databases by function. For example, instead of a single, monolithic database, you could have three databases:"
+              "text": "Federation (or functional partitioning) splits up databases by function. For example, instead of a single, monolithic database, you could have three databases: "
             },
             {
               "type": "strong",
@@ -3283,7 +3283,7 @@
             },
             {
               "type": "text",
-              "text": ","
+              "text": ", "
             },
             {
               "type": "strong",
@@ -3291,7 +3291,7 @@
             },
             {
               "type": "text",
-              "text": ", and"
+              "text": ", and "
             },
             {
               "type": "strong",
@@ -3328,7 +3328,7 @@
             [
               {
                 "type": "text",
-                "text": "Joining data from two databases is more complex with a"
+                "text": "Joining data from two databases is more complex with a "
               },
               {
                 "type": "text",
@@ -3392,7 +3392,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Similar to the advantages of"
+              "text": "Similar to the advantages of "
             },
             {
               "type": "link",
@@ -3445,7 +3445,7 @@
             [
               {
                 "type": "text",
-                "text": "Rebalancing adds additional complexity. A sharding function based on"
+                "text": "Rebalancing adds additional complexity. A sharding function based on "
               },
               {
                 "type": "text",
@@ -3453,7 +3453,7 @@
               },
               {
                 "type": "text",
-                "text": "can reduce the amount of transferred data."
+                "text": " can reduce the amount of transferred data."
               }
             ]
           ]
@@ -3521,7 +3521,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Denormalization attempts to improve read performance at the expense of some write performance. Redundant copies of the data are written in multiple tables to avoid expensive joins. Some RDBMS such as"
+              "text": "Denormalization attempts to improve read performance at the expense of some write performance. Redundant copies of the data are written in multiple tables to avoid expensive joins. Some RDBMS such as "
             },
             {
               "type": "text",
@@ -3529,7 +3529,7 @@
             },
             {
               "type": "text",
-              "text": "and Oracle support"
+              "text": " and Oracle support "
             },
             {
               "type": "text",
@@ -3537,7 +3537,7 @@
             },
             {
               "type": "text",
-              "text": "which handle the work of storing redundant information and keeping redundant copies consistent."
+              "text": " which handle the work of storing redundant information and keeping redundant copies consistent."
             }
           ]
         },
@@ -3546,7 +3546,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Once data becomes distributed with techniques such as"
+              "text": "Once data becomes distributed with techniques such as "
             },
             {
               "type": "link",
@@ -3555,7 +3555,7 @@
             },
             {
               "type": "text",
-              "text": "and"
+              "text": " and "
             },
             {
               "type": "link",
@@ -3636,7 +3636,7 @@
           "content": [
             {
               "type": "text",
-              "text": "SQL tuning is a broad topic and many"
+              "text": "SQL tuning is a broad topic and many "
             },
             {
               "type": "text",
@@ -3644,7 +3644,7 @@
             },
             {
               "type": "text",
-              "text": "have been written as reference."
+              "text": " have been written as reference."
             }
           ]
         },
@@ -3653,7 +3653,7 @@
           "content": [
             {
               "type": "text",
-              "text": "It's important to"
+              "text": "It's important to "
             },
             {
               "type": "strong",
@@ -3661,7 +3661,7 @@
             },
             {
               "type": "text",
-              "text": "and"
+              "text": " and "
             },
             {
               "type": "strong",
@@ -3669,7 +3669,7 @@
             },
             {
               "type": "text",
-              "text": "to simulate and uncover bottlenecks."
+              "text": " to simulate and uncover bottlenecks."
             }
           ]
         },
@@ -3684,7 +3684,7 @@
               },
               {
                 "type": "text",
-                "text": "- Simulate high-load situations with tools such as"
+                "text": " - Simulate high-load situations with tools such as "
               },
               {
                 "type": "text",
@@ -3702,7 +3702,7 @@
               },
               {
                 "type": "text",
-                "text": "- Enable tools such as the"
+                "text": " - Enable tools such as the "
               },
               {
                 "type": "text",
@@ -3710,7 +3710,7 @@
               },
               {
                 "type": "text",
-                "text": "to help track performance issues."
+                "text": " to help track performance issues."
               }
             ]
           ]
@@ -3743,7 +3743,7 @@
             [
               {
                 "type": "text",
-                "text": "Use"
+                "text": "Use "
               },
               {
                 "type": "code",
@@ -3751,7 +3751,7 @@
               },
               {
                 "type": "text",
-                "text": "instead of"
+                "text": " instead of "
               },
               {
                 "type": "code",
@@ -3759,7 +3759,7 @@
               },
               {
                 "type": "text",
-                "text": "for fixed-length fields."
+                "text": " for fixed-length fields."
               }
             ]
           ]
@@ -3775,7 +3775,7 @@
               },
               {
                 "type": "text",
-                "text": "effectively allows for fast, random access, whereas with"
+                "text": " effectively allows for fast, random access, whereas with "
               },
               {
                 "type": "code",
@@ -3795,7 +3795,7 @@
             [
               {
                 "type": "text",
-                "text": "Use"
+                "text": "Use "
               },
               {
                 "type": "code",
@@ -3803,7 +3803,7 @@
               },
               {
                 "type": "text",
-                "text": "for large blocks of text such as blog posts."
+                "text": " for large blocks of text such as blog posts. "
               },
               {
                 "type": "code",
@@ -3811,7 +3811,7 @@
               },
               {
                 "type": "text",
-                "text": "also allows for boolean searches. Using a"
+                "text": " also allows for boolean searches. Using a "
               },
               {
                 "type": "code",
@@ -3819,13 +3819,13 @@
               },
               {
                 "type": "text",
-                "text": "field results in storing a pointer on disk that is used to locate the text block."
+                "text": " field results in storing a pointer on disk that is used to locate the text block."
               }
             ],
             [
               {
                 "type": "text",
-                "text": "Use"
+                "text": "Use "
               },
               {
                 "type": "code",
@@ -3833,13 +3833,13 @@
               },
               {
                 "type": "text",
-                "text": "for larger numbers up to 2^32 or 4 billion."
+                "text": " for larger numbers up to 2^32 or 4 billion."
               }
             ],
             [
               {
                 "type": "text",
-                "text": "Use"
+                "text": "Use "
               },
               {
                 "type": "code",
@@ -3847,13 +3847,13 @@
               },
               {
                 "type": "text",
-                "text": "for currency to avoid floating point representation errors."
+                "text": " for currency to avoid floating point representation errors."
               }
             ],
             [
               {
                 "type": "text",
-                "text": "Avoid storing large"
+                "text": "Avoid storing large "
               },
               {
                 "type": "code",
@@ -3871,13 +3871,13 @@
               },
               {
                 "type": "text",
-                "text": "is the largest number of characters that can be counted in an 8 bit number, often maximizing the use of a byte in some RDBMS."
+                "text": " is the largest number of characters that can be counted in an 8 bit number, often maximizing the use of a byte in some RDBMS."
               }
             ],
             [
               {
                 "type": "text",
-                "text": "Set the"
+                "text": "Set the "
               },
               {
                 "type": "code",
@@ -3885,7 +3885,7 @@
               },
               {
                 "type": "text",
-                "text": "constraint where applicable to"
+                "text": " constraint where applicable to "
               },
               {
                 "type": "text",
@@ -3919,7 +3919,7 @@
               },
               {
                 "type": "text",
-                "text": ","
+                "text": ", "
               },
               {
                 "type": "code",
@@ -3927,7 +3927,7 @@
               },
               {
                 "type": "text",
-                "text": ","
+                "text": ", "
               },
               {
                 "type": "code",
@@ -3935,7 +3935,7 @@
               },
               {
                 "type": "text",
-                "text": ","
+                "text": ", "
               },
               {
                 "type": "code",
@@ -3949,7 +3949,7 @@
             [
               {
                 "type": "text",
-                "text": "Indices are usually represented as self-balancing"
+                "text": "Indices are usually represented as self-balancing "
               },
               {
                 "type": "text",
@@ -3957,7 +3957,7 @@
               },
               {
                 "type": "text",
-                "text": "that keeps data sorted and allows searches, sequential access, insertions, and deletions in logarithmic time."
+                "text": " that keeps data sorted and allows searches, sequential access, insertions, and deletions in logarithmic time."
               }
             ],
             [
@@ -3998,7 +3998,7 @@
               },
               {
                 "type": "text",
-                "text": "where performance demands it."
+                "text": " where performance demands it."
               }
             ]
           ]
@@ -4034,7 +4034,7 @@
             [
               {
                 "type": "text",
-                "text": "In some cases, the"
+                "text": "In some cases, the "
               },
               {
                 "type": "text",
@@ -4042,7 +4042,7 @@
               },
               {
                 "type": "text",
-                "text": "could lead to"
+                "text": " could lead to "
               },
               {
                 "type": "text",
@@ -4102,7 +4102,7 @@
           "content": [
             {
               "type": "text",
-              "text": "NoSQL is a collection of data items represented in a"
+              "text": "NoSQL is a collection of data items represented in a "
             },
             {
               "type": "strong",
@@ -4110,7 +4110,7 @@
             },
             {
               "type": "text",
-              "text": ","
+              "text": ", "
             },
             {
               "type": "strong",
@@ -4118,7 +4118,7 @@
             },
             {
               "type": "text",
-              "text": ","
+              "text": ", "
             },
             {
               "type": "strong",
@@ -4126,7 +4126,7 @@
             },
             {
               "type": "text",
-              "text": ", or a"
+              "text": ", or a "
             },
             {
               "type": "strong",
@@ -4134,7 +4134,7 @@
             },
             {
               "type": "text",
-              "text": ". Data is denormalized, and joins are generally done in the application code. Most NoSQL stores lack true ACID transactions and favor"
+              "text": ". Data is denormalized, and joins are generally done in the application code. Most NoSQL stores lack true ACID transactions and favor "
             },
             {
               "type": "link",
@@ -4156,7 +4156,7 @@
             },
             {
               "type": "text",
-              "text": "is often used to describe the properties of NoSQL databases. In comparison with the"
+              "text": " is often used to describe the properties of NoSQL databases. In comparison with the "
             },
             {
               "type": "link",
@@ -4180,7 +4180,7 @@
               },
               {
                 "type": "text",
-                "text": "- the system guarantees availability."
+                "text": " - the system guarantees availability."
               }
             ],
             [
@@ -4190,7 +4190,7 @@
               },
               {
                 "type": "text",
-                "text": "- the state of the system may change over time, even without input."
+                "text": " - the state of the system may change over time, even without input."
               }
             ],
             [
@@ -4200,7 +4200,7 @@
               },
               {
                 "type": "text",
-                "text": "- the system will become consistent over a period of time, given that the system doesn't receive input during that period."
+                "text": " - the system will become consistent over a period of time, given that the system doesn't receive input during that period."
               }
             ]
           ]
@@ -4210,7 +4210,7 @@
           "content": [
             {
               "type": "text",
-              "text": "In addition to choosing between"
+              "text": "In addition to choosing between "
             },
             {
               "type": "link",
@@ -4219,7 +4219,7 @@
             },
             {
               "type": "text",
-              "text": ", it is helpful to understand which type of NoSQL database best fits your use case(s). We'll review"
+              "text": ", it is helpful to understand which type of NoSQL database best fits your use case(s). We'll review "
             },
             {
               "type": "strong",
@@ -4227,7 +4227,7 @@
             },
             {
               "type": "text",
-              "text": ","
+              "text": ", "
             },
             {
               "type": "strong",
@@ -4235,7 +4235,7 @@
             },
             {
               "type": "text",
-              "text": ","
+              "text": ", "
             },
             {
               "type": "strong",
@@ -4243,7 +4243,7 @@
             },
             {
               "type": "text",
-              "text": ", and"
+              "text": ", and "
             },
             {
               "type": "strong",
@@ -4251,7 +4251,7 @@
             },
             {
               "type": "text",
-              "text": "in the next section."
+              "text": " in the next section."
             }
           ]
         },
@@ -4275,7 +4275,7 @@
           "content": [
             {
               "type": "text",
-              "text": "A key-value store generally allows for O(1) reads and writes and is often backed by memory or SSD. Data stores can maintain keys in"
+              "text": "A key-value store generally allows for O(1) reads and writes and is often backed by memory or SSD. Data stores can maintain keys in "
             },
             {
               "type": "text",
@@ -4361,7 +4361,7 @@
           "content": [
             {
               "type": "text",
-              "text": "A document store is centered around documents (XML, JSON, binary, etc), where a document stores all information for a given object. Document stores provide APIs or a query language to query based on the internal structure of the document itself."
+              "text": "A document store is centered around documents (XML, JSON, binary, etc), where a document stores all information for a given object. Document stores provide APIs or a query language to query based on the internal structure of the document itself. "
             },
             {
               "type": "emphasis",
@@ -4383,7 +4383,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Some document stores like"
+              "text": "Some document stores like "
             },
             {
               "type": "text",
@@ -4391,7 +4391,7 @@
             },
             {
               "type": "text",
-              "text": "and"
+              "text": " and "
             },
             {
               "type": "text",
@@ -4399,7 +4399,7 @@
             },
             {
               "type": "text",
-              "text": "also provide a SQL-like language to perform complex queries."
+              "text": " also provide a SQL-like language to perform complex queries. "
             },
             {
               "type": "text",
@@ -4407,7 +4407,7 @@
             },
             {
               "type": "text",
-              "text": "supports both key-values and documents."
+              "text": " supports both key-values and documents."
             }
           ]
         },
@@ -4474,7 +4474,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Abstraction: nested map"
+              "text": "Abstraction: nested map "
             },
             {
               "type": "code",
@@ -4496,7 +4496,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Google introduced"
+              "text": "Google introduced "
             },
             {
               "type": "text",
@@ -4504,7 +4504,7 @@
             },
             {
               "type": "text",
-              "text": "as the first wide column store, which influenced the open-source"
+              "text": " as the first wide column store, which influenced the open-source "
             },
             {
               "type": "text",
@@ -4512,7 +4512,7 @@
             },
             {
               "type": "text",
-              "text": "often-used in the Hadoop ecosystem, and"
+              "text": " often-used in the Hadoop ecosystem, and "
             },
             {
               "type": "text",
@@ -4520,7 +4520,7 @@
             },
             {
               "type": "text",
-              "text": "from Facebook. Stores such as BigTable, HBase, and Cassandra maintain keys in lexicographic order, allowing efficient retrieval of selective key ranges."
+              "text": " from Facebook. Stores such as BigTable, HBase, and Cassandra maintain keys in lexicographic order, allowing efficient retrieval of selective key ranges."
             }
           ]
         },
@@ -4605,7 +4605,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Graphs databases offer high performance for data models with complex relationships, such as a social network. They are relatively new and are not yet widely-used; it might be more difficult to find development tools and resources. Many graphs can only be accessed with"
+              "text": "Graphs databases offer high performance for data models with complex relationships, such as a social network. They are relatively new and are not yet widely-used; it might be more difficult to find development tools and resources. Many graphs can only be accessed with "
             },
             {
               "type": "link",
@@ -4708,7 +4708,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Reasons for"
+              "text": "Reasons for "
             },
             {
               "type": "strong",
@@ -4779,7 +4779,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Reasons for"
+              "text": "Reasons for "
             },
             {
               "type": "strong",
@@ -4950,7 +4950,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Caches can be located on the client side (OS or browser),"
+              "text": "Caches can be located on the client side (OS or browser), "
             },
             {
               "type": "link",
@@ -4979,7 +4979,7 @@
             },
             {
               "type": "text",
-              "text": "are considered a type of cache."
+              "text": " are considered a type of cache."
             }
           ]
         },
@@ -4999,7 +4999,7 @@
             },
             {
               "type": "text",
-              "text": "and caches such as"
+              "text": " and caches such as "
             },
             {
               "type": "text",
@@ -5007,7 +5007,7 @@
             },
             {
               "type": "text",
-              "text": "can serve static and dynamic content directly. Web servers can also cache requests, returning responses without having to contact application servers."
+              "text": " can serve static and dynamic content directly. Web servers can also cache requests, returning responses without having to contact application servers."
             }
           ]
         },
@@ -5037,7 +5037,7 @@
           "content": [
             {
               "type": "text",
-              "text": "In-memory caches such as Memcached and Redis are key-value stores between your application and your data storage. Since the data is held in RAM, it is much faster than typical databases where data is stored on disk. RAM is more limited than disk, so"
+              "text": "In-memory caches such as Memcached and Redis are key-value stores between your application and your data storage. Since the data is held in RAM, it is much faster than typical databases where data is stored on disk. RAM is more limited than disk, so "
             },
             {
               "type": "text",
@@ -5045,7 +5045,7 @@
             },
             {
               "type": "text",
-              "text": "algorithms such as"
+              "text": " algorithms such as "
             },
             {
               "type": "text",
@@ -5089,7 +5089,7 @@
           "content": [
             {
               "type": "text",
-              "text": "There are multiple levels you can cache that fall into two general categories:"
+              "text": "There are multiple levels you can cache that fall into two general categories: "
             },
             {
               "type": "strong",
@@ -5097,7 +5097,7 @@
             },
             {
               "type": "text",
-              "text": "and"
+              "text": " and "
             },
             {
               "type": "strong",
@@ -5334,7 +5334,7 @@
             },
             {
               "type": "text",
-              "text": "is generally used in this manner."
+              "text": " is generally used in this manner."
             }
           ]
         },
@@ -5610,7 +5610,7 @@
             [
               {
                 "type": "text",
-                "text": "Need to maintain consistency between caches and the source of truth such as the database through"
+                "text": "Need to maintain consistency between caches and the source of truth such as the database through "
               },
               {
                 "type": "text",
@@ -5766,7 +5766,7 @@
             },
             {
               "type": "text",
-              "text": "is useful as a simple message broker but messages can be lost."
+              "text": " is useful as a simple message broker but messages can be lost."
             }
           ]
         },
@@ -5779,7 +5779,7 @@
             },
             {
               "type": "text",
-              "text": "is popular but requires you to adapt to the 'AMQP' protocol and manage your own nodes."
+              "text": " is popular but requires you to adapt to the 'AMQP' protocol and manage your own nodes."
             }
           ]
         },
@@ -5792,7 +5792,7 @@
             },
             {
               "type": "text",
-              "text": "is hosted but can have high latency and has the possibility of messages being delivered twice."
+              "text": " is hosted but can have high latency and has the possibility of messages being delivered twice."
             }
           ]
         },
@@ -5820,7 +5820,7 @@
             },
             {
               "type": "text",
-              "text": "has support for scheduling and primarily has python support."
+              "text": " has support for scheduling and primarily has python support."
             }
           ]
         },
@@ -5835,7 +5835,7 @@
           "content": [
             {
               "type": "text",
-              "text": "If queues start to grow significantly, the queue size can become larger than memory, resulting in cache misses, disk reads, and even slower performance."
+              "text": "If queues start to grow significantly, the queue size can become larger than memory, resulting in cache misses, disk reads, and even slower performance. "
             },
             {
               "type": "text",
@@ -5843,7 +5843,7 @@
             },
             {
               "type": "text",
-              "text": "can help by limiting the queue size, thereby maintaining a high throughput rate and good response times for jobs already in the queue. Once the queue fills up, clients get a server busy or HTTP 503 status code to try again later. Clients can retry the request at a later time, perhaps with"
+              "text": " can help by limiting the queue size, thereby maintaining a high throughput rate and good response times for jobs already in the queue. Once the queue fills up, clients get a server busy or HTTP 503 status code to try again later. Clients can retry the request at a later time, perhaps with "
             },
             {
               "type": "text",
@@ -6157,7 +6157,7 @@
           "content": [
             {
               "type": "text",
-              "text": "HTTP is an application layer protocol relying on lower-level protocols such as"
+              "text": "HTTP is an application layer protocol relying on lower-level protocols such as "
             },
             {
               "type": "strong",
@@ -6165,7 +6165,7 @@
             },
             {
               "type": "text",
-              "text": "and"
+              "text": " and "
             },
             {
               "type": "strong",
@@ -6225,7 +6225,7 @@
           "content": [
             {
               "type": "text",
-              "text": "TCP is a connection-oriented protocol over an"
+              "text": "TCP is a connection-oriented protocol over an "
             },
             {
               "type": "text",
@@ -6233,7 +6233,7 @@
             },
             {
               "type": "text",
-              "text": ". Connection is established and terminated using a"
+              "text": ". Connection is established and terminated using a "
             },
             {
               "type": "text",
@@ -6252,7 +6252,7 @@
             [
               {
                 "type": "text",
-                "text": "Sequence numbers and"
+                "text": "Sequence numbers and "
               },
               {
                 "type": "text",
@@ -6260,7 +6260,7 @@
               },
               {
                 "type": "text",
-                "text": "for each packet"
+                "text": " for each packet"
               }
             ],
             [
@@ -6280,7 +6280,7 @@
           "content": [
             {
               "type": "text",
-              "text": "If the sender does not receive a correct response, it will resend the packets. If there are multiple timeouts, the connection is dropped. TCP also implements"
+              "text": "If the sender does not receive a correct response, it will resend the packets. If there are multiple timeouts, the connection is dropped. TCP also implements "
             },
             {
               "type": "text",
@@ -6288,7 +6288,7 @@
             },
             {
               "type": "text",
-              "text": ") and"
+              "text": ") and "
             },
             {
               "type": "text",
@@ -6305,7 +6305,7 @@
           "content": [
             {
               "type": "text",
-              "text": "To ensure high throughput, web servers can keep a large number of TCP connections open, resulting in high memory usage. It can be expensive to have a large number of open connections between web server threads and say, a"
+              "text": "To ensure high throughput, web servers can keep a large number of TCP connections open, resulting in high memory usage. It can be expensive to have a large number of open connections between web server threads and say, a "
             },
             {
               "type": "text",
@@ -6313,7 +6313,7 @@
             },
             {
               "type": "text",
-              "text": "server."
+              "text": " server. "
             },
             {
               "type": "text",
@@ -6321,7 +6321,7 @@
             },
             {
               "type": "text",
-              "text": "can help in addition to switching to UDP where applicable."
+              "text": " can help in addition to switching to UDP where applicable."
             }
           ]
         },
@@ -6388,7 +6388,7 @@
           "content": [
             {
               "type": "text",
-              "text": "UDP can broadcast, sending datagrams to all devices on the subnet. This is useful with"
+              "text": "UDP can broadcast, sending datagrams to all devices on the subnet. This is useful with "
             },
             {
               "type": "text",
@@ -6396,7 +6396,7 @@
             },
             {
               "type": "text",
-              "text": "because the client has not yet received an IP address, thus preventing a way for TCP to stream without the IP address."
+              "text": " because the client has not yet received an IP address, thus preventing a way for TCP to stream without the IP address."
             }
           ]
         },
@@ -6508,7 +6508,7 @@
           "content": [
             {
               "type": "text",
-              "text": "In an RPC, a client causes a procedure to execute on a different address space, usually a remote server. The procedure is coded as if it were a local procedure call, abstracting away the details of how to communicate with the server from the client program. Remote calls are usually slower and less reliable than local calls so it is helpful to distinguish RPC calls from local calls. Popular RPC frameworks include"
+              "text": "In an RPC, a client causes a procedure to execute on a different address space, usually a remote server. The procedure is coded as if it were a local procedure call, abstracting away the details of how to communicate with the server from the client program. Remote calls are usually slower and less reliable than local calls so it is helpful to distinguish RPC calls from local calls. Popular RPC frameworks include "
             },
             {
               "type": "text",
@@ -6516,7 +6516,7 @@
             },
             {
               "type": "text",
-              "text": ","
+              "text": ", "
             },
             {
               "type": "text",
@@ -6524,7 +6524,7 @@
             },
             {
               "type": "text",
-              "text": ", and"
+              "text": ", and "
             },
             {
               "type": "text",
@@ -6556,7 +6556,7 @@
               },
               {
                 "type": "text",
-                "text": "- Calls the client stub procedure. The parameters are pushed onto the stack like a local procedure call."
+                "text": " - Calls the client stub procedure. The parameters are pushed onto the stack like a local procedure call."
               }
             ],
             [
@@ -6566,7 +6566,7 @@
               },
               {
                 "type": "text",
-                "text": "- Marshals (packs) procedure id and arguments into a request message."
+                "text": " - Marshals (packs) procedure id and arguments into a request message."
               }
             ],
             [
@@ -6576,7 +6576,7 @@
               },
               {
                 "type": "text",
-                "text": "- OS sends the message from the client to the server."
+                "text": " - OS sends the message from the client to the server."
               }
             ],
             [
@@ -6586,7 +6586,7 @@
               },
               {
                 "type": "text",
-                "text": "- OS passes the incoming packets to the server stub procedure."
+                "text": " - OS passes the incoming packets to the server stub procedure."
               }
             ],
             [
@@ -6596,7 +6596,7 @@
               },
               {
                 "type": "text",
-                "text": "- Unmarshalls the results, calls the server procedure matching the procedure id and passes the given arguments."
+                "text": " - Unmarshalls the results, calls the server procedure matching the procedure id and passes the given arguments."
               }
             ],
             [
@@ -6674,7 +6674,7 @@
           "content": [
             {
               "type": "text",
-              "text": "HTTP APIs following"
+              "text": "HTTP APIs following "
             },
             {
               "type": "strong",
@@ -6682,7 +6682,7 @@
             },
             {
               "type": "text",
-              "text": "tend to be used more often for public APIs."
+              "text": " tend to be used more often for public APIs."
             }
           ]
         },
@@ -6717,7 +6717,7 @@
             [
               {
                 "type": "text",
-                "text": "You might not be able to leverage existing technologies out of the box. For example, it might require additional effort to ensure"
+                "text": "You might not be able to leverage existing technologies out of the box. For example, it might require additional effort to ensure "
               },
               {
                 "type": "text",
@@ -6725,7 +6725,7 @@
               },
               {
                 "type": "text",
-                "text": "on caching servers such as"
+                "text": " on caching servers such as "
               },
               {
                 "type": "text",
@@ -6773,7 +6773,7 @@
               },
               {
                 "type": "text",
-                "text": "- use the same URI regardless of any operation."
+                "text": " - use the same URI regardless of any operation."
               }
             ],
             [
@@ -6783,7 +6783,7 @@
               },
               {
                 "type": "text",
-                "text": "- use verbs, headers, and body."
+                "text": " - use verbs, headers, and body."
               }
             ],
             [
@@ -6793,7 +6793,7 @@
               },
               {
                 "type": "text",
-                "text": "- Use status codes, don't reinvent the wheel."
+                "text": " - Use status codes, don't reinvent the wheel."
               }
             ],
             [
@@ -6803,7 +6803,7 @@
               },
               {
                 "type": "text",
-                "text": "- your web service should be fully accessible in a browser."
+                "text": " - your web service should be fully accessible in a browser."
               }
             ]
           ]
@@ -6827,7 +6827,7 @@
           "content": [
             {
               "type": "text",
-              "text": "REST is focused on exposing data. It minimizes the coupling between client/server and is often used for public HTTP APIs. REST uses a more generic and uniform method of exposing resources through URIs,"
+              "text": "REST is focused on exposing data. It minimizes the coupling between client/server and is often used for public HTTP APIs. REST uses a more generic and uniform method of exposing resources through URIs, "
             },
             {
               "type": "text",
@@ -6918,7 +6918,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "/signup"
+                  "text": " /signup"
                 }
               ],
               [
@@ -6928,7 +6928,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "/persons"
+                  "text": " /persons"
                 }
               ]
             ],
@@ -6946,7 +6946,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "/resign{\"personid\": \"1234\"}"
+                  "text": " /resign{\"personid\": \"1234\"}"
                 }
               ],
               [
@@ -6956,7 +6956,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "/persons/1234"
+                  "text": " /persons/1234"
                 }
               ]
             ],
@@ -6974,7 +6974,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "/readPerson?personid=1234"
+                  "text": " /readPerson?personid=1234"
                 }
               ],
               [
@@ -6984,7 +6984,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "/persons/1234"
+                  "text": " /persons/1234"
                 }
               ]
             ],
@@ -7002,7 +7002,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "/readUsersItemsList?personid=1234"
+                  "text": " /readUsersItemsList?personid=1234"
                 }
               ],
               [
@@ -7012,7 +7012,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "/persons/1234/items"
+                  "text": " /persons/1234/items"
                 }
               ]
             ],
@@ -7030,7 +7030,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "/addItemToUsersItemsList{\"personid\": \"1234\";\"itemid\": \"456\"}"
+                  "text": " /addItemToUsersItemsList{\"personid\": \"1234\";\"itemid\": \"456\"}"
                 }
               ],
               [
@@ -7040,7 +7040,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "/persons/1234/items{\"itemid\": \"456\"}"
+                  "text": " /persons/1234/items{\"itemid\": \"456\"}"
                 }
               ]
             ],
@@ -7058,7 +7058,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "/modifyItem{\"itemid\": \"456\";\"key\": \"value\"}"
+                  "text": " /modifyItem{\"itemid\": \"456\";\"key\": \"value\"}"
                 }
               ],
               [
@@ -7068,7 +7068,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "/items/456{\"key\": \"value\"}"
+                  "text": " /items/456{\"key\": \"value\"}"
                 }
               ]
             ],
@@ -7086,7 +7086,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "/removeItem{\"itemid\": \"456\"}"
+                  "text": " /removeItem{\"itemid\": \"456\"}"
                 }
               ],
               [
@@ -7096,7 +7096,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "/items/456"
+                  "text": " /items/456"
                 }
               ]
             ]
@@ -7173,7 +7173,7 @@
           "content": [
             {
               "type": "text",
-              "text": "This section could use some updates. Consider"
+              "text": "This section could use some updates. Consider "
             },
             {
               "type": "link",
@@ -7208,7 +7208,7 @@
             [
               {
                 "type": "text",
-                "text": "Sanitize all user inputs or any input parameters exposed to user to prevent"
+                "text": "Sanitize all user inputs or any input parameters exposed to user to prevent "
               },
               {
                 "type": "text",
@@ -7216,7 +7216,7 @@
               },
               {
                 "type": "text",
-                "text": "and"
+                "text": " and "
               },
               {
                 "type": "text",
@@ -7236,7 +7236,7 @@
             [
               {
                 "type": "text",
-                "text": "Use the principle of"
+                "text": "Use the principle of "
               },
               {
                 "type": "text",

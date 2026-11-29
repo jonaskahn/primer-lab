@@ -13,6 +13,10 @@ This is an object model for a generic deck of cards, extended to blackjack. The 
 
 `Deck` holds the cards and a deal index. `deal_card` marks the next card unavailable and advances the index; an empty deck returns `None`. A `Hand` adds cards and scores them. `BlackJackCard` gives aces a value of one and face cards a value of ten. `BlackJackHand` considers possible ace scores, preferring the highest total at or below 21, then the lowest total above 21. Shuffling and possible-score generation are left as exercises.
 
+## The picture
+
+The class diagram shows a deck holding cards, dealing a hand and asking a game rule for the score.
+
 ## Why it exists
 
 Separating cards, decks and hands keeps shared operations apart from a game's rules. A generic hand can sum card values, while a blackjack hand changes the scoring policy. Availability tracks dealt cards. The trade-off is that special rules need game-specific subclasses instead of living in the generic deck.

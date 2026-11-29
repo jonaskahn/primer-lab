@@ -13,6 +13,10 @@ The parking-lot model assigns motorcycles, cars and buses to spaces across sever
 
 The intended flow searches levels until one can park the vehicle. A level finds a free spot that fits and reserves the needed spaces. Each spot checks occupancy and asks the vehicle whether its size is allowed. When a vehicle leaves, it clears every spot it took. The source leaves the detailed spot search, reservation and removal methods as exercises.
 
+## The picture
+
+The class diagram shows a parking lot with floors and spots, where an attendant issues tickets for parked vehicles.
+
 ## Why it exists
 
 Vehicles own their fit rules, spots own occupancy and levels coordinate allocation. This keeps the lot's search simple while supporting different space needs. The trade-off is that allowing smaller vehicles into larger spots can use capacity a bus needs, and a bus requires a consecutive run rather than unrelated free spaces.

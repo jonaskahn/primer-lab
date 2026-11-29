@@ -2,7 +2,7 @@
 
 - Calls start with operators and can escalate to supervisors, then directors.
 - Each employee handles at most one call at a time.
-- A call records its required rank, state and assigned employee.
+- A call records its rank, state and assigned employee.
 - Calls wait in a queue when no eligible employee is free.
 
 ## What it is
@@ -11,7 +11,11 @@ The call-center model connects incoming calls to employees with different ranks.
 
 ## How it works
 
-Dispatch looks for a free employee at the call's rank, then tries higher ranks if needed. An employee's `call` is `None` when free. Taking a call assigns the employee and changes its state to in progress. Escalation raises the required level, frees the current employee and notifies the call center. Completion marks the call complete. If nobody is available, the call joins a queue.
+Dispatch looks for a free employee at the call's rank, then tries higher ranks if needed. An employee's `call` is `None` when free. Taking a call assigns the employee and changes its state to in progress. Escalation frees the current employee and notifies the call center. Completion marks the call complete. If nobody is available, the call joins a queue.
+
+## The picture
+
+The class diagram shows a call routing employees from incoming calls through operators and managers to a director.
 
 ## Why it exists
 
