@@ -24,12 +24,12 @@ controls · Pause motion + status
 
 ## States
 
-| State          | Appearance                                      |
-| -------------- | ----------------------------------------------- |
-| Motion on      | A red dot follows each highlighted request path |
-| Motion paused  | No tokens; the Pause button becomes Play motion |
-| Narrow screen  | The diagram scrolls inside its own region       |
-| Reduced motion | Tokens are hidden and playback is not started   |
+| State          | Appearance                                                         |
+| -------------- | ------------------------------------------------------------------ |
+| Motion on      | A red dot follows each highlighted request path                    |
+| Motion paused  | No tokens; the Pause button becomes Play motion                    |
+| Narrow screen  | The authored-width diagram scrolls inside its centred local region |
+| Reduced motion | Tokens are hidden and playback is not started                      |
 
 ## Accessibility
 

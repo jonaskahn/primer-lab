@@ -6,7 +6,7 @@ Route: `#/learn/<topic>[/<block>]` · Tab title: "Lesson | Primer Lab"
 
 ## Purpose
 
-Read one lesson block at a time, with video notes where the source points to a lecture, completion and navigation across chapter boundaries.
+Read one lesson block at a time, with authored facets around the primer prose, bound visuals, video notes where relevant, completion and navigation across chapter boundaries.
 
 ## Layout
 

@@ -6,7 +6,7 @@ Source: `src/shared/ui/Button.svelte`
 
 The app button. Renders a link when `href` is given. Use at most one `primary` button per view.
 
-Used by: [PartsPanel](../lab/PartsPanel.md), [RoutingQuiz](../lesson/RoutingQuiz.md), [SimulatorPanel](../lesson/SimulatorPanel.md), [MapPage](../../pages/MapPage.md), [RequestMap](../map/RequestMap.md), [NotFoundPage](../../pages/NotFoundPage.md), [Flashcard](../review/Flashcard.md), [LatencyLadder](../review/LatencyLadder.md), [AppHeader](../shared-layout/AppHeader.md).
+Used by: [PartsPanel](../lab/PartsPanel.md), [RoutingQuiz](../lesson/RoutingQuiz.md), [SimulatorPanel](../lesson/SimulatorPanel.md), [MapPage](../../pages/MapPage.md), [RequestMap](../map/RequestMap.md), [NotFoundPage](../../pages/NotFoundPage.md), [Flashcard](../review/Flashcard.md), [LatencyLadder](LatencyLadder.md), [AppHeader](../shared-layout/AppHeader.md).
 
 ## Anatomy
 

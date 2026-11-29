@@ -1,6 +1,6 @@
 # LatencyLadder
 
-Source: `src/features/review/components/LatencyLadder.svelte`
+Source: `src/shared/ui/LatencyLadder.svelte`
 
 ## Purpose
 

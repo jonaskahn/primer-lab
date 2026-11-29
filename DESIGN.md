@@ -224,7 +224,7 @@ One family: **Outfit**, in weights 400 and 500, bundled with the app. No other f
 - One grid: 12 columns with a 24 px gap, split 8 and 4. Below 1024 px the columns stack.
 - Spacing uses the scale above: 4, 8, 12, 16, 24, 32, 48, 64, 96. The only exceptions are small optical values inside controls (6, 10 and 14 px) and the 72 px top space of the map page.
 - Sections on a page are 64 or 96 px apart.
-- Diagrams keep their shape. When too narrow (700 px for 3D stages, 760 px for the board) they scroll sideways inside their panel.
+- Diagrams keep their shape. They never render below authored size. When too narrow they scroll sideways inside their own panel, centred at both ends; the page never scrolls sideways.
 - Interactive targets are at least 44 px high.
 
 ## Elevation & Depth

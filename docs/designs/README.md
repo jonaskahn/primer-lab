@@ -122,7 +122,7 @@ Each document names its source file and covers purpose, layout, props, states, a
 | Component                                                 | Purpose                                                                               |
 | --------------------------------------------------------- | ------------------------------------------------------------------------------------- |
 | [Flashcard](components/review/Flashcard.md)               | One card with its question or answer.                                                 |
-| [LatencyLadder](components/review/LatencyLadder.md)       | Nine latency numbers on a logarithmic scale, in real time or stretched to human time. |
+| [LatencyLadder](components/shared-ui/LatencyLadder.md)    | Nine latency numbers on a logarithmic scale, in real time or stretched to human time. |
 | [UptimeCalculator](components/review/UptimeCalculator.md) | Combined availability of two services in sequence and in parallel.                    |
 
 ## Mockups

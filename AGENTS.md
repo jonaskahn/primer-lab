@@ -100,6 +100,15 @@ Plain, short English. Headings name the thing. Buttons are a verb and an object.
 8. Add the page to `tests/e2e/pages.ts` and `src/app/App.test.ts`.
 9. Run `make ci`.
 
+## Recipe: enrich a lesson
+
+1. Write one Markdown file at `scripts/content/enrichment/<lesson-id>.md`.
+2. Use the exact headings in `FACETS` in `scripts/path.data.mjs`: Key points, What it is, How it works, The picture (optional), Why it exists, When to use it, A real example and Read more (optional).
+3. Keep three to five key points and stay inside each facet's word budget. Use plain, short English and plain-text citations only; never add URLs or outbound links.
+4. Ground the text in the parent primer's matching topic or solution. Keep the lesson id stable.
+5. Run `make content`, then `make content:test`. Never hand-edit `src/shared/content/data/*.json`; the builder checks the enrichment hash and fails if it is stale.
+6. Bind the lesson's visual in `src/shared/diagram/model/registry.ts`. Per-spec geometry tests must pass.
+
 ## Testing
 
 | Level                     | Tool            | Where                              |

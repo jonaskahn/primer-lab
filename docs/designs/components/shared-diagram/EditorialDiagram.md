@@ -4,14 +4,17 @@ Source: `src/shared/diagram/EditorialDiagram.svelte`
 
 ## Purpose
 
-Draw a small architecture diagram with orthogonal connectors, masked arrow labels and one focal element.
+Draw a small architecture diagram with border-to-border orthogonal connectors, rounded elbows, masked arrow labels and up to two focal elements. It never renders below its authored width.
 
 ## Anatomy
 
 ```text
-│ [node] ── label ── [focal node] ── [node] │
-│ caption                                   │
+│        centred local scroller              │
+│ [node] ── label ── [focal node] ── [node]   │
+│ caption                                     │
 ```
+
+The SVG grows uniformly on a wide panel. On a narrow panel it keeps its authored width and the local scroller starts at the horizontal centre.
 
 ## Props
 

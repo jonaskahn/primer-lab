@@ -6,14 +6,14 @@ Routes: `#/practice`, `#/object`, `#/reference` · Tab title: "Interview questio
 
 ## Purpose
 
-Read one step of a worked design, one class of an object design, or one reference section, without showing the whole document at once.
+Read a worked design or object design in the same top-down order as a topic lesson: key points, explanation and mechanism, a visual, the worked steps or classes, then trade-offs, use cases, an example and resources. Reference sections remain plain reference pages.
 
 ## Layout
 
 ```text
-│ h1 step or class title                  design title               │
+│ h1 facet, step or class title             design title               │
 │ ┌ content (8) ─────────────────────┐                               │
-│ │ prose, code or tables            │                               │
+│ │ prose, visual, code or tables    │                               │
 │ └──────────────────────────────────┘                               │
 │ step links                                                          │
 │ Previous lesson                         Next lesson                │

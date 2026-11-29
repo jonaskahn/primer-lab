@@ -21,7 +21,7 @@ Revise before an interview: recall five key ideas with spaced repetition, work o
 │ nine rows: name · bar · time                           │
 ```
 
-Components: [PageIntro](../components/shared-layout/PageIntro.md), [Split](../components/shared-layout/Split.md), [Flashcard](../components/review/Flashcard.md), [UptimeCalculator](../components/review/UptimeCalculator.md), [LatencyLadder](../components/review/LatencyLadder.md).
+Components: [PageIntro](../components/shared-layout/PageIntro.md), [Split](../components/shared-layout/Split.md), [Flashcard](../components/review/Flashcard.md), [UptimeCalculator](../components/review/UptimeCalculator.md), [LatencyLadder](../components/shared-ui/LatencyLadder.md).
 
 ## Props
 

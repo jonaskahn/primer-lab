@@ -12,7 +12,7 @@ Uses: [BoardNode](BoardNode.md), [Panel](../shared-layout/Panel.md), [SegmentedC
 ## Anatomy
 
 - Top bar: traffic level (Average, 10 times, 100 times) and reads and writes a second.
-- Board: an 880 by 440 flat drawing with SVG wires and HTML boxes. It scrolls sideways under 760 px. It is HTML and SVG, not three.js.
+- Board: an 880 by 440 flat drawing with SVG wires and HTML boxes. Boxes and wires share board-unit rectangles. It never renders below 880 px; on a narrow screen its local scroller starts centred.
 - Bottom bar: the verdict sentence.
 
 ## Props

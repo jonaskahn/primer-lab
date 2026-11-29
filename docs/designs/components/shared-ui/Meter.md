@@ -6,7 +6,7 @@ Source: `src/shared/ui/Meter.svelte`
 
 A thin horizontal bar for a value between 0 and 1. Decorative when the same value is already written next to it, which is the case everywhere in this app.
 
-Used by: [ServerLoadList](../lesson/ServerLoadList.md), [LatencyLadder](../review/LatencyLadder.md).
+Used by: [ServerLoadList](../lesson/ServerLoadList.md), [LatencyLadder](LatencyLadder.md).
 
 ## Anatomy
 

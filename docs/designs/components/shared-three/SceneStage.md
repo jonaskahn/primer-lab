@@ -12,7 +12,7 @@ Uses: [ThreeCanvas](ThreeCanvas.md).
 ## Anatomy
 
 ```text
-scroller (stage colour, scrolls sideways under 700 px)
+scroller (stage colour, authored-width stage centred when overflowing)
 └── stage (fixed aspect ratio from `stage`)
     ├── picture  role="img"   SVG fallback or WebGL canvas
     └── overlay               HTML placed above the picture
